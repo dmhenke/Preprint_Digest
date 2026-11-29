@@ -1,24 +1,48 @@
 {
-  "generated_utc": "2026-11-28T11:29:17.084962+00:00",
+  "generated_utc": "2026-11-29T10:02:49.586904+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Cross-cohort reproducibility of AI-assisted nanopore methylation profiling establishes diagnostic equivalence to WHO-integrated diagnoses in adult CNS tumors",
-          "doi": "10.64898/2026.11.26.26368828",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368828v1",
-          "source": "medrxiv",
-          "score": 0.3265
+          "title": "NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics",
+          "doi": "10.64898/2026.11.18.767106",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767106v1",
+          "source": "biorxiv",
+          "score": 0.5088
         },
         {
           "rank": 2,
-          "title": "Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature",
-          "doi": "10.64898/2026.02.18.26346543",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.02.18.26346543v2",
-          "source": "medrxiv",
-          "score": 0.2959
+          "title": "Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra",
+          "doi": "10.64898/2026.11.19.767847",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767847v1",
+          "source": "biorxiv",
+          "score": 0.466
+        },
+        {
+          "rank": 3,
+          "title": "Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer",
+          "doi": "10.64898/2026.11.25.769294",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1",
+          "source": "biorxiv",
+          "score": 0.4606
+        },
+        {
+          "rank": 4,
+          "title": "FunDLM: A Foundation DNA Language Model for Fungi",
+          "doi": "10.64898/2026.11.26.769524",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524v1",
+          "source": "biorxiv",
+          "score": 0.4561
+        },
+        {
+          "rank": 5,
+          "title": "Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers",
+          "doi": "10.64898/2025.12.11.693590",
+          "url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693590v3",
+          "source": "biorxiv",
+          "score": 0.4541
         }
       ]
     },
@@ -27,27 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil",
-          "doi": "10.64898/2026.11.25.26368960",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368960v1",
-          "source": "medrxiv",
-          "score": 0.3767
+          "title": "Reference genomes for Australian Cryptosporidium hominis and C. parvum from humans",
+          "doi": "10.64898/2026.11.26.769394",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769394v1",
+          "source": "biorxiv",
+          "score": 0.5098
         },
         {
           "rank": 2,
-          "title": "Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey",
-          "doi": "10.64898/2026.11.25.26368987",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368987v1",
-          "source": "medrxiv",
-          "score": 0.2958
+          "title": "MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information",
+          "doi": "10.64898/2026.11.19.767787",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767787v1",
+          "source": "biorxiv",
+          "score": 0.4408
         },
         {
           "rank": 3,
-          "title": "Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France",
-          "doi": "10.64898/2026.11.25.26368982",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368982v1",
-          "source": "medrxiv",
-          "score": 0.2444
+          "title": "Using deep learning to estimate the shifting mutational fitness landscape of SARS-CoV-2 spike along a phylogeny",
+          "doi": "10.64898/2026.11.27.768997",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.768997v1",
+          "source": "biorxiv",
+          "score": 0.4151
+        },
+        {
+          "rank": 4,
+          "title": "Protozoan Anaerobic Metabolism Emits Acetaldehyde as a Volatile Infochemical Driving Bacterial Biofilm Dispersal",
+          "doi": "10.64898/2026.05.25.727473",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.05.25.727473v2",
+          "source": "biorxiv",
+          "score": 0.4084
+        },
+        {
+          "rank": 5,
+          "title": "Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1",
+          "doi": "10.64898/2026.11.26.769439",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769439v1",
+          "source": "biorxiv",
+          "score": 0.3951
         }
       ]
     }

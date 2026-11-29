@@ -108,15 +108,15 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>November 28, 2026 — 5 preprints selected (Comp Bio: 2 · Virology: 3)</h2>
+  <h2>November 29, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
 </div>
 
 <nav class="tabs" role="tablist">
-  <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(2)</span></a>
-  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(3)</span></a>
+  <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(5)</span></a>
+  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(5)</span></a>
 </nav>
 
 <section class="panel" id="panel-core" role="tabpanel" aria-labelledby="tab-core">
@@ -124,34 +124,66 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">Cross-cohort reproducibility of AI-assisted nanopore methylation profiling establishes diagnostic equivalence to WHO-integrated diagnoses in adult CNS tumors</a></li>
-  <li><a href="#core-article-2">Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature</a></li>
+  <li><a href="#core-article-1">NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics</a></li>
+  <li><a href="#core-article-2">Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra</a></li>
+  <li><a href="#core-article-3">Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer</a></li>
+  <li><a href="#core-article-4">FunDLM: A Foundation DNA Language Model for Fungi</a></li>
+  <li><a href="#core-article-5">Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.11.26.26368828v1">Cross-cohort reproducibility of AI-assisted nanopore methylation profiling establishes diagnostic equivalence to WHO-integrated diagnoses in adult CNS tumors</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.26368828">10.64898/2026.11.26.26368828</a> · Score: <code>███░░░░░░░</code> 0.326</p>
-<p><span class="label">Core Problem:</span> Background: Array-based methylation profiling with the Heidelberg classifier supports WHO-CNS5 classification of CNS tumors, but its substantial hands-on time, cost, centralized infrastructure and dependence on externally-hosted software limit broad implementation</p>
-<p><span class="label">Proposed Solution:</span> Nanopore methylation sequencing combined with AI-based classification is a viable alternative, yet performance evidence required for implementation in adult CNS tumor diagnostics is limited. We test the equivalence of nanopore methylation profiling using the Sturgeon-v2 classifier against a WHO-CNS5-compliant integrated reference diagnosis incorporating array-based classification</p>
-<p><span class="label">Key Impact:</span> Conclusion: Diagnostic equivalence and reproducibility across independent cohorts, together with the publicly available, locally-executable NEURON workflow, provide evidence and tools to support laboratory validation, accreditation and routine implementation of nanopore methylation profiling for adult CNS tumor classification</p>
-<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.18.767106v1">NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.18.767106">10.64898/2026.11.18.767106</a> · Score: <code>█████░░░░░</code> 0.509</p>
+<p><span class="label">Core Problem:</span> Spatially resolved transcriptomics enables the mapping of gene expression within tissue architecture, transforming our understanding of cellular organization and function</p>
+<p><span class="label">Proposed Solution:</span> However, its interpretation critically depends on accurate cell type annotation. As recent technologies now achieve single-cell resolution, annotation has become essential for linking molecular profiles to tissue architecture and disease mechanisms</p>
+<p><span class="label">Key Impact:</span> Applied to eleven spatial transcriptomics reference-target pairs spanning MERFISH, CosMx SMI, and 10x Xenium platforms, NovAST consistently recovers known cell types while uncovering previously unannotated, disease-associated novel cell types, including immune-associated cell states in idiopathic pulmonary fibrosis and inflammatory cell populations in human colon tissue</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.02.18.26346543v2">Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.02.18.26346543">10.64898/2026.02.18.26346543</a> · Score: <code>███░░░░░░░</code> 0.296</p>
-<p><span class="label">Core Problem:</span> BACKGROUND Genetic variant curation requires literature-guided comparison of variant prevalence in affected individuals versus healthy controls</p>
-<p><span class="label">Proposed Solution:</span> This evidence is categorized as the PS4 evidence code by the AMP/ACMG variant interpretation guidelines and its manual extraction is a major bottleneck in clinical variant curation. We evaluated whether reasoning-capable large language models (LLMs) can support guideline-constrained PS4 evidence extraction from literature</p>
-<p><span class="label">Key Impact:</span> Residual phenotype and case-independence errors support a hybrid workflow with expert review, while statistically comparable performance among five newer models suggests that cost, latency, and availability may be relevant considerations when selecting among similarly performing models</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.11.19.767847v1">Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.19.767847">10.64898/2026.11.19.767847</a> · Score: <code>█████░░░░░</code> 0.466</p>
+<p><span class="label">Core Problem:</span> Deep learning has substantially advanced de novo peptide sequencing, yet most models have been developed using Orbitrap mass spectra, limiting their ability to recover peptide sequence information from other mass spectrometry platforms</p>
+<p><span class="label">Proposed Solution:</span> Here, we demonstrate how instrument-specific learning can overcome this limitation by introducing Casanovotims, a transformer-based model trained on nearly seven million peptide-spectrum matches from trapped ion mobility-time-of-flight (timsTOF) mass spectrometry data. On a held-out timsTOF benchmark, Casanovotims substantially outperforms existing Orbitrap-trained de novo sequencing methods, achieving over fourfold higher peptide prediction coverage at 90% precision and more than eightfold higher coverage at 95% precision compared with the strongest baseline</p>
+<p><span class="label">Key Impact:</span> Together, these findings demonstrate that instrument-specific learning can recover peptide sequence information missed by existing de novo sequencing models, expanding opportunities for peptide discovery in complex biological samples where reference-based detection remains incomplete</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-3">
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1">Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.769294">10.64898/2026.11.25.769294</a> · Score: <code>█████░░░░░</code> 0.461</p>
+<p><span class="label">Core Problem:</span> Background: Triple-negative breast cancer (TNBC) is a highly aggressive and biologically heterogeneous disease for which reliable biomarkers of metastatic progression remain limited</p>
+<p><span class="label">Proposed Solution:</span> Although transcriptomic profiling can reveal clinically important molecular programs, its routine implementation is constrained by cost, tissue availability, and workflow complexity. We hypothesized that metastasis-associated transcriptional states are encoded within routine hematoxylin and eosin (H&amp;E) histopathology and can be recovered using artificial intelligence enabled virtual transcriptomics</p>
+<p><span class="label">Key Impact:</span> These findings establish virtual transcriptomics as a scalable discovery framework for recovering biologically interpretable, metastasis associated molecular programs from routine histopathology, with potential applications in precision risk stratification</p>
+<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-4">
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769524v1">FunDLM: A Foundation DNA Language Model for Fungi</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769524">10.64898/2026.11.26.769524</a> · Score: <code>█████░░░░░</code> 0.456</p>
+<p><span class="label">Core Problem:</span> Background: Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model</p>
+<p><span class="label">Proposed Solution:</span> Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks. Results: We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14</p>
+<p><span class="label">Key Impact:</span> The released models, data, code, and benchmarks support applications across fungal species</p>
+<p><span class="label">Methodology:</span> Transformer techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-5">
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2025.12.11.693590v3">Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2025.12.11.693590">10.64898/2025.12.11.693590</a> · Score: <code>█████░░░░░</code> 0.454</p>
+<p><span class="label">Core Problem:</span> Background Embryonic development is governed by coordinated transcriptional programs that shape cellular differentiation and can be reactivated in cancer</p>
+<p><span class="label">Proposed Solution:</span> However, whether tumors of distinct ontogenetic origins contain conserved tumor cell populations that recapitulate features of these developmental programs remains unclear. Methods Here, we integrated single-cell RNA sequencing data from embryoid bodies (EBs), an in vitro model of early human development, and three ontogenetically distinct cancers (lung adenocarcinoma, melanoma, and medulloblastoma) to identify conserved tumor cell populations, whose features were further validated in an independent pan-cancer single-cell RNA sequencing atlas and by spatial transcriptomics</p>
+<p><span class="label">Key Impact:</span> Conclusions Together, our findings identify conserved tumor cell populations across cancers of distinct origins with transcriptional similarities to EB-derived cells including pronounced proliferation, low differentiation, and high inferred developmental potential and provide a foundation for developing new diagnostic and therapeutic solutions</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.02.18.26346543">Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature</a><span class="history-date">Nov 28, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.26.26368828">Cross-cohort reproducibility of AI-assisted nanopore methylation profiling establishes diagnostic equivalence to WHO-integrated diagnoses in adult CNS tumors</a><span class="history-date">Nov 28, 2026</span></li>
   <li><a href="https://doi.org/10.1101/2025.11.17.688664">High-resolution, high-throughput screening reveals potent target sites for RNAi and Cas13 systems</a><span class="history-date">Nov 27, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.24.768376">Do single-cell foundation models need 512 dimensions for one number?</a><span class="history-date">Nov 27, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.24.768805">A dynamic proteomic HECT E3 ligase screen reveals substrate exclusivity and redundancies.</a><span class="history-date">Nov 27, 2026</span></li>
@@ -977,44 +1009,67 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil</a></li>
-  <li><a href="#virology-article-2">Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey</a></li>
-  <li><a href="#virology-article-3">Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France</a></li>
+  <li><a href="#virology-article-1">Reference genomes for Australian Cryptosporidium hominis and C. parvum from humans</a></li>
+  <li><a href="#virology-article-2">MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information</a></li>
+  <li><a href="#virology-article-3">Using deep learning to estimate the shifting mutational fitness landscape of SARS-CoV-2 spike along a phylogeny</a></li>
+  <li><a href="#virology-article-4">Protozoan Anaerobic Metabolism Emits Acetaldehyde as a Volatile Infochemical Driving Bacterial Biofilm Dispersal</a></li>
+  <li><a href="#virology-article-5">Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.11.25.26368960v1">ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.26368960">10.64898/2026.11.25.26368960</a> · Score: <code>████░░░░░░</code> 0.377</p>
-<p><span class="label">Core Problem:</span> Effective monitoring of Severe Acute Respiratory Infections (SARI) is critical for public health but faces challenges such as reporting delays, incomplete information on negative test results, and data sparsity in specific regions and age groups</p>
-<p><span class="label">Proposed Solution:</span> This study proposes a novel statistical framework to estimate the granular distribution of respiratory viruses among hospitalized SARI patients in Brazil. We employ Gradient Boosting Decision Trees (GBDT) to model viral proportions as conditional probabilities based on patient age, location, and time</p>
-<p><span class="label">Key Impact:</span> This approach provides a computationally efficient, high-resolution framework for timely surveillance of respiratory-virus distributions, including in municipalities with limited immediate data availability</p>
-<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769394v1">Reference genomes for Australian Cryptosporidium hominis and C. parvum from humans</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769394">10.64898/2026.11.26.769394</a> · Score: <code>█████░░░░░</code> 0.510</p>
+<p><span class="label">Core Problem:</span> Cryptosporidium hominis and C</p>
+<p><span class="label">Proposed Solution:</span> parvum are important protozoan pathogens of humans worldwide, and genomic surveillance is increasingly being used to investigate transmission and outbreaks. However, no complete Cryptosporidium genome is available from Australia, and many common Cryptosporidium gp60 subtypes lack high-quality genome assemblies worldwide</p>
+<p><span class="label">Key Impact:</span> Broader application of genomic surveillance has the potential to enhance outbreak investigation, improve understanding of transmission dynamics and support One Health approaches to cryptosporidiosis control</p>
+<p><span class="label">Methodology:</span> Long-Read techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.11.25.26368987v1">Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.26368987">10.64898/2026.11.25.26368987</a> · Score: <code>███░░░░░░░</code> 0.296</p>
-<p><span class="label">Core Problem:</span> Background: The Democratic Republic of the Congo (DRC) lacks population-based estimates of the incidence of typhoidal Salmonella infection, despite clinical and mortality evidence of a high burden, and has yet to introduce typhoid conjugate vaccine (TCV)</p>
-<p><span class="label">Proposed Solution:</span> We estimated seroincidence in conflict-affected Angumu Health Zone, Ituri Province. Methods: We conducted a cross-sectional serosurvey across 14 health areas within an operational malaria intervention survey in April-May 2024</p>
-<p><span class="label">Key Impact:</span> Funding: Medecins Sans Frontieres, Operational Centre Geneva</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.11.19.767787v1">MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.19.767787">10.64898/2026.11.19.767787</a> · Score: <code>████░░░░░░</code> 0.441</p>
+<p><span class="label">Core Problem:</span> The composition and dynamics of microbial communities are shaped by complex ecological interactions among taxa, yet most existing microbiome foundation models rely largely on the categorical identity of microbial taxa, giving limited attention to the association structure and quantitative abundance within communities</p>
+<p><span class="label">Proposed Solution:</span> Here we present Microbial Interaction Network (MINet), a microbiome foundation model that integrates microbial co-occurrence priors with an abundance-aware mechanism. Specifically, we construct a large-scale microbial co-occurrence network from the standardized data of the Earth Microbiome Project (EMP) to provide co-occurrence-based association priors for the model, and then pretrain MINet autoregressively on more than 260,000 microbiome samples (MicroCorpus-260K)</p>
+<p><span class="label">Key Impact:</span> These findings demonstrate that explicitly incorporating microbial co-occurrence priors and abundance information into pretraining can effectively enhance the representational capacity and ecological plausibility of microbiome foundation models, providing a new modelling paradigm for community-scale microbiome analysis</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.11.25.26368982v1">Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.26368982">10.64898/2026.11.25.26368982</a> · Score: <code>██░░░░░░░░</code> 0.244</p>
-<p><span class="label">Core Problem:</span> Seasonal influenza and SARS-CoV-2 continue to cause substantial disease burden, particularly among older adults</p>
-<p><span class="label">Proposed Solution:</span> The potential public health and economic impact of introducing combined enhanced influenza/COVID-19 vaccine, mRNA-1083, was assessed, for adults [&amp;ge;]65 years, versus separate high-dose inactivated influenza vaccine (HD-IIV) and BNT162b2 COVID-19 vaccination. A static decision-tree health economic model for France evaluated five value dimensions with mRNA-1083, in a stepwise approach, during an average post-pandemic season</p>
-<p><span class="label">Key Impact:</span> Results support that mRNA-1083 may improve seasonal respiratory vaccination by combining convenience, health system efficiency and potential for improved protection, higher coverage, and better influenza strain matching in a single injection</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.27.768997v1">Using deep learning to estimate the shifting mutational fitness landscape of SARS-CoV-2 spike along a phylogeny</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.768997">10.64898/2026.11.27.768997</a> · Score: <code>████░░░░░░</code> 0.415</p>
+<p><span class="label">Core Problem:</span> A longstanding challenge in evolutionary biology is to determine the fitness effects of mutations, and how they change during evolution</p>
+<p><span class="label">Proposed Solution:</span> For SARS-CoV-2, millions of naturally evolved viral sequences are available. Bloom and Neher devised a method to estimate the effects of mutations from these sequences</p>
+<p><span class="label">Key Impact:</span> Overall, we show how deep learning can be used to estimate a shifting fitness landscape from millions of viral sequences</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-4">
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.05.25.727473v2">Protozoan Anaerobic Metabolism Emits Acetaldehyde as a Volatile Infochemical Driving Bacterial Biofilm Dispersal</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.05.25.727473">10.64898/2026.05.25.727473</a> · Score: <code>████░░░░░░</code> 0.408</p>
+<p><span class="label">Core Problem:</span> Entamoeba histolytica (Eh) is a formidable intestinal pathogen, yet the ecological principles governing its invasion of the gut microbiome remain elusive</p>
+<p><span class="label">Proposed Solution:</span> Upon colonization, Eh encounters resident bacteria typically sequestered within aggregates and biofilms. While Eh utilizes cysteine proteinases to degrade biofilm matrices and access bacterial prey, the strategies bacteria employ to sense and evade this predation are largely unknown</p>
+<p><span class="label">Key Impact:</span> Our findings reveal that commensal bacteria exploit the unique metabolic signature of anaerobic parasites to coordinate defensive behaviours, highlighting how inter-kingdom signalling shapes microbiome architecture during infection</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-5">
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769439v1">Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769439">10.64898/2026.11.26.769439</a> · Score: <code>████░░░░░░</code> 0.395</p>
+<p><span class="label">Core Problem:</span> Bacteriophages (phages) must evade host defense systems and redirect cellular resources to support viral replication</p>
+<p><span class="label">Proposed Solution:</span> The virulent phage ICP1 is a persistent predator of Vibrio cholerae in both human hosts and aquatic environments, yet the genetic factors underlying its infection cycle remain incompletely defined. Here, we developed a transposon mutagenesis platform for ICP1 and applied transposon sequencing (Tn-seq) to identify genes required for infection across host strains and environmental conditions</p>
+<p><span class="label">Key Impact:</span> Together, these results help establish Tn-seq as a powerful approach for defining ICP1 gene requirements while highlighting the need to validate subtle conditional fitness effects</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.11.25.26368960">ViDAS: Timely and Granular Estimation of Respiratory Virus Distributions in SARI Surveillance in Brazil</a><span class="history-date">Nov 28, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.25.26368982">Potential public health and economic impact of influenza and COVID-19 multicomponent vaccination (mRNA-1083) for adults aged 65 years and older in France</a><span class="history-date">Nov 28, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.25.26368987">Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey</a><span class="history-date">Nov 28, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.04.29.26351683">DNA capture and amplicon enrichment approaches for next-generation sequencing of Mycoplasma genitalium directly from clinical samples</a><span class="history-date">Nov 27, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.23.26368566">Genetic variants associated with 90-day survival in sepsis patients</a><span class="history-date">Nov 27, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.25.769107">Olfactory epithelium local proteomic during SARS-CoV-2 infection in hamsters</a><span class="history-date">Nov 27, 2026</span></li>
@@ -1424,7 +1479,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-11-28T11:29:17 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-11-29T10:02:49 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
