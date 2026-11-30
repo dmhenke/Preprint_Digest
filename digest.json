@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-11-29T10:02:49.586904+00:00",
+  "generated_utc": "2026-11-30T10:01:38.435621+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics",
-          "doi": "10.64898/2026.11.18.767106",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767106v1",
+          "title": "Template-based RNA structure prediction advanced through a blind code competition",
+          "doi": "10.64898/2025.12.30.696949",
+          "url": "https://www.biorxiv.org/content/10.64898/2025.12.30.696949v2",
           "source": "biorxiv",
-          "score": 0.5088
+          "score": 0.4377
         },
         {
           "rank": 2,
-          "title": "Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra",
-          "doi": "10.64898/2026.11.19.767847",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767847v1",
+          "title": "General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs",
+          "doi": "10.64898/2026.04.10.717786",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.04.10.717786v2",
           "source": "biorxiv",
-          "score": 0.466
+          "score": 0.4357
         },
         {
           "rank": 3,
-          "title": "Virtual Transcriptomics from Routine Histopathology Reveals Metastasis-Associated Programs and Molecular Risk States in Triple-Negative Breast Cancer",
-          "doi": "10.64898/2026.11.25.769294",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769294v1",
-          "source": "biorxiv",
-          "score": 0.4606
+          "title": "Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease",
+          "doi": "10.64898/2026.11.26.26369027",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369027v1",
+          "source": "medrxiv",
+          "score": 0.4088
         },
         {
           "rank": 4,
-          "title": "FunDLM: A Foundation DNA Language Model for Fungi",
-          "doi": "10.64898/2026.11.26.769524",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769524v1",
+          "title": "Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters",
+          "doi": "10.64898/2026.11.28.769752",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769752v1",
           "source": "biorxiv",
-          "score": 0.4561
+          "score": 0.3998
         },
         {
           "rank": 5,
-          "title": "Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers",
-          "doi": "10.64898/2025.12.11.693590",
-          "url": "https://www.biorxiv.org/content/10.64898/2025.12.11.693590v3",
+          "title": "An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system",
+          "doi": "10.64898/2026.11.26.769381",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769381v1",
           "source": "biorxiv",
-          "score": 0.4541
+          "score": 0.3975
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Reference genomes for Australian Cryptosporidium hominis and C. parvum from humans",
-          "doi": "10.64898/2026.11.26.769394",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769394v1",
-          "source": "biorxiv",
-          "score": 0.5098
+          "title": "Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial",
+          "doi": "10.64898/2026.11.24.26368765",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368765v1",
+          "source": "medrxiv",
+          "score": 0.3488
         },
         {
           "rank": 2,
-          "title": "MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information",
-          "doi": "10.64898/2026.11.19.767787",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767787v1",
+          "title": "BiomeGPT: A taxonomy-aware foundation model for the human microbiome",
+          "doi": "10.64898/2026.01.05.697599",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.01.05.697599v2",
           "source": "biorxiv",
-          "score": 0.4408
+          "score": 0.3374
         },
         {
           "rank": 3,
-          "title": "Using deep learning to estimate the shifting mutational fitness landscape of SARS-CoV-2 spike along a phylogeny",
-          "doi": "10.64898/2026.11.27.768997",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.768997v1",
+          "title": "XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases",
+          "doi": "10.64898/2025.12.22.696015",
+          "url": "https://www.biorxiv.org/content/10.64898/2025.12.22.696015v3",
           "source": "biorxiv",
-          "score": 0.4151
+          "score": 0.332
         },
         {
           "rank": 4,
-          "title": "Protozoan Anaerobic Metabolism Emits Acetaldehyde as a Volatile Infochemical Driving Bacterial Biofilm Dispersal",
-          "doi": "10.64898/2026.05.25.727473",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.05.25.727473v2",
+          "title": "Unexpected population structure and plant-pathogen interaction as revealed by very large-scale molecular and biological analyses of Leptosphaeria maculans avirulence genes in France",
+          "doi": "10.64898/2026.11.27.769512",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769512v1",
           "source": "biorxiv",
-          "score": 0.4084
+          "score": 0.3162
         },
         {
           "rank": 5,
-          "title": "Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1",
-          "doi": "10.64898/2026.11.26.769439",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769439v1",
-          "source": "biorxiv",
-          "score": 0.3951
+          "title": "Possible explanations for the discrepancy between randomised trials and observational studies of the effectiveness of 4CMenB vaccine against gonorrhoea: a modelling study",
+          "doi": "10.64898/2026.11.27.26369132",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369132v1",
+          "source": "medrxiv",
+          "score": 0.3097
         }
       ]
     }
