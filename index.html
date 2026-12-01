@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>November 30, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 01, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">Template-based RNA structure prediction advanced through a blind code competition</a></li>
-  <li><a href="#core-article-2">General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs</a></li>
-  <li><a href="#core-article-3">Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease</a></li>
-  <li><a href="#core-article-4">Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters</a></li>
-  <li><a href="#core-article-5">An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system</a></li>
+  <li><a href="#core-article-1">Interpretable pathway-informed deep learning decodes context-specific cancer dependencies</a></li>
+  <li><a href="#core-article-2">seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes</a></li>
+  <li><a href="#core-article-3">Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers</a></li>
+  <li><a href="#core-article-4">Integration of chemical structure and cellular morphology into machine learning models for virtual screening</a></li>
+  <li><a href="#core-article-5">scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2025.12.30.696949v2">Template-based RNA structure prediction advanced through a blind code competition</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2025.12.30.696949">10.64898/2025.12.30.696949</a> · Score: <code>████░░░░░░</code> 0.438</p>
-<p><span class="label">Core Problem:</span> Automatically predicting RNA 3D structure from sequence remains an unsolved challenge in biology and biotechnology</p>
-<p><span class="label">Proposed Solution:</span> Here, we describe a Kaggle code competition engaging over 1700 teams and 43 previously unreleased structures to tackle this challenge. The top three submitted algorithms achieved scores within statistical error of the winners of the recent CASP16 competition</p>
-<p><span class="label">Key Impact:</span> These results suggest a growing importance of template-based modeling in RNA structure prediction</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.27.769209v1">Interpretable pathway-informed deep learning decodes context-specific cancer dependencies</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.769209">10.64898/2026.11.27.769209</a> · Score: <code>█████░░░░░</code> 0.527</p>
+<p><span class="label">Core Problem:</span> Cancer vulnerabilities are highly context dependent, yet the biological mechanisms linking cellular states to gene essentiality remain incompletely understood</p>
+<p><span class="label">Proposed Solution:</span> Here, we develop PathDep, an interpretable pathway-informed deep learning framework that predicts context-specific gene dependencies while uncovering the molecular programs that govern these vulnerabilities. The model integrates pathway activity profiles of cancer cells with pathway-based functional representations of knockout genes and leverages contrastive pretraining to learn biologically informative gene embeddings from independent CRISPR screening datasets</p>
+<p><span class="label">Key Impact:</span> Together, PathDep bridges predictive modeling and mechanistic interpretation to advance the discovery and therapeutic translation of context-specific cancer dependencies</p>
 <p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.04.10.717786v2">General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.04.10.717786">10.64898/2026.04.10.717786</a> · Score: <code>████░░░░░░</code> 0.436</p>
-<p><span class="label">Core Problem:</span> Whole-genome sequencing (WGS) of biobank-scale cohorts have generated datasets that traditional tabular genotype formats cannot efficiently store or analyze</p>
-<p><span class="label">Proposed Solution:</span> Genotype Representation Graphs (GRGs) offer a compelling alternative: a biologically-motivated, hierarchical, graph-based representation that compactly and losslessly encodes the genotypes, and that supports computation directly on the graph rather than on a materialized genotype matrix. Here we introduce two advances that together make GRG a practical foundation for biobank-scale population and statistical genetics</p>
-<p><span class="label">Key Impact:</span> Together, GRG v2 and grapp enable a level of scalability and methodological flexibility that is not achievable with traditional genotype formats</p>
-<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.769941v1">seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.769941">10.64898/2026.11.29.769941</a> · Score: <code>█████░░░░░</code> 0.521</p>
+<p><span class="label">Core Problem:</span> Single-cell multi-omics (scMultiomics) technologies with paired transcriptome and chromatin accessibility bring great promise to identify the master regulators of cellular differentiation or disease occurrence</p>
+<p><span class="label">Proposed Solution:</span> However, existing methods for inferring cellular activity landscapes of transcription factors (TF) are hindered by the high data sparsity and incompleteness of annotated sequence motifs. Here, we introduce seqMAE, a DNA sequence-based deep learning method that utilizes TF&#x27;s RNAs and chromatin accessibility in scMultiomics to decode the binding of hundreds of TFs in each cell and each region</p>
+<p><span class="label">Key Impact:</span> Overall, our model may contribute to regulatory analysis for broad biological systems</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.11.26.26369027v1">Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.26369027">10.64898/2026.11.26.26369027</a> · Score: <code>████░░░░░░</code> 0.409</p>
-<p><span class="label">Core Problem:</span> Introduction</p>
-<p><span class="label">Proposed Solution:</span> Anemia of chronic kidney disease results mainly from insufficient kidney production of erythropoietin (EPO). EPO-producing cells are well characterized in rodents, but little is known about them in the human kidney</p>
-<p><span class="label">Key Impact:</span> These cells are scarce in injured and inflamed tissue, and their genes provide candidate markers of human EPO-producing cells</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1">Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.769864">10.64898/2026.11.29.769864</a> · Score: <code>█████░░░░░</code> 0.492</p>
+<p><span class="label">Core Problem:</span> Phosphoproteomics reveals which oncogenic pathways are active and whether kinase inhibitors inhibit their targets, information that DNA and RNA sequencing cannot provide</p>
+<p><span class="label">Proposed Solution:</span> However, existing phosphoproteomic datasets cover few cancer types, patients and treatments; because mass spectrometry requires substantial fresh-frozen tissue and specialized instrumentation, it remains impractical for randomized clinical trials and large-scale population studies. Computational methods that infer phosphorylation from transcriptomes are therefore needed, yet existing methods fail on patients and sites absent from training</p>
+<p><span class="label">Key Impact:</span> Our results establish decoding phosphorylation from transcriptomes as a scalable approach to study kinase signaling, drug response and clinical outcomes</p>
+<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.28.769752v1">Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.28.769752">10.64898/2026.11.28.769752</a> · Score: <code>████░░░░░░</code> 0.400</p>
-<p><span class="label">Core Problem:</span> Genetically identical cells in the same environment differ in gene expression</p>
-<p><span class="label">Proposed Solution:</span> For some genes, differences persist across cell divisions. Available methods identify such memory genes using different statistics and have never been compared on the same cells</p>
-<p><span class="label">Key Impact:</span> Expression memory therefore has a hitherto unappreciated function: predicting how strongly a gene responds to perturbation</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769553v1">Integration of chemical structure and cellular morphology into machine learning models for virtual screening</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769553">10.64898/2026.11.26.769553</a> · Score: <code>█████░░░░░</code> 0.479</p>
+<p><span class="label">Core Problem:</span> Cell Painting (CP) is a widely adopted technology for studying cellular responses to chemical perturbations that support early drug stage drug discovery campaigns</p>
+<p><span class="label">Proposed Solution:</span> Here, we present a strategy for integrating CP data with chemical structure into predictive machine learning models of compound activity that are suitable for virtual screening campaigns. The approach combines clustering on CP space, which labels compounds according to their phenotypic endpoints, with supervised classification models trained on chemical structure data</p>
+<p><span class="label">Key Impact:</span> Our approach can be readily adapted to a range of disease-specific CP datasets, enabling drug screening teams to extend their workflows with predictive machine learning models trained on their existing data</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769381v1">An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769381">10.64898/2026.11.26.769381</a> · Score: <code>████░░░░░░</code> 0.398</p>
-<p><span class="label">Core Problem:</span> Genome editing technologies, such as CRISPR/Cas9, have revolutionized life science research</p>
-<p><span class="label">Proposed Solution:</span> However, their application can be constrained by protospacer-adjacent motif (PAM) requirements and complex intellectual property frameworks. Here, we established an RNA-guided genome editing platform, Universal CRNA-guided GE AssemblY (UCAY), which uses a FokI-Nova fusion protein recruited to target sequences through guide RNA containing UCAY motifs</p>
-<p><span class="label">Key Impact:</span> These findings demonstrate the feasibility of UCAY-mediated genome editing in mammalian cells and embryos and establish UCAY as a versatile alternative platform for future biomedical and industrial applications</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.770017v1">scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.770017">10.64898/2026.11.29.770017</a> · Score: <code>█████░░░░░</code> 0.454</p>
+<p><span class="label">Core Problem:</span> We present scPrior, a fully synthetic single-cell prior for training prior fitted networks (PFNs)</p>
+<p><span class="label">Proposed Solution:</span> Unlike simulators that reproduce existing datasets, scPrior simulates biological and technical variation through randomly instantiated hierarchical models of gene expression without persistent gene identities. A model trained on it interprets each gene&#x27;s role from the supplied context alone and generalizes to unseen data better than most foundation models trained on experimental data</p>
+<p><span class="label">Key Impact:</span> 745), and its single-nucleus predictions tracked tangle density beyond the plaque label</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2025.12.30.696949">Template-based RNA structure prediction advanced through a blind code competition</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.04.10.717786">General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.26.26369027">Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.26.769381">An RNA-guided genome editing tool for mammalian cells and embryos: Universal CRNA-guided GE AssemblY (UCAY) system</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.28.769752">Memory genes respond strongly to genetic perturbations and have CpG-depleted promoters</a><span class="history-date">Nov 30, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2025.12.11.693590">Single-cell transcriptomics reveals conserved embryonic-like cell populations in different human cancers</a><span class="history-date">Nov 29, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.18.767106">NovAST: a deep learning framework for automated label transfer and novel cell type discovery in spatial transcriptomics</a><span class="history-date">Nov 29, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.19.767847">Instrument-specific learning improves de novo peptide sequencing from timsTOF spectra</a><span class="history-date">Nov 29, 2026</span></li>
@@ -1014,64 +1019,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial</a></li>
-  <li><a href="#virology-article-2">BiomeGPT: A taxonomy-aware foundation model for the human microbiome</a></li>
-  <li><a href="#virology-article-3">XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases</a></li>
-  <li><a href="#virology-article-4">Unexpected population structure and plant-pathogen interaction as revealed by very large-scale molecular and biological analyses of Leptosphaeria maculans avirulence genes in France</a></li>
-  <li><a href="#virology-article-5">Possible explanations for the discrepancy between randomised trials and observational studies of the effectiveness of 4CMenB vaccine against gonorrhoea: a modelling study</a></li>
+  <li><a href="#virology-article-1">SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis</a></li>
+  <li><a href="#virology-article-2">CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization</a></li>
+  <li><a href="#virology-article-3">Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab</a></li>
+  <li><a href="#virology-article-4">Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains</a></li>
+  <li><a href="#virology-article-5">An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.11.24.26368765v1">Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.24.26368765">10.64898/2026.11.24.26368765</a> · Score: <code>███░░░░░░░</code> 0.349</p>
-<p><span class="label">Core Problem:</span> With the rollout of effective liver-stage vaccines against Plasmodium falciparum (P</p>
-<p><span class="label">Proposed Solution:</span> falciparum) malaria across sub-Saharan Africa, a major concern is that parasite populations might evolve genetic forms of vaccine resistance. Here, we describe a pilot project to sequence the PfCSP gene, which encodes the major immunological target of the currently approved vaccines, and nine other gene regions in infections of children in the R21/Matrix-M vaccine Phase III trial</p>
-<p><span class="label">Key Impact:</span> The methods described here are now being applied across more than 4,500 trial timepoints in the R21/Matrix-M Phase III study</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.28.768937v1">SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.28.768937">10.64898/2026.11.28.768937</a> · Score: <code>████░░░░░░</code> 0.427</p>
+<p><span class="label">Core Problem:</span> B and T cells are critical components of the adaptive immune system and function by recognizing molecular structures through genetically diverse receptors</p>
+<p><span class="label">Proposed Solution:</span> Sequencing of B and T cell receptors (BCRs/TCRs), often called adaptive immune receptor repertoire (AIRR) sequencing, is essential for studies identifying and tracking B/T cell clones. New spatial AIRR (spAIRR) technologies can recover AIRR sequences alongside spatial transcriptomics in 2D tissue sections, revealing clonal organization within tissues</p>
+<p><span class="label">Key Impact:</span> Together, these findings establish SIRUP as a comprehensive framework for spAIRR analysis and reveal distinct patterns of clonal organization and evolution in MG</p>
 <p><span class="label">Methodology:</span> Long-Read techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.01.05.697599v2">BiomeGPT: A taxonomy-aware foundation model for the human microbiome</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.01.05.697599">10.64898/2026.01.05.697599</a> · Score: <code>███░░░░░░░</code> 0.337</p>
-<p><span class="label">Core Problem:</span> The human microbiome encodes rich information about host health, yet current analysis pipelines remain narrowly optimized for individual tasks</p>
-<p><span class="label">Proposed Solution:</span> This limits our ability to gain a thorough view of how the microbiome impacts health and disease. Here, we introduce BiomeGPT, a taxonomy-aware microbiome foundation model pretrained on 13,500 human metagenomes spanning 34 phenotypes, including healthy and 33 diseases, to learn species-level representations of microbiome composition</p>
-<p><span class="label">Key Impact:</span> By providing a unified, scalable framework for microbiome representation learning and prediction, BiomeGPT enables new avenues for investigating microbiome-host phenotype relationships across diverse clinical contexts</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769085v1">CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769085">10.64898/2026.11.26.769085</a> · Score: <code>████░░░░░░</code> 0.422</p>
+<p><span class="label">Core Problem:</span> Whole-genome sequencing of bacterial isolates enables high-resolution strain genotyping for epidemiological surveillance and outbreak investigations</p>
+<p><span class="label">Proposed Solution:</span> To convert sequences into comparable genotypes, multilocus sequence typing (MLST) and its more discriminatory extension, known as core genome MLST (cgMLST), record allele identifiers found in genomes at predefined sets of loci, known as schemes. Reference nomenclature platforms provide definitions of alleles and their unique combinations, known as sequence types</p>
+<p><span class="label">Key Impact:</span> org/workflow/cgmlst-bacterial-genome-main</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2025.12.22.696015v3">XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2025.12.22.696015">10.64898/2025.12.22.696015</a> · Score: <code>███░░░░░░░</code> 0.332</p>
-<p><span class="label">Core Problem:</span> XTree is a k-mer-based aligner enabling rapid, memory-efficient alignment of sequencing reads to whole-genome reference databases with up to millions of genomes</p>
-<p><span class="label">Proposed Solution:</span> Here, we detail XTree&#x27;s performance on short and long read sequencing data and demonstrate its high accuracy across diverse bacterial, viral, and eukaryotic genomes. Benchmarking demonstrates superior and/or comparable precision and recall over existing tools, with more scalable indexing and efficient memory mapping</p>
-<p><span class="label">Key Impact:</span> 6 million, quality-controlled, viral genomes</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.25.769095v1">Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.769095">10.64898/2026.11.25.769095</a> · Score: <code>████░░░░░░</code> 0.401</p>
+<p><span class="label">Core Problem:</span> Crimean-Congo hemorrhagic fever (CCHF) virus infection can result in a severe and deadly disease in humans</p>
+<p><span class="label">Proposed Solution:</span> There are currently no specific countermeasures, so the virus has to be handled in a high-containment, Biosafety Level 4 (BSL-4) laboratory. This is limiting the research and some diagnostic assays to a few labs in the world</p>
+<p><span class="label">Key Impact:</span> Key words: Crimean-Congo hemorrhagic fever virus, CCHFV, Virus-like particles, VLP, Transfection, Neutralization, BSL-2</p>
+<p><span class="label">Methodology:</span> Neutralization Assay techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.27.769512v1">Unexpected population structure and plant-pathogen interaction as revealed by very large-scale molecular and biological analyses of Leptosphaeria maculans avirulence genes in France</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.769512">10.64898/2026.11.27.769512</a> · Score: <code>███░░░░░░░</code> 0.316</p>
-<p><span class="label">Core Problem:</span> BACKGROUND: Rational management of rapeseed (Brassica napus) varieties resistant to the fungus Leptosphaeria maculans requires regular estimates of virulent isolate proportions in field populations</p>
-<p><span class="label">Proposed Solution:</span> This paper describes a large-scale survey of French L. maculans populations conducted in 2022-23 at 11 sites</p>
-<p><span class="label">Key Impact:</span> It led us to propose a schedule and sampling scheme for further surveys</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770121v1">Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770121">10.64898/2026.11.30.770121</a> · Score: <code>████░░░░░░</code> 0.380</p>
+<p><span class="label">Core Problem:</span> The adaptive immune receptor repertoire (AIRR) is encoded by T cell receptor (TCR) and B cell receptor (BCR) genes that recognize antigens through the process of V(D)J recombination and comprise the foundation of adaptive immunity</p>
+<p><span class="label">Proposed Solution:</span> Reliable sequencing and annotation of the germline alleles of these genes are fundamental for any immunological research. Nevertheless, AIRR loci pose problems due to their highly repetitive and polymorphic nature, which makes them uncharacterizable via standard short-read sequencing</p>
+<p><span class="label">Key Impact:</span> In the future, such a map of germline immune receptor genes (gAIRR) is intended to be combined with HLA genotypes and data on expressed immune receptor repertoire (exprAIRR) to create a new framework allowing the analysis of the links between genotype and the immune system functioning and decoding different immune receptor associated phenotypes including autoimmune diseases, susceptibility to infections, adverse drug reactions, transplantation, vaccination and prognosis and treatment of cancer</p>
+<p><span class="label">Methodology:</span> Long-Read techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.medrxiv.org/content/10.64898/2026.11.27.26369132v1">Possible explanations for the discrepancy between randomised trials and observational studies of the effectiveness of 4CMenB vaccine against gonorrhoea: a modelling study</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.26369132">10.64898/2026.11.27.26369132</a> · Score: <code>███░░░░░░░</code> 0.310</p>
-<p><span class="label">Core Problem:</span> Background Evidence from observational studies suggests that the 4CMenB vaccine offers cross-protection against gonorrhoea</p>
-<p><span class="label">Proposed Solution:</span> On this basis, England implemented a targeted national 4CMenB programme, but recent randomised controlled trials (RCTs) have found little evidence of protection. Proposed explanations include confounding of the observational studies and biological mechanisms; we investigated the latter</p>
-<p><span class="label">Key Impact:</span> Stratified analyses of protection could shed light on the mechanisms</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.27.769675v1">An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.769675">10.64898/2026.11.27.769675</a> · Score: <code>████░░░░░░</code> 0.363</p>
+<p><span class="label">Core Problem:</span> Rapid adaptation in microbial pathogens is often driven by expansive pangenomes, where large portions of the genome exhibit presence-absence variation</p>
+<p><span class="label">Proposed Solution:</span> However, fully capturing this genetic diversity remains a major bottleneck in studying emerging pathogen traits. Here, we present a graph-based pangenome for Zymoseptoria tritici, a major fungal pathogen of wheat</p>
+<p><span class="label">Key Impact:</span> This work introduces the first graph-based pangenome of a highly diverse fungal pathogen, providing a powerful resource for uncovering the genetic basis of adaptation</p>
+<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2025.12.22.696015">XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.01.05.697599">BiomeGPT: A taxonomy-aware foundation model for the human microbiome</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.24.26368765">Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.27.26369132">Possible explanations for the discrepancy between randomised trials and observational studies of the effectiveness of 4CMenB vaccine against gonorrhoea: a modelling study</a><span class="history-date">Nov 30, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.27.769512">Unexpected population structure and plant-pathogen interaction as revealed by very large-scale molecular and biological analyses of Leptosphaeria maculans avirulence genes in France</a><span class="history-date">Nov 30, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.05.25.727473">Protozoan Anaerobic Metabolism Emits Acetaldehyde as a Volatile Infochemical Driving Bacterial Biofilm Dispersal</a><span class="history-date">Nov 29, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.19.767787">MINet: a microbiome foundation model integrating microbial co-occurrence priors with abundance information</a><span class="history-date">Nov 29, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.26.769394">Reference genomes for Australian Cryptosporidium hominis and C. parvum from humans</a><span class="history-date">Nov 29, 2026</span></li>
@@ -1489,7 +1499,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-11-30T10:01:38 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-01T10:04:02 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
