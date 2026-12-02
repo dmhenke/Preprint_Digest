@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-01T10:04:02.318973+00:00",
+  "generated_utc": "2026-12-02T10:04:01.623055+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Interpretable pathway-informed deep learning decodes context-specific cancer dependencies",
-          "doi": "10.64898/2026.11.27.769209",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769209v1",
+          "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+          "doi": "10.64898/2026.03.04.709491",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2",
           "source": "biorxiv",
-          "score": 0.5272
+          "score": 0.6125
         },
         {
           "rank": 2,
-          "title": "seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes",
-          "doi": "10.64898/2026.11.29.769941",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769941v1",
-          "source": "biorxiv",
-          "score": 0.5214
+          "title": "Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development",
+          "doi": "10.64898/2026.11.27.26368971",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1",
+          "source": "medrxiv",
+          "score": 0.5183
         },
         {
           "rank": 3,
-          "title": "Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers",
-          "doi": "10.64898/2026.11.29.769864",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1",
+          "title": "Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification",
+          "doi": "10.64898/2026.11.30.770338",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770338v1",
           "source": "biorxiv",
-          "score": 0.4916
+          "score": 0.4732
         },
         {
           "rank": 4,
-          "title": "Integration of chemical structure and cellular morphology into machine learning models for virtual screening",
-          "doi": "10.64898/2026.11.26.769553",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769553v1",
+          "title": "pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs",
+          "doi": "10.64898/2026.11.30.770270",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770270v1",
           "source": "biorxiv",
-          "score": 0.4788
+          "score": 0.4683
         },
         {
           "rank": 5,
-          "title": "scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species",
-          "doi": "10.64898/2026.11.29.770017",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770017v1",
+          "title": "AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification",
+          "doi": "10.64898/2026.11.30.770110",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770110v1",
           "source": "biorxiv",
-          "score": 0.4537
+          "score": 0.4476
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis",
-          "doi": "10.64898/2026.11.28.768937",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.768937v1",
+          "title": "Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection",
+          "doi": "10.64898/2026.11.29.770063",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770063v1",
           "source": "biorxiv",
-          "score": 0.4274
+          "score": 0.3416
         },
         {
           "rank": 2,
-          "title": "CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization",
-          "doi": "10.64898/2026.11.26.769085",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769085v1",
+          "title": "Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.",
+          "doi": "10.64898/2026.03.31.715617",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.03.31.715617v5",
           "source": "biorxiv",
-          "score": 0.4217
+          "score": 0.3415
         },
         {
           "rank": 3,
-          "title": "Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab",
-          "doi": "10.64898/2026.11.25.769095",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769095v1",
+          "title": "Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus",
+          "doi": "10.64898/2026.11.29.770041",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770041v1",
           "source": "biorxiv",
-          "score": 0.4012
+          "score": 0.3376
         },
         {
           "rank": 4,
-          "title": "Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains",
-          "doi": "10.64898/2026.11.30.770121",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770121v1",
+          "title": "A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy",
+          "doi": "10.64898/2026.11.30.770138",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770138v1",
           "source": "biorxiv",
-          "score": 0.3804
+          "score": 0.3365
         },
         {
           "rank": 5,
-          "title": "An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici",
-          "doi": "10.64898/2026.11.27.769675",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769675v1",
+          "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+          "doi": "10.64898/2026.11.29.769972",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972v1",
           "source": "biorxiv",
-          "score": 0.3633
+          "score": 0.3182
         }
       ]
     }

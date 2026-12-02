@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 01, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 02, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">Interpretable pathway-informed deep learning decodes context-specific cancer dependencies</a></li>
-  <li><a href="#core-article-2">seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes</a></li>
-  <li><a href="#core-article-3">Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers</a></li>
-  <li><a href="#core-article-4">Integration of chemical structure and cellular morphology into machine learning models for virtual screening</a></li>
-  <li><a href="#core-article-5">scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species</a></li>
+  <li><a href="#core-article-1">What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability</a></li>
+  <li><a href="#core-article-2">Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development</a></li>
+  <li><a href="#core-article-3">Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification</a></li>
+  <li><a href="#core-article-4">pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs</a></li>
+  <li><a href="#core-article-5">AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.27.769209v1">Interpretable pathway-informed deep learning decodes context-specific cancer dependencies</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.769209">10.64898/2026.11.27.769209</a> · Score: <code>█████░░░░░</code> 0.527</p>
-<p><span class="label">Core Problem:</span> Cancer vulnerabilities are highly context dependent, yet the biological mechanisms linking cellular states to gene essentiality remain incompletely understood</p>
-<p><span class="label">Proposed Solution:</span> Here, we develop PathDep, an interpretable pathway-informed deep learning framework that predicts context-specific gene dependencies while uncovering the molecular programs that govern these vulnerabilities. The model integrates pathway activity profiles of cancer cells with pathway-based functional representations of knockout genes and leverages contrastive pretraining to learn biologically informative gene embeddings from independent CRISPR screening datasets</p>
-<p><span class="label">Key Impact:</span> Together, PathDep bridges predictive modeling and mechanistic interpretation to advance the discovery and therapeutic translation of context-specific cancer dependencies</p>
-<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2">What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.03.04.709491">10.64898/2026.03.04.709491</a> · Score: <code>██████░░░░</code> 0.612</p>
+<p><span class="label">Core Problem:</span> Foundation models trained on protein and DNA sequences are increasingly used to interpret variants, design drugs, and predict gene regulation</p>
+<p><span class="label">Proposed Solution:</span> Existing methods can reveal what biological information these models encode, leaving open how that information shapes their predictions. Sparse autoencoders decompose model activations into features, with only a small subset active for a given input</p>
+<p><span class="label">Key Impact:</span> This framework clarifies when a recovered feature can help explain a model&#x27;s predictions and when it can guide an experiment in biology</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.769941v1">seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.769941">10.64898/2026.11.29.769941</a> · Score: <code>█████░░░░░</code> 0.521</p>
-<p><span class="label">Core Problem:</span> Single-cell multi-omics (scMultiomics) technologies with paired transcriptome and chromatin accessibility bring great promise to identify the master regulators of cellular differentiation or disease occurrence</p>
-<p><span class="label">Proposed Solution:</span> However, existing methods for inferring cellular activity landscapes of transcription factors (TF) are hindered by the high data sparsity and incompleteness of annotated sequence motifs. Here, we introduce seqMAE, a DNA sequence-based deep learning method that utilizes TF&#x27;s RNAs and chromatin accessibility in scMultiomics to decode the binding of hundreds of TFs in each cell and each region</p>
-<p><span class="label">Key Impact:</span> Overall, our model may contribute to regulatory analysis for broad biological systems</p>
-<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1">Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.26368971">10.64898/2026.11.27.26368971</a> · Score: <code>█████░░░░░</code> 0.518</p>
+<p><span class="label">Core Problem:</span> Background: Accurate classification of pulmonary nodules according to their malignant potential is essential for early lung cancer detection and clinical management</p>
+<p><span class="label">Proposed Solution:</span> Although low-dose computed tomography (LDCT) has substantially improved pulmonary nodule detection, its relatively high false-positive rate remains a major obstacle to accurately distinguishing benign lesions from malignant nodules. In the National Lung Screening Trial (NLST), 96</p>
+<p><span class="label">Key Impact:</span> This study not only provides new potential blood markers for precise diagnosis of benign and malignant pulmonary nodules, but also offers new research ideas for multi-omics data-driven early screening and precision diagnosis of lung cancer</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.769864v1">Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.769864">10.64898/2026.11.29.769864</a> · Score: <code>█████░░░░░</code> 0.492</p>
-<p><span class="label">Core Problem:</span> Phosphoproteomics reveals which oncogenic pathways are active and whether kinase inhibitors inhibit their targets, information that DNA and RNA sequencing cannot provide</p>
-<p><span class="label">Proposed Solution:</span> However, existing phosphoproteomic datasets cover few cancer types, patients and treatments; because mass spectrometry requires substantial fresh-frozen tissue and specialized instrumentation, it remains impractical for randomized clinical trials and large-scale population studies. Computational methods that infer phosphorylation from transcriptomes are therefore needed, yet existing methods fail on patients and sites absent from training</p>
-<p><span class="label">Key Impact:</span> Our results establish decoding phosphorylation from transcriptomes as a scalable approach to study kinase signaling, drug response and clinical outcomes</p>
-<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770338v1">Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770338">10.64898/2026.11.30.770338</a> · Score: <code>█████░░░░░</code> 0.473</p>
+<p><span class="label">Core Problem:</span> The striatum plays critical roles in motor coordination, executive function, and reward learning</p>
+<p><span class="label">Proposed Solution:</span> At the molecular level, striatal neurogenesis is governed by spatiotemporally precise gene expression programs that are orchestrated by master transcription factors (TFs) operating within defined progenitor populations. Notably, a host of neurodevelopmental disorders (NDDs) are associated with mutations in these TFs and are characterized by motor, cognitive, and reward-related behavioral dysfunction, thus implicating the striatum in their pathophysiology</p>
+<p><span class="label">Key Impact:</span> These findings expand our fundamental understanding of striatal development and provide a rationale for examining transcriptional dysfunction in the striatum as a driver of neurodevelopmental pathology</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769553v1">Integration of chemical structure and cellular morphology into machine learning models for virtual screening</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769553">10.64898/2026.11.26.769553</a> · Score: <code>█████░░░░░</code> 0.479</p>
-<p><span class="label">Core Problem:</span> Cell Painting (CP) is a widely adopted technology for studying cellular responses to chemical perturbations that support early drug stage drug discovery campaigns</p>
-<p><span class="label">Proposed Solution:</span> Here, we present a strategy for integrating CP data with chemical structure into predictive machine learning models of compound activity that are suitable for virtual screening campaigns. The approach combines clustering on CP space, which labels compounds according to their phenotypic endpoints, with supervised classification models trained on chemical structure data</p>
-<p><span class="label">Key Impact:</span> Our approach can be readily adapted to a range of disease-specific CP datasets, enabling drug screening teams to extend their workflows with predictive machine learning models trained on their existing data</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770270v1">pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770270">10.64898/2026.11.30.770270</a> · Score: <code>█████░░░░░</code> 0.468</p>
+<p><span class="label">Core Problem:</span> Despite their therapeutic potential, many peptide candidates fail during clinical development due to unforeseen immunogenicity and allergenicity, leading to substantial losses in time and resources</p>
+<p><span class="label">Proposed Solution:</span> While several computational tools exist for predicting protein allergenicity, primarily within the context of food safety, there is a critical lack of methods optimized specifically for shorter peptide sequences. Here, we present a method specifically developed for predicting allergenicity of peptides</p>
+<p><span class="label">Key Impact:</span> in/raghava/algpred3/)</p>
 <p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.770017v1">scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.770017">10.64898/2026.11.29.770017</a> · Score: <code>█████░░░░░</code> 0.454</p>
-<p><span class="label">Core Problem:</span> We present scPrior, a fully synthetic single-cell prior for training prior fitted networks (PFNs)</p>
-<p><span class="label">Proposed Solution:</span> Unlike simulators that reproduce existing datasets, scPrior simulates biological and technical variation through randomly instantiated hierarchical models of gene expression without persistent gene identities. A model trained on it interprets each gene&#x27;s role from the supplied context alone and generalizes to unseen data better than most foundation models trained on experimental data</p>
-<p><span class="label">Key Impact:</span> 745), and its single-nucleus predictions tracked tangle density beyond the plaque label</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770110v1">AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770110">10.64898/2026.11.30.770110</a> · Score: <code>████░░░░░░</code> 0.448</p>
+<p><span class="label">Core Problem:</span> Motivation: Anti-CRISPR sequence diversity complicates identification</p>
+<p><span class="label">Proposed Solution:</span> We test whether homolog conditioning improves classification beyond sequence embeddings and aligned evolutionary features. Methods: To detect Anti-CRISPR sequences, we propose AcrHolo, which encodes each query with retrieved, complete, unaligned homologs using E1 and summarizes query states by their mean and standard deviation</p>
+<p><span class="label">Key Impact:</span> com/turgaybulut/AcrHolo</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.11.26.769553">Integration of chemical structure and cellular morphology into machine learning models for virtual screening</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.27.769209">Interpretable pathway-informed deep learning decodes context-specific cancer dependencies</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.29.769864">Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.29.769941">seqMAE: a sequence-based multiomics autoencoder reveals cellular transcription factor binding landscapes</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.29.770017">scPrior: a domain-specific prior boosts single-cell analysis from few labels across studies and species</a><span class="history-date">Dec 01, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2025.12.30.696949">Template-based RNA structure prediction advanced through a blind code competition</a><span class="history-date">Nov 30, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.04.10.717786">General, orders-of-magnitude faster whole-genome analysis with genotype representation graphs</a><span class="history-date">Nov 30, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.26.26369027">Single-cell-level spatial transcriptomics identifies erythropoietin-expressing fibroblasts and their tissue niche in human kidney disease</a><span class="history-date">Nov 30, 2026</span></li>
@@ -1019,64 +1024,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis</a></li>
-  <li><a href="#virology-article-2">CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization</a></li>
-  <li><a href="#virology-article-3">Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab</a></li>
-  <li><a href="#virology-article-4">Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains</a></li>
-  <li><a href="#virology-article-5">An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici</a></li>
+  <li><a href="#virology-article-1">Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection</a></li>
+  <li><a href="#virology-article-2">Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.</a></li>
+  <li><a href="#virology-article-3">Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus</a></li>
+  <li><a href="#virology-article-4">A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy</a></li>
+  <li><a href="#virology-article-5">CreatiPhage-1.5: An improved DNA language model for bacteriophages</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.28.768937v1">SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.28.768937">10.64898/2026.11.28.768937</a> · Score: <code>████░░░░░░</code> 0.427</p>
-<p><span class="label">Core Problem:</span> B and T cells are critical components of the adaptive immune system and function by recognizing molecular structures through genetically diverse receptors</p>
-<p><span class="label">Proposed Solution:</span> Sequencing of B and T cell receptors (BCRs/TCRs), often called adaptive immune receptor repertoire (AIRR) sequencing, is essential for studies identifying and tracking B/T cell clones. New spatial AIRR (spAIRR) technologies can recover AIRR sequences alongside spatial transcriptomics in 2D tissue sections, revealing clonal organization within tissues</p>
-<p><span class="label">Key Impact:</span> Together, these findings establish SIRUP as a comprehensive framework for spAIRR analysis and reveal distinct patterns of clonal organization and evolution in MG</p>
-<p><span class="label">Methodology:</span> Long-Read techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.770063v1">Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.770063">10.64898/2026.11.29.770063</a> · Score: <code>███░░░░░░░</code> 0.342</p>
+<p><span class="label">Core Problem:</span> Biodiversity monitoring is increasingly using eDNA (environmental DNA) for species detection and community analysis</p>
+<p><span class="label">Proposed Solution:</span> The use of cheap, portable Oxford Nanopore Technologies (ONT) has the potential to make these techniques more widely accessible, but studies directly comparing existing (Illumina) short read sequencing with nanopore sequencing are lacking and workflows more complicated. In this study we reanalysed existing samples by ONT sequencing and compared efficacy with qPCR for species detection of invasive and endangered species</p>
+<p><span class="label">Key Impact:</span> It could also be used as a direct plug-in replacement for many metabarcoding assays previously performed on a MiSeq</p>
+<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.11.26.769085v1">CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.26.769085">10.64898/2026.11.26.769085</a> · Score: <code>████░░░░░░</code> 0.422</p>
-<p><span class="label">Core Problem:</span> Whole-genome sequencing of bacterial isolates enables high-resolution strain genotyping for epidemiological surveillance and outbreak investigations</p>
-<p><span class="label">Proposed Solution:</span> To convert sequences into comparable genotypes, multilocus sequence typing (MLST) and its more discriminatory extension, known as core genome MLST (cgMLST), record allele identifiers found in genomes at predefined sets of loci, known as schemes. Reference nomenclature platforms provide definitions of alleles and their unique combinations, known as sequence types</p>
-<p><span class="label">Key Impact:</span> org/workflow/cgmlst-bacterial-genome-main</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.03.31.715617v5">Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.03.31.715617">10.64898/2026.03.31.715617</a> · Score: <code>███░░░░░░░</code> 0.342</p>
+<p><span class="label">Core Problem:</span> Cytobacillus comprises endospore-forming bacteria widely distributed in terrestrial environments and displaying considerable physiological and genomic diversity</p>
+<p><span class="label">Proposed Solution:</span> Here, we describe Cytobacillus pergaminensis sp. nov</p>
+<p><span class="label">Key Impact:</span> and reveal genomic traits consistent with adaptation to environmental chemical stress</p>
+<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.25.769095v1">Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.769095">10.64898/2026.11.25.769095</a> · Score: <code>████░░░░░░</code> 0.401</p>
-<p><span class="label">Core Problem:</span> Crimean-Congo hemorrhagic fever (CCHF) virus infection can result in a severe and deadly disease in humans</p>
-<p><span class="label">Proposed Solution:</span> There are currently no specific countermeasures, so the virus has to be handled in a high-containment, Biosafety Level 4 (BSL-4) laboratory. This is limiting the research and some diagnostic assays to a few labs in the world</p>
-<p><span class="label">Key Impact:</span> Key words: Crimean-Congo hemorrhagic fever virus, CCHFV, Virus-like particles, VLP, Transfection, Neutralization, BSL-2</p>
-<p><span class="label">Methodology:</span> Neutralization Assay techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.770041v1">Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.770041">10.64898/2026.11.29.770041</a> · Score: <code>███░░░░░░░</code> 0.338</p>
+<p><span class="label">Core Problem:</span> Background &amp; Aims: Natural killer (NK) cells can develop memory-like responses following viral exposure, but the mechanisms underlying antigen-specific NK cell responses to Hepatitis B virus (HBV) remain poorly defined</p>
+<p><span class="label">Proposed Solution:</span> We aimed to characterise the phenotype, function and peptide-HLA-dependent recognition of HBV-specific memory NK cells following vaccination with HBV surface antigen (HBsAg) and in chronic HBV infection. Methods: NK cells isolated from peripheral blood of HBV-vaccinated controls (VC) and individuals with chronic HBV infection (CHB) were studied using antigen-presenting cell and hepatocyte co-culture assays, peptide-HLA pentamers, 28-colour spectral flow cytometry, bulk RNA sequencing, and single-cell RNA sequencing with AbSeq surface-protein profiling</p>
+<p><span class="label">Key Impact:</span> Compared to vaccination, chronic viral HBV infection preserves immediate antigen-associated cytotoxicity but results in impaired proliferative response to HBV antigen, supporting a distinct form of human NK cell memory beyond classical NKG2C-centred adaptive NK cells</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770121v1">Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770121">10.64898/2026.11.30.770121</a> · Score: <code>████░░░░░░</code> 0.380</p>
-<p><span class="label">Core Problem:</span> The adaptive immune receptor repertoire (AIRR) is encoded by T cell receptor (TCR) and B cell receptor (BCR) genes that recognize antigens through the process of V(D)J recombination and comprise the foundation of adaptive immunity</p>
-<p><span class="label">Proposed Solution:</span> Reliable sequencing and annotation of the germline alleles of these genes are fundamental for any immunological research. Nevertheless, AIRR loci pose problems due to their highly repetitive and polymorphic nature, which makes them uncharacterizable via standard short-read sequencing</p>
-<p><span class="label">Key Impact:</span> In the future, such a map of germline immune receptor genes (gAIRR) is intended to be combined with HLA genotypes and data on expressed immune receptor repertoire (exprAIRR) to create a new framework allowing the analysis of the links between genotype and the immune system functioning and decoding different immune receptor associated phenotypes including autoimmune diseases, susceptibility to infections, adverse drug reactions, transplantation, vaccination and prognosis and treatment of cancer</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770138v1">A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770138">10.64898/2026.11.30.770138</a> · Score: <code>███░░░░░░░</code> 0.336</p>
+<p><span class="label">Core Problem:</span> Identifying antimicrobial resistance genes (ARGs) in complex metagenomic samples is challenging</p>
+<p><span class="label">Proposed Solution:</span> Therefore, assembly-free methods using long-read sequencing became popular. Here, we developed a Nextflow-implemented pipeline that identifies an ARG and leverages the full read to assign taxonomy</p>
+<p><span class="label">Key Impact:</span> Although taxonomic assignment from raw reads is difficult, this workflow demonstrates efficacy for low-prevalent environmental settings</p>
 <p><span class="label">Methodology:</span> Long-Read techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.27.769675v1">An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.769675">10.64898/2026.11.27.769675</a> · Score: <code>████░░░░░░</code> 0.363</p>
-<p><span class="label">Core Problem:</span> Rapid adaptation in microbial pathogens is often driven by expansive pangenomes, where large portions of the genome exhibit presence-absence variation</p>
-<p><span class="label">Proposed Solution:</span> However, fully capturing this genetic diversity remains a major bottleneck in studying emerging pathogen traits. Here, we present a graph-based pangenome for Zymoseptoria tritici, a major fungal pathogen of wheat</p>
-<p><span class="label">Key Impact:</span> This work introduces the first graph-based pangenome of a highly diverse fungal pathogen, providing a powerful resource for uncovering the genetic basis of adaptation</p>
-<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.769972v1">CreatiPhage-1.5: An improved DNA language model for bacteriophages</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.769972">10.64898/2026.11.29.769972</a> · Score: <code>███░░░░░░░</code> 0.318</p>
+<p><span class="label">Core Problem:</span> We present CreatiPhage 1</p>
+<p><span class="label">Proposed Solution:</span> 5, a 140. 27M parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33</p>
+<p><span class="label">Key Impact:</span> 21, shared a structural core with the experimentally resolved HK97 gp5 capsid protein</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.11.25.769095">Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.26.769085">CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.27.769675">An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.28.768937">SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis</a><span class="history-date">Dec 01, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.30.770121">Expanding the Mouse Germline Genes Encoding Adaptive Immune Receptor Repertoire (gAIRR) Reference: Novel V(D)J, Leader, and Constant Region Alleles in 19 Inbred Strains</a><span class="history-date">Dec 01, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2025.12.22.696015">XTree enables memory-efficient, accurate short- and long-read pseudoalignment to large genome databases</a><span class="history-date">Nov 30, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.01.05.697599">BiomeGPT: A taxonomy-aware foundation model for the human microbiome</a><span class="history-date">Nov 30, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.24.26368765">Pilot long-read amplicon sequencing of clinical malaria infections from the R21/Matrix-M Phase III vaccine trial</a><span class="history-date">Nov 30, 2026</span></li>
@@ -1499,7 +1509,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-01T10:04:02 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-02T10:04:01 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
