@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-02T10:04:01.623055+00:00",
+  "generated_utc": "2026-12-04T10:03:53.765195+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
-          "doi": "10.64898/2026.03.04.709491",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2",
+          "title": "Predicting T Cell Function Beyond the Transcriptome",
+          "doi": "10.64898/2026.12.02.770971",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770971v1",
           "source": "biorxiv",
-          "score": 0.6125
+          "score": 0.5388
         },
         {
           "rank": 2,
-          "title": "Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development",
-          "doi": "10.64898/2026.11.27.26368971",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1",
-          "source": "medrxiv",
-          "score": 0.5183
+          "title": "A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways",
+          "doi": "10.64898/2026.12.02.770530",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770530v1",
+          "source": "biorxiv",
+          "score": 0.5242
         },
         {
           "rank": 3,
-          "title": "Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification",
-          "doi": "10.64898/2026.11.30.770338",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770338v1",
+          "title": "Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs",
+          "doi": "10.64898/2026.12.03.771065",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1",
           "source": "biorxiv",
-          "score": 0.4732
+          "score": 0.5131
         },
         {
           "rank": 4,
-          "title": "pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs",
-          "doi": "10.64898/2026.11.30.770270",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770270v1",
+          "title": "Associations Between Genomic DNA dynamics and Chromatin Density Features in Living Cells",
+          "doi": "10.64898/2026.11.30.770378",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770378v1",
           "source": "biorxiv",
-          "score": 0.4683
+          "score": 0.5069
         },
         {
           "rank": 5,
-          "title": "AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification",
-          "doi": "10.64898/2026.11.30.770110",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770110v1",
+          "title": "Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11",
+          "doi": "10.64898/2026.11.25.769253",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769253v1",
           "source": "biorxiv",
-          "score": 0.4476
+          "score": 0.4845
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection",
-          "doi": "10.64898/2026.11.29.770063",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770063v1",
+          "title": "A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage",
+          "doi": "10.64898/2026.12.02.770752",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770752v1",
           "source": "biorxiv",
-          "score": 0.3416
+          "score": 0.4515
         },
         {
           "rank": 2,
-          "title": "Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.",
-          "doi": "10.64898/2026.03.31.715617",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.03.31.715617v5",
+          "title": "Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.",
+          "doi": "10.64898/2026.12.02.770517",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770517v1",
           "source": "biorxiv",
-          "score": 0.3415
+          "score": 0.4088
         },
         {
           "rank": 3,
-          "title": "Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus",
-          "doi": "10.64898/2026.11.29.770041",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770041v1",
+          "title": "Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models",
+          "doi": "10.64898/2026.11.25.769257",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769257v1",
           "source": "biorxiv",
-          "score": 0.3376
+          "score": 0.4055
         },
         {
           "rank": 4,
-          "title": "A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy",
-          "doi": "10.64898/2026.11.30.770138",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770138v1",
+          "title": "Integrated antibody proteomics and B cell receptor sequencing to trace clonal lineages across mucosal and systemic compartments",
+          "doi": "10.64898/2026.11.30.770324",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770324v1",
           "source": "biorxiv",
-          "score": 0.3365
+          "score": 0.3979
         },
         {
           "rank": 5,
-          "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
-          "doi": "10.64898/2026.11.29.769972",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769972v1",
-          "source": "biorxiv",
-          "score": 0.3182
+          "title": "Broadening the options for yellow fever confirmatory serology: head-to-head comparison of the microneutralization vs. plaque reduction neutralization test.",
+          "doi": "10.64898/2026.12.02.26369391",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369391v1",
+          "source": "medrxiv",
+          "score": 0.3965
         }
       ]
     }

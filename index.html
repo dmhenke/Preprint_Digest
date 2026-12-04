@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 02, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 04, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability</a></li>
-  <li><a href="#core-article-2">Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development</a></li>
-  <li><a href="#core-article-3">Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification</a></li>
-  <li><a href="#core-article-4">pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs</a></li>
-  <li><a href="#core-article-5">AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification</a></li>
+  <li><a href="#core-article-1">Predicting T Cell Function Beyond the Transcriptome</a></li>
+  <li><a href="#core-article-2">A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways</a></li>
+  <li><a href="#core-article-3">Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs</a></li>
+  <li><a href="#core-article-4">Associations Between Genomic DNA dynamics and Chromatin Density Features in Living Cells</a></li>
+  <li><a href="#core-article-5">Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.03.04.709491v2">What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.03.04.709491">10.64898/2026.03.04.709491</a> · Score: <code>██████░░░░</code> 0.612</p>
-<p><span class="label">Core Problem:</span> Foundation models trained on protein and DNA sequences are increasingly used to interpret variants, design drugs, and predict gene regulation</p>
-<p><span class="label">Proposed Solution:</span> Existing methods can reveal what biological information these models encode, leaving open how that information shapes their predictions. Sparse autoencoders decompose model activations into features, with only a small subset active for a given input</p>
-<p><span class="label">Key Impact:</span> This framework clarifies when a recovered feature can help explain a model&#x27;s predictions and when it can guide an experiment in biology</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770971v1">Predicting T Cell Function Beyond the Transcriptome</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.770971">10.64898/2026.12.02.770971</a> · Score: <code>█████░░░░░</code> 0.539</p>
+<p><span class="label">Core Problem:</span> Engineering cells for therapeutic applications requires predicting how genetic perturbations alter cellular function, such as cell proliferation, persistence and protein secretion</p>
+<p><span class="label">Proposed Solution:</span> However, existing predictive cell models primarily focus on transcriptional responses, leaving functional outcomes largely unexplored. Here, we show how knowledge accumulated across perturbation screens can inform functional predictions in new experimental contexts</p>
+<p><span class="label">Key Impact:</span> Together, TFuncDB and FuncMap establish a framework for translating accumulated functional perturbation data into predictions of cellular phenotypes</p>
+<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.11.27.26368971v1">Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.11.27.26368971">10.64898/2026.11.27.26368971</a> · Score: <code>█████░░░░░</code> 0.518</p>
-<p><span class="label">Core Problem:</span> Background: Accurate classification of pulmonary nodules according to their malignant potential is essential for early lung cancer detection and clinical management</p>
-<p><span class="label">Proposed Solution:</span> Although low-dose computed tomography (LDCT) has substantially improved pulmonary nodule detection, its relatively high false-positive rate remains a major obstacle to accurately distinguishing benign lesions from malignant nodules. In the National Lung Screening Trial (NLST), 96</p>
-<p><span class="label">Key Impact:</span> This study not only provides new potential blood markers for precise diagnosis of benign and malignant pulmonary nodules, but also offers new research ideas for multi-omics data-driven early screening and precision diagnosis of lung cancer</p>
-<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770530v1">A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.770530">10.64898/2026.12.02.770530</a> · Score: <code>█████░░░░░</code> 0.524</p>
+<p><span class="label">Core Problem:</span> Motivation: Biological processes are dynamic and time-resolved cellular profiling is essential for understanding changes in cell states, signaling pathways and regulatory mechanisms during differentiation, stimulus response, and disease progression</p>
+<p><span class="label">Proposed Solution:</span> While time-series gene expression data provide rich insights into these dynamics, the scarcity of comprehensive protein-level perturbation data limits systems-level modeling. In particular, single-cell proteomic measurements are often destructive and constrained in depth and coverage, hindering temporal reconstruction and the availability of longitudinal ground-truth datasets for robust algorithm evaluation</p>
+<p><span class="label">Key Impact:</span> br</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770338v1">Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770338">10.64898/2026.11.30.770338</a> · Score: <code>█████░░░░░</code> 0.473</p>
-<p><span class="label">Core Problem:</span> The striatum plays critical roles in motor coordination, executive function, and reward learning</p>
-<p><span class="label">Proposed Solution:</span> At the molecular level, striatal neurogenesis is governed by spatiotemporally precise gene expression programs that are orchestrated by master transcription factors (TFs) operating within defined progenitor populations. Notably, a host of neurodevelopmental disorders (NDDs) are associated with mutations in these TFs and are characterized by motor, cognitive, and reward-related behavioral dysfunction, thus implicating the striatum in their pathophysiology</p>
-<p><span class="label">Key Impact:</span> These findings expand our fundamental understanding of striatal development and provide a rationale for examining transcriptional dysfunction in the striatum as a driver of neurodevelopmental pathology</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1">Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.03.771065">10.64898/2026.12.03.771065</a> · Score: <code>█████░░░░░</code> 0.513</p>
+<p><span class="label">Core Problem:</span> We present Reference-Aware Variant Embedding Networks (RAVENs)</p>
+<p><span class="label">Proposed Solution:</span> Human genomes share a 3 billion base-pairs reference template punctuated by an average of 5-7 million individual variations, primarily comprising single nucleotide polymorphisms (SNPs) and insertion or deletions. Due to redundancies in the genetic code, non-coding regulatory function and unknown roles, it is extremely difficult to map how these sequence-level variations propagate across genomic, transcriptomic, and proteomic strata to dictate phenotype</p>
+<p><span class="label">Key Impact:</span> The computational compactness of RAVENs may foster a democratization of transfer learning, fine-tuning and total pretraining of models tailored to application domain, as well as lowering the costs of scaling foundation models</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770270v1">pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770270">10.64898/2026.11.30.770270</a> · Score: <code>█████░░░░░</code> 0.468</p>
-<p><span class="label">Core Problem:</span> Despite their therapeutic potential, many peptide candidates fail during clinical development due to unforeseen immunogenicity and allergenicity, leading to substantial losses in time and resources</p>
-<p><span class="label">Proposed Solution:</span> While several computational tools exist for predicting protein allergenicity, primarily within the context of food safety, there is a critical lack of methods optimized specifically for shorter peptide sequences. Here, we present a method specifically developed for predicting allergenicity of peptides</p>
-<p><span class="label">Key Impact:</span> in/raghava/algpred3/)</p>
-<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770378v1">Associations Between Genomic DNA dynamics and Chromatin Density Features in Living Cells</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770378">10.64898/2026.11.30.770378</a> · Score: <code>█████░░░░░</code> 0.507</p>
+<p><span class="label">Core Problem:</span> The dynamics of 3-dimensional (3D) genomic DNA in living cells encodes rich information about the organization of chromatin and the cellular state</p>
+<p><span class="label">Proposed Solution:</span> At the molecular level, the motion of individual chromatin loci is shaped by both the biophysical properties of chromatin and the organization of the surrounding nuclear environment. Recent advances in live-cell imaging technologies, including Oligo-LiveFISH, now enable high-resolution tracking of both repetitive and non-repetitive genomic loci across diverse cell types and cellular contexts</p>
+<p><span class="label">Key Impact:</span> Together, our work establishes a scalable automated framework for quantitative analysis of chromatin dynamics and demonstrates that live-cell DNA trajectories may encode biologically meaningful information about chromatin organization, providing a foundation for future machine learning and representation learning approaches for 3D chromatin dynamics</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770110v1">AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770110">10.64898/2026.11.30.770110</a> · Score: <code>████░░░░░░</code> 0.448</p>
-<p><span class="label">Core Problem:</span> Motivation: Anti-CRISPR sequence diversity complicates identification</p>
-<p><span class="label">Proposed Solution:</span> We test whether homolog conditioning improves classification beyond sequence embeddings and aligned evolutionary features. Methods: To detect Anti-CRISPR sequences, we propose AcrHolo, which encodes each query with retrieved, complete, unaligned homologs using E1 and summarizes query states by their mean and standard deviation</p>
-<p><span class="label">Key Impact:</span> com/turgaybulut/AcrHolo</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.25.769253v1">Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.769253">10.64898/2026.11.25.769253</a> · Score: <code>█████░░░░░</code> 0.485</p>
+<p><span class="label">Core Problem:</span> Background: Luminal A is the most common subtype of breast cancer, but progression of disease due to remodeling of the tumor microenvironment (TME) remains a major clinical problem</p>
+<p><span class="label">Proposed Solution:</span> While cell adhesion dynamics is important for this progression, a major pharmacological gap is the targeting of these structural networks with high-affinity, structurally stable therapeutic agents. Thus, Integrin beta-1 (ITGB1), a key regulatory hub in the coordination of the extracellular matrix, is an attractive but underexploited target for the development of new biomimetic approaches</p>
+<p><span class="label">Key Impact:</span> Conclusion: This study validates the pathological significance of ITGB1 in Luminal A breast cancer and introduces FLO11-derived BPPs as potent, structurally optimized candidates for future in vitro therapeutic validation</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.03.04.709491">What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.27.26368971">Multi-omics integration identifies a plasma biomarker panel for distinguishing benign and malignant pulmonary nodules with machine learning model development</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.30.770110">AcrHolo: Homolog-conditioned Protein Representations for Anti-CRISPR Classification</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.30.770270">pAlgPred3: Prediction of Allergenic Peptides and Identification of Allergen-Specific Sequence Motifs</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.30.770338">Transcription factor 4 coordinates striatal progenitor maintenance and medium spiny neuron specification</a><span class="history-date">Dec 02, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.26.769553">Integration of chemical structure and cellular morphology into machine learning models for virtual screening</a><span class="history-date">Dec 01, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.27.769209">Interpretable pathway-informed deep learning decodes context-specific cancer dependencies</a><span class="history-date">Dec 01, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.29.769864">Virtual phosphoproteomics systematically maps kinase signaling and therapy response across human cancers</a><span class="history-date">Dec 01, 2026</span></li>
@@ -1024,57 +1029,57 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection</a></li>
-  <li><a href="#virology-article-2">Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.</a></li>
-  <li><a href="#virology-article-3">Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus</a></li>
-  <li><a href="#virology-article-4">A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy</a></li>
-  <li><a href="#virology-article-5">CreatiPhage-1.5: An improved DNA language model for bacteriophages</a></li>
+  <li><a href="#virology-article-1">A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage</a></li>
+  <li><a href="#virology-article-2">Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.</a></li>
+  <li><a href="#virology-article-3">Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models</a></li>
+  <li><a href="#virology-article-4">Integrated antibody proteomics and B cell receptor sequencing to trace clonal lineages across mucosal and systemic compartments</a></li>
+  <li><a href="#virology-article-5">Broadening the options for yellow fever confirmatory serology: head-to-head comparison of the microneutralization vs. plaque reduction neutralization test.</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.770063v1">Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.770063">10.64898/2026.11.29.770063</a> · Score: <code>███░░░░░░░</code> 0.342</p>
-<p><span class="label">Core Problem:</span> Biodiversity monitoring is increasingly using eDNA (environmental DNA) for species detection and community analysis</p>
-<p><span class="label">Proposed Solution:</span> The use of cheap, portable Oxford Nanopore Technologies (ONT) has the potential to make these techniques more widely accessible, but studies directly comparing existing (Illumina) short read sequencing with nanopore sequencing are lacking and workflows more complicated. In this study we reanalysed existing samples by ONT sequencing and compared efficacy with qPCR for species detection of invasive and endangered species</p>
-<p><span class="label">Key Impact:</span> It could also be used as a direct plug-in replacement for many metabarcoding assays previously performed on a MiSeq</p>
-<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770752v1">A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.770752">10.64898/2026.12.02.770752</a> · Score: <code>█████░░░░░</code> 0.451</p>
+<p><span class="label">Core Problem:</span> Vibrio cholerae was responsible for 1</p>
+<p><span class="label">Proposed Solution:</span> 9 million cholera cases and &gt;17,300 deaths in 2023-2025. Genomic surveillance has revealed that major outbreaks since 1961 are linked to a V</p>
+<p><span class="label">Key Impact:</span> By accurately identifying 7PET, its sublineages, AMR and virulence determinants, we deliver a resource to empower public health experts to integrate genomics into cholera surveillance and control</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.03.31.715617v5">Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.03.31.715617">10.64898/2026.03.31.715617</a> · Score: <code>███░░░░░░░</code> 0.342</p>
-<p><span class="label">Core Problem:</span> Cytobacillus comprises endospore-forming bacteria widely distributed in terrestrial environments and displaying considerable physiological and genomic diversity</p>
-<p><span class="label">Proposed Solution:</span> Here, we describe Cytobacillus pergaminensis sp. nov</p>
-<p><span class="label">Key Impact:</span> and reveal genomic traits consistent with adaptation to environmental chemical stress</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770517v1">Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.770517">10.64898/2026.12.02.770517</a> · Score: <code>████░░░░░░</code> 0.409</p>
+<p><span class="label">Core Problem:</span> Background: Antimicrobial-resistant Neisseria gonorrhoeae is a major public health concern, requiring alternative therapies</p>
+<p><span class="label">Proposed Solution:</span> Although prophage-associated sequences occur in gonococcal genomes, no naturally occurring bacteriophage capable of productive lytic infection has been conclusively characterized. We investigated wastewater-derived bacteriophages active against Neisseria species</p>
+<p><span class="label">Key Impact:</span> These findings warrant further investigation of commensal Neisseria-associated phages and their host-range potential</p>
 <p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.770041v1">Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.770041">10.64898/2026.11.29.770041</a> · Score: <code>███░░░░░░░</code> 0.338</p>
-<p><span class="label">Core Problem:</span> Background &amp; Aims: Natural killer (NK) cells can develop memory-like responses following viral exposure, but the mechanisms underlying antigen-specific NK cell responses to Hepatitis B virus (HBV) remain poorly defined</p>
-<p><span class="label">Proposed Solution:</span> We aimed to characterise the phenotype, function and peptide-HLA-dependent recognition of HBV-specific memory NK cells following vaccination with HBV surface antigen (HBsAg) and in chronic HBV infection. Methods: NK cells isolated from peripheral blood of HBV-vaccinated controls (VC) and individuals with chronic HBV infection (CHB) were studied using antigen-presenting cell and hepatocyte co-culture assays, peptide-HLA pentamers, 28-colour spectral flow cytometry, bulk RNA sequencing, and single-cell RNA sequencing with AbSeq surface-protein profiling</p>
-<p><span class="label">Key Impact:</span> Compared to vaccination, chronic viral HBV infection preserves immediate antigen-associated cytotoxicity but results in impaired proliferative response to HBV antigen, supporting a distinct form of human NK cell memory beyond classical NKG2C-centred adaptive NK cells</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.11.25.769257v1">Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.25.769257">10.64898/2026.11.25.769257</a> · Score: <code>████░░░░░░</code> 0.405</p>
+<p><span class="label">Core Problem:</span> Background &amp; Aims: Hepatitis B virus (HBV) DNA integration into the host genome contributes to viral persistence and hepatocellular carcinoma</p>
+<p><span class="label">Proposed Solution:</span> We sought to determine the timing, extent, and genomic context of HBV integrations across four experimental models, including mouse-passaged primary human hepatocytes (mpPHHs). Methods: HepG2-NTCP cells and de novo infected mpPHHs were used to assess early integration dynamics, while pre-infected mpPHHs were used to characterize later-stage patterns</p>
+<p><span class="label">Key Impact:</span> mpPHHs offer a primary human hepatocyte model that provides insight into how early integration may relate to long-term persistence and disease progression</p>
+<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770138v1">A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770138">10.64898/2026.11.30.770138</a> · Score: <code>███░░░░░░░</code> 0.336</p>
-<p><span class="label">Core Problem:</span> Identifying antimicrobial resistance genes (ARGs) in complex metagenomic samples is challenging</p>
-<p><span class="label">Proposed Solution:</span> Therefore, assembly-free methods using long-read sequencing became popular. Here, we developed a Nextflow-implemented pipeline that identifies an ARG and leverages the full read to assign taxonomy</p>
-<p><span class="label">Key Impact:</span> Although taxonomic assignment from raw reads is difficult, this workflow demonstrates efficacy for low-prevalent environmental settings</p>
-<p><span class="label">Methodology:</span> Long-Read techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.11.30.770324v1">Integrated antibody proteomics and B cell receptor sequencing to trace clonal lineages across mucosal and systemic compartments</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.30.770324">10.64898/2026.11.30.770324</a> · Score: <code>████░░░░░░</code> 0.398</p>
+<p><span class="label">Core Problem:</span> Mucosal immunity is central to protection from influenza and other respiratory pathogens</p>
+<p><span class="label">Proposed Solution:</span> Mucosal antibody responses are established molecular determinants of respiratory infection but approaches to resolve these responses across anatomical compartments at molecular resolution remain limited. We developed an integrated methodology which employs bottom-up LC-MS/MS antibody proteomics and tissue-specific B cell receptor (BCR) sequencing to quantitatively identify and trace lineages across diverse mucosal biofluids and in circulation</p>
+<p><span class="label">Key Impact:</span> Together, the results establish a molecular approach for deconvolving mucosal antibody responses across compartments and time, and more broadly, provide an experimental framework for investigating local humoral immunity to respiratory pathogens across host species</p>
+<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.11.29.769972v1">CreatiPhage-1.5: An improved DNA language model for bacteriophages</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.11.29.769972">10.64898/2026.11.29.769972</a> · Score: <code>███░░░░░░░</code> 0.318</p>
-<p><span class="label">Core Problem:</span> We present CreatiPhage 1</p>
-<p><span class="label">Proposed Solution:</span> 5, a 140. 27M parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33</p>
-<p><span class="label">Key Impact:</span> 21, shared a structural core with the experimentally resolved HK97 gp5 capsid protein</p>
+<h3>5. <a href="https://www.medrxiv.org/content/10.64898/2026.12.02.26369391v1">Broadening the options for yellow fever confirmatory serology: head-to-head comparison of the microneutralization vs. plaque reduction neutralization test.</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.26369391">10.64898/2026.12.02.26369391</a> · Score: <code>████░░░░░░</code> 0.397</p>
+<p><span class="label">Core Problem:</span> Yellow fever (YF) remains a significant disease threat in regions of Africa and South America</p>
+<p><span class="label">Proposed Solution:</span> While RT-qPCR is being introduced, serology remains a cornerstone of YF detection. The plaque reduction neutralization test (PRNT) serves as gold standard but, while reliable, is labour-intensive and complex</p>
+<p><span class="label">Key Impact:</span> DBS is a stable specimen that shows promise for YF serological testing and should be investigated further</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
@@ -1082,6 +1087,11 @@ footer {
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.03.31.715617">Cytobacillus pergaminensis sp. nov.: genome-based characterization of chromium tolerance and antimicrobial resistance-associated traits.</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.29.769972">CreatiPhage-1.5: An improved DNA language model for bacteriophages</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.29.770041">Peptide-HLA binding identifies heterogeneous antigen-specific memory natural killer targeting hepatitis B virus</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.29.770063">Oxford nanopore sequencing performs as well as Illumina and qPCR for community analysis and species detection</a><span class="history-date">Dec 02, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.11.30.770138">A Nextflow pipeline to identify long reads with antibiotic resistance genes and infer taxonomy</a><span class="history-date">Dec 02, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.25.769095">Crimean-Congo Hemorrhagic fever (CCHF) micro-neutralization assay using transcriptionally competent virus-like particles (tc-VLPs) in BSL-2 lab</a><span class="history-date">Dec 01, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.26.769085">CoreProfiler: core genome Multilocus Sequence Typing combining local allele calling and reference nomenclature synchronization</a><span class="history-date">Dec 01, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.27.769675">An expansive graph-based pangenome of the fungal wheat pathogen Zymoseptoria tritici</a><span class="history-date">Dec 01, 2026</span></li>
@@ -1509,7 +1519,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-02T10:04:01 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-04T10:03:53 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
