@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-04T10:03:53.765195+00:00",
+  "generated_utc": "2026-12-05T10:29:18.933968+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Predicting T Cell Function Beyond the Transcriptome",
-          "doi": "10.64898/2026.12.02.770971",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770971v1",
+          "title": "H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling",
+          "doi": "10.64898/2026.04.21.717342",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.04.21.717342v2",
           "source": "biorxiv",
-          "score": 0.5388
+          "score": 0.5302
         },
         {
           "rank": 2,
-          "title": "A Generative Model for Synthesizing Single-Cell Proteomic Datasets for Dynamic Modeling of Cell Signaling Pathways",
-          "doi": "10.64898/2026.12.02.770530",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770530v1",
+          "title": "Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.",
+          "doi": "10.64898/2026.12.02.770737",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1",
           "source": "biorxiv",
-          "score": 0.5242
+          "score": 0.428
         },
         {
           "rank": 3,
-          "title": "Highly informative gene embeddings via reference-aware encoding and self-supervised learning: training RAVENs",
-          "doi": "10.64898/2026.12.03.771065",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771065v1",
-          "source": "biorxiv",
-          "score": 0.5131
+          "title": "Resolving inflammatory bowel disease risk variants to genes and cell types",
+          "doi": "10.64898/2026.05.13.26352926",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.05.13.26352926v3",
+          "source": "medrxiv",
+          "score": 0.4246
         },
         {
           "rank": 4,
-          "title": "Associations Between Genomic DNA dynamics and Chromatin Density Features in Living Cells",
-          "doi": "10.64898/2026.11.30.770378",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770378v1",
+          "title": "Resolving complex viral infection phenotypes directly from high-content screens",
+          "doi": "10.64898/2026.12.02.770760",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770760v1",
           "source": "biorxiv",
-          "score": 0.5069
+          "score": 0.4242
         },
         {
           "rank": 5,
-          "title": "Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides from Saccharomyces boulardii FLO11",
-          "doi": "10.64898/2026.11.25.769253",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769253v1",
+          "title": "Chemical holdouts reveal limited generalization in AI-guided LNP discovery",
+          "doi": "10.64898/2026.12.02.770558",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770558v1",
           "source": "biorxiv",
-          "score": 0.4845
+          "score": 0.4126
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "A genomic surveillance platform and high-precision typing schemes for Vibrio cholerae and its pandemic lineage",
-          "doi": "10.64898/2026.12.02.770752",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770752v1",
+          "title": "Chemical fixation enables single-cell proteomics of infectious virus-containing samples",
+          "doi": "10.64898/2026.12.03.770486",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770486v1",
           "source": "biorxiv",
-          "score": 0.4515
+          "score": 0.4376
         },
         {
           "rank": 2,
-          "title": "Isolation and characterization of wastewater derived bacteriophage against Neisseria spp.",
-          "doi": "10.64898/2026.12.02.770517",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770517v1",
+          "title": "Gut microbial function, not community structure, shapes the Klebsiella pneumoniae fitness landscape in healthy microbiomes",
+          "doi": "10.64898/2026.12.03.771133",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771133v1",
           "source": "biorxiv",
-          "score": 0.4088
+          "score": 0.3614
         },
         {
           "rank": 3,
-          "title": "Determinants and Dynamics of HBV DNA Integrations in Hepatocyte Models",
-          "doi": "10.64898/2026.11.25.769257",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769257v1",
+          "title": "A global infant gut metagenomic resource identifies factors shaping the early-life microbiota",
+          "doi": "10.64898/2026.12.03.771094",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771094v1",
           "source": "biorxiv",
-          "score": 0.4055
+          "score": 0.3179
         },
         {
           "rank": 4,
-          "title": "Integrated antibody proteomics and B cell receptor sequencing to trace clonal lineages across mucosal and systemic compartments",
-          "doi": "10.64898/2026.11.30.770324",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.11.30.770324v1",
+          "title": "Bruges-la-Morte: The second plague pandemic in a medieval metropolis",
+          "doi": "10.64898/2026.12.03.768039",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768039v1",
           "source": "biorxiv",
-          "score": 0.3979
+          "score": 0.3158
         },
         {
           "rank": 5,
-          "title": "Broadening the options for yellow fever confirmatory serology: head-to-head comparison of the microneutralization vs. plaque reduction neutralization test.",
-          "doi": "10.64898/2026.12.02.26369391",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369391v1",
-          "source": "medrxiv",
-          "score": 0.3965
+          "title": "High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.",
+          "doi": "10.64898/2026.12.03.770804",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770804v1",
+          "source": "biorxiv",
+          "score": 0.3152
         }
       ]
     }
