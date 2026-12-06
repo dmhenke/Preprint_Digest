@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-05T10:29:18.933968+00:00",
+  "generated_utc": "2026-12-06T11:20:38.120218+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling",
-          "doi": "10.64898/2026.04.21.717342",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.04.21.717342v2",
+          "title": "Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data",
+          "doi": "10.64898/2026.04.30.720820",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.04.30.720820v2",
           "source": "biorxiv",
-          "score": 0.5302
+          "score": 0.5241
         },
         {
           "rank": 2,
-          "title": "Repressor element-1 silencing transcription factor dependent anti-IR/IGF1R sensitivity in Ewing sarcoma.",
-          "doi": "10.64898/2026.12.02.770737",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770737v1",
+          "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
+          "doi": "10.64898/2026.12.04.771432",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1",
           "source": "biorxiv",
-          "score": 0.428
+          "score": 0.4591
         },
         {
           "rank": 3,
-          "title": "Resolving inflammatory bowel disease risk variants to genes and cell types",
-          "doi": "10.64898/2026.05.13.26352926",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.05.13.26352926v3",
+          "title": "A combined genomics and lipidomics approach identifies SMS1-deficiency as a novel inherited metabolic disorder",
+          "doi": "10.64898/2026.12.04.26368726",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26368726v1",
           "source": "medrxiv",
-          "score": 0.4246
+          "score": 0.4516
         },
         {
           "rank": 4,
-          "title": "Resolving complex viral infection phenotypes directly from high-content screens",
-          "doi": "10.64898/2026.12.02.770760",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770760v1",
+          "title": "nf-core/stampseq: a Nextflow pipeline for STAMP analysis",
+          "doi": "10.64898/2026.12.04.771166",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771166v1",
           "source": "biorxiv",
-          "score": 0.4242
+          "score": 0.424
         },
         {
           "rank": 5,
-          "title": "Chemical holdouts reveal limited generalization in AI-guided LNP discovery",
-          "doi": "10.64898/2026.12.02.770558",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770558v1",
+          "title": "Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors",
+          "doi": "10.1101/2023.05.29.542713",
+          "url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542713v4",
           "source": "biorxiv",
-          "score": 0.4126
+          "score": 0.4127
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Chemical fixation enables single-cell proteomics of infectious virus-containing samples",
-          "doi": "10.64898/2026.12.03.770486",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770486v1",
-          "source": "biorxiv",
-          "score": 0.4376
+          "title": "Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks",
+          "doi": "10.64898/2026.12.02.26369386",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369386v1",
+          "source": "medrxiv",
+          "score": 0.5252
         },
         {
           "rank": 2,
-          "title": "Gut microbial function, not community structure, shapes the Klebsiella pneumoniae fitness landscape in healthy microbiomes",
-          "doi": "10.64898/2026.12.03.771133",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771133v1",
+          "title": "ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance",
+          "doi": "10.64898/2026.12.04.771374",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771374v1",
           "source": "biorxiv",
-          "score": 0.3614
+          "score": 0.447
         },
         {
           "rank": 3,
-          "title": "A global infant gut metagenomic resource identifies factors shaping the early-life microbiota",
-          "doi": "10.64898/2026.12.03.771094",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771094v1",
-          "source": "biorxiv",
-          "score": 0.3179
+          "title": "A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health",
+          "doi": "10.64898/2026.12.04.26369650",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369650v1",
+          "source": "medrxiv",
+          "score": 0.4292
         },
         {
           "rank": 4,
-          "title": "Bruges-la-Morte: The second plague pandemic in a medieval metropolis",
-          "doi": "10.64898/2026.12.03.768039",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.768039v1",
+          "title": "Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient",
+          "doi": "10.1101/2025.03.21.644136",
+          "url": "https://www.biorxiv.org/content/10.1101/2025.03.21.644136v5",
           "source": "biorxiv",
-          "score": 0.3158
+          "score": 0.3482
         },
         {
           "rank": 5,
-          "title": "High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.",
-          "doi": "10.64898/2026.12.03.770804",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.770804v1",
+          "title": "HuR negatively regulates RIG-I expression and promotes coronavirus replication.",
+          "doi": "10.64898/2026.12.04.770850",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770850v1",
           "source": "biorxiv",
-          "score": 0.3152
+          "score": 0.3028
         }
       ]
     }
