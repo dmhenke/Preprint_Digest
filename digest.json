@@ -1,93 +1,28 @@
 {
-  "generated_utc": "2026-12-06T11:20:38.120218+00:00",
+  "generated_utc": "2026-12-07T10:03:13.813549+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
-      "articles": [
-        {
-          "rank": 1,
-          "title": "Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data",
-          "doi": "10.64898/2026.04.30.720820",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.04.30.720820v2",
-          "source": "biorxiv",
-          "score": 0.5241
-        },
-        {
-          "rank": 2,
-          "title": "Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution",
-          "doi": "10.64898/2026.12.04.771432",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1",
-          "source": "biorxiv",
-          "score": 0.4591
-        },
-        {
-          "rank": 3,
-          "title": "A combined genomics and lipidomics approach identifies SMS1-deficiency as a novel inherited metabolic disorder",
-          "doi": "10.64898/2026.12.04.26368726",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26368726v1",
-          "source": "medrxiv",
-          "score": 0.4516
-        },
-        {
-          "rank": 4,
-          "title": "nf-core/stampseq: a Nextflow pipeline for STAMP analysis",
-          "doi": "10.64898/2026.12.04.771166",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771166v1",
-          "source": "biorxiv",
-          "score": 0.424
-        },
-        {
-          "rank": 5,
-          "title": "Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors",
-          "doi": "10.1101/2023.05.29.542713",
-          "url": "https://www.biorxiv.org/content/10.1101/2023.05.29.542713v4",
-          "source": "biorxiv",
-          "score": 0.4127
-        }
-      ]
+      "articles": []
     },
     "virology": {
       "name": "Virology, Pandemic Preparedness & Metagenomics",
       "articles": [
         {
           "rank": 1,
-          "title": "Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks",
-          "doi": "10.64898/2026.12.02.26369386",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369386v1",
+          "title": "Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing",
+          "doi": "10.64898/2026.12.04.26369658",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1",
           "source": "medrxiv",
-          "score": 0.5252
+          "score": 0.3657
         },
         {
           "rank": 2,
-          "title": "ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance",
-          "doi": "10.64898/2026.12.04.771374",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771374v1",
-          "source": "biorxiv",
-          "score": 0.447
-        },
-        {
-          "rank": 3,
-          "title": "A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health",
-          "doi": "10.64898/2026.12.04.26369650",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369650v1",
+          "title": "Certainty-Severity-Celerity: What Shapes Individuals' Protective Behavior in Bacterial Epidemics?",
+          "doi": "10.64898/2026.12.04.26369632",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1",
           "source": "medrxiv",
-          "score": 0.4292
-        },
-        {
-          "rank": 4,
-          "title": "Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient",
-          "doi": "10.1101/2025.03.21.644136",
-          "url": "https://www.biorxiv.org/content/10.1101/2025.03.21.644136v5",
-          "source": "biorxiv",
-          "score": 0.3482
-        },
-        {
-          "rank": 5,
-          "title": "HuR negatively regulates RIG-I expression and promotes coronavirus replication.",
-          "doi": "10.64898/2026.12.04.770850",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.770850v1",
-          "source": "biorxiv",
-          "score": 0.3028
+          "score": 0.3517
         }
       ]
     }

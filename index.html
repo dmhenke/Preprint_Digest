@@ -108,80 +108,32 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 06, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 07, 2026 — 2 preprints selected (Comp Bio: 0 · Virology: 2)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
 </div>
 
 <nav class="tabs" role="tablist">
-  <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(5)</span></a>
-  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(5)</span></a>
+  <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(0)</span></a>
+  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(2)</span></a>
 </nav>
 
 <section class="panel" id="panel-core" role="tabpanel" aria-labelledby="tab-core">
 <h2 class="panel-heading">Computational &amp; Molecular Biology</h2>
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
-<ul class="toc-list">
-  <li><a href="#core-article-1">Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data</a></li>
-  <li><a href="#core-article-2">Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution</a></li>
-  <li><a href="#core-article-3">A combined genomics and lipidomics approach identifies SMS1-deficiency as a novel inherited metabolic disorder</a></li>
-  <li><a href="#core-article-4">nf-core/stampseq: a Nextflow pipeline for STAMP analysis</a></li>
-  <li><a href="#core-article-5">Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors</a></li>
-</ul>
-
-<hr>
-
-<div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.04.30.720820v2">Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.04.30.720820">10.64898/2026.04.30.720820</a> · Score: <code>█████░░░░░</code> 0.524</p>
-<p><span class="label">Core Problem:</span> Assays coupling high-throughput lineage tracing with single-cell transcriptomics are transforming studies of development and disease biology, revealing not only major differentiation routes but also continuous fate biases and their putative regulators</p>
-<p><span class="label">Proposed Solution:</span> Yet, analysis of such data presents challenges due to the sparse nature of clonal data and annotation dependencies. Towards that aim we developed a machine learning approach - clone2vec - which learns informative clone embeddings directly from the cellular expression manifold, bypassing discrete cell-type labels and remaining stable when clones are represented by few cells</p>
-<p><span class="label">Key Impact:</span> Overall, clone2vec provides a robust solution for the exploratory analysis of lineage-coupled scRNA-seq data</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771432v1">Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771432">10.64898/2026.12.04.771432</a> · Score: <code>█████░░░░░</code> 0.459</p>
-<p><span class="label">Core Problem:</span> Developmental gene expression depends on the coordinated activity of cis-regulatory elements (CREs) embedded in large genomic landscapes</p>
-<p><span class="label">Proposed Solution:</span> However, how the composition and variation of sequences influence CREs regulatory output and how that changes during evolution remains poorly understood. To investigate these questions, we generated synthetic landscapes based on a 50kb enhancer cluster regulating Fgf8 expression and quantified activity in mice in vivo with a dual-fluorescence reporter</p>
-<p><span class="label">Key Impact:</span> Our approach combining synthetic genomics and machine learning unravels how sequence, but not architectural configuration, modulates the transcriptional output of a large developmental regulatory landscape</p>
-<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="core-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26368726v1">A combined genomics and lipidomics approach identifies SMS1-deficiency as a novel inherited metabolic disorder</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26368726">10.64898/2026.12.04.26368726</a> · Score: <code>█████░░░░░</code> 0.452</p>
-<p><span class="label">Core Problem:</span> Purpose: SGMS1 encodes sphingomyelin synthase 1 (SMS1), which catalyzes the reaction from ceramide to sphingomyelin</p>
-<p><span class="label">Proposed Solution:</span> We aimed to investigate whether SMS1 deficiency causes a monogenic metabolic disorder. Methods: Exome sequencing was performed in two unrelated families</p>
-<p><span class="label">Key Impact:</span> Conclusion: As our data confirm SMS1 enzyme deficiency, we propose SGMS1 as a novel disease gene and show the benefit of combined genomic and lipidomic analysis in the diagnosis of this ultra-rare monogenic disorder</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771166v1">nf-core/stampseq: a Nextflow pipeline for STAMP analysis</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771166">10.64898/2026.12.04.771166</a> · Score: <code>████░░░░░░</code> 0.424</p>
-<p><span class="label">Core Problem:</span> Motivation: STAMP (Surveying Targets by APOBEC-Mediated Profiling) enables antibody-free, sequencing-based readout of RNA-protein interactions and translational activity by recording protein binding as C-to-U editing events in RNA</p>
-<p><span class="label">Proposed Solution:</span> Analyzing STAMP data requires chaining several independent tools for alignment, edit calling, false-positive filtering, cluster identification, and meta-transcriptomic annotation. These tools were developed as standalone applications optimized for specific steps, which currently requires users to manually integrate them into a sequential workflow</p>
-<p><span class="label">Key Impact:</span> The pipeline has been accepted into the nf-core community project, where future releases will occur</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.1101/2023.05.29.542713v4">Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2023.05.29.542713">10.1101/2023.05.29.542713</a> · Score: <code>████░░░░░░</code> 0.413</p>
-<p><span class="label">Core Problem:</span> During gastrulation, the mesendoderm is firstly specified by morphogens such as Nodal, and then segregates into endoderm and mesoderm in a Nodal concentration-dependent manner</p>
-<p><span class="label">Proposed Solution:</span> However, the mechanism underlying the segregation and crosstalk of different sub-groups within the meso- and endoderm lineages remains unclear. Here, taking zebrafish prechordal plate (PP) and anterior endoderm (Endo) as research model, we integrate single-cell multi-omics analyses with live imaging to provide evidence that anterior Endo progenitors can arise directly from PP progenitors during gastrulation</p>
-<p><span class="label">Key Impact:</span> Modulating the expression levels of these regulators tilts the cell fate decision between the PP and anterior Endo</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
-</div>
+<p class="empty">No preprints cleared the relevance threshold for this track in the current window.</p>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.1101/2023.05.29.542713">Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.04.30.720820">Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.26368726">A combined genomics and lipidomics approach identifies SMS1-deficiency as a novel inherited metabolic disorder</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.771166">nf-core/stampseq: a Nextflow pipeline for STAMP analysis</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.771432">Synthetic dissection identifies sequence and architecture dependencies of a regulatory landscape across evolution</a><span class="history-date">Dec 06, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.04.21.717342">H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling</a><span class="history-date">Dec 05, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.05.13.26352926">Resolving inflammatory bowel disease risk variants to genes and cell types</a><span class="history-date">Dec 05, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.02.770558">Chemical holdouts reveal limited generalization in AI-guided LNP discovery</a><span class="history-date">Dec 05, 2026</span></li>
@@ -1039,57 +991,27 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks</a></li>
-  <li><a href="#virology-article-2">ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance</a></li>
-  <li><a href="#virology-article-3">A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health</a></li>
-  <li><a href="#virology-article-4">Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient</a></li>
-  <li><a href="#virology-article-5">HuR negatively regulates RIG-I expression and promotes coronavirus replication.</a></li>
+  <li><a href="#virology-article-1">Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing</a></li>
+  <li><a href="#virology-article-2">Certainty-Severity-Celerity: What Shapes Individuals&#x27; Protective Behavior in Bacterial Epidemics?</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.12.02.26369386v1">Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.26369386">10.64898/2026.12.02.26369386</a> · Score: <code>█████░░░░░</code> 0.525</p>
-<p><span class="label">Core Problem:</span> Wastewater contains genetic material from thousands of viral species infecting humans, animals and plants, providing information essential to population and ecosystem health</p>
-<p><span class="label">Proposed Solution:</span> Although wastewater surveillance has re-emerged as a necessary public health tool since the SARS-CoV-2 pandemic, emerging human pathogens and viruses infecting human-associated animals and plants remain overlooked. Here, we characterize the Texas wastewater virome using more than 4,800 weekly samples collected over four years from 42 sites across 15 municipalities</p>
-<p><span class="label">Key Impact:</span> These findings deliver on the promise of large-scale longitudinal wastewater metagenomics for virus pathogen monitoring and demonstrate the value of understanding viral ecology, strengthening integrated public health monitoring, and expanding wastewater surveillance to incorporate One Health goals</p>
-<p><span class="label">Methodology:</span> Metagenomics techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771374v1">ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771374">10.64898/2026.12.04.771374</a> · Score: <code>████░░░░░░</code> 0.447</p>
-<p><span class="label">Core Problem:</span> Summary: ReVSeq Visuals is a modular framework for building interactive dashboards that combine read-level sequencing quality, phylogenetic context, and spatiotemporal metadata for co-circulating viruses</p>
-<p><span class="label">Proposed Solution:</span> Requiring only minimal configuration, it extends established tools such as Nextclade and Nextstrain, giving public health professionals and collaborators in multi-center studies an up-to-date view of genomic surveillance data, as illustrated on respiratory viruses sampled in Switzerland from 2023 to 2025. Availability and Implementation: ReVSeq Visuals is freely available under the MIT license at https://github</p>
-<p><span class="label">Key Impact:</span> html</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369650v1">A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369650">10.64898/2026.12.04.26369650</a> · Score: <code>████░░░░░░</code> 0.429</p>
-<p><span class="label">Core Problem:</span> Analysis of biological samples from international travelers and wastewater from airplanes or airports can enable the detection of imported pathogens of concern, sometimes weeks before clinical surveillance</p>
-<p><span class="label">Proposed Solution:</span> However, most initiatives implemented during the COVID-19 pandemic remained short-lived pilots. As countries seek to institutionalize these systems, empirical evidence on implementation barriers, enablers, incentives, and stakeholder perspectives in aviation settings remains limited</p>
-<p><span class="label">Key Impact:</span> To our knowledge, this study offers the first cross-sector synthesis of determinants shaping institutionalization of genomic surveillance in airports</p>
+<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1">Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369658">10.64898/2026.12.04.26369658</a> · Score: <code>████░░░░░░</code> 0.366</p>
+<p><span class="label">Core Problem:</span> The reproduction number R describes the expected number of secondary infections caused by a primary infection, and is a central quantity in epidemic surveillance</p>
+<p><span class="label">Proposed Solution:</span> R is typically estimated from quantitative time series such as case counts, hospitalizations or deaths, and more recently from viral concentrations measured in wastewater by quantitative or droplet digital PCR. However, not all surveillance data are quantitative: some settings provide only detections and non-detections</p>
+<p><span class="label">Key Impact:</span> Our approach shows how, beyond quantitative loads, detections in wastewater and metagenomic sequencing can be used to track transmission dynamics</p>
 <p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
 </div>
 
-<div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.1101/2025.03.21.644136v5">Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2025.03.21.644136">10.1101/2025.03.21.644136</a> · Score: <code>███░░░░░░░</code> 0.348</p>
-<p><span class="label">Core Problem:</span> Sepsis caused by multidrug-resistant (MDR) bacteria, particularly Escherichia coli, represents a major global health threat because of high morbidity, mortality, and limited therapeutic options</p>
-<p><span class="label">Proposed Solution:</span> We characterised the phenotypic and genomic antimicrobial resistance, virulence potential, mobile genetic elements, and taxonomic identity of E. coli strain 266631E isolated from the blood of a sepsis patient</p>
-<p><span class="label">Key Impact:</span> Such surveillance is essential for tracking transmission pathways and limiting AMR dissemination across interconnected reservoirs</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.770850v1">HuR negatively regulates RIG-I expression and promotes coronavirus replication.</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.770850">10.64898/2026.12.04.770850</a> · Score: <code>███░░░░░░░</code> 0.303</p>
-<p><span class="label">Core Problem:</span> RNA-binding proteins are central regulators of the innate response to viral infection</p>
-<p><span class="label">Proposed Solution:</span> Human antigen R (HuR, also called ELAVL1) is an RNA-binding protein which post-transcriptionally regulates gene expression during homeostasis and under cell stress. However, its role in regulating RNA metabolism during viral infection is less well defined</p>
-<p><span class="label">Key Impact:</span> Together, our data show how HuR-RNA interactome is remodelled during the antiviral response and describe a new function for HuR in negatively regulating cytoplasmic RNA sensing by controlling the induction of RIG-I</p>
+<div class="article" id="virology-article-2">
+<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1">Certainty-Severity-Celerity: What Shapes Individuals&#x27; Protective Behavior in Bacterial Epidemics?</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369632">10.64898/2026.12.04.26369632</a> · Score: <code>████░░░░░░</code> 0.352</p>
+<p><span class="label">Core Problem:</span> The control of bacterial infection rests on two interventions between which individuals may choose, preventive vaccination and reactive antibiotic treatment, yet that choice is made under systematic distortions of risk and time perception which standard epidemic models do not represent</p>
+<p><span class="label">Proposed Solution:</span> We formulate an SVITR compartmental model coupled to replicator dynamics, in which individuals adopt vaccination, antibiotic treatment or no protection according to perceived payoffs, so that strategy frequencies and the epidemic evolve together. The payoffs incorporate three behavioral dimensions: Certainty, through a Prelec probability weighting function applied to the risks of severe disease and death; Severity, through the losses attached to those outcomes; and Celerity, through hyperbolic discounting of costs and benefits realised at different delays</p>
+<p><span class="label">Key Impact:</span> Behavioral distortion alone can therefore reverse the ranking of interventions that relative costs would predict, so that correcting economic incentives need not restore vaccination uptake unless the underlying biases are addressed</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
@@ -1097,6 +1019,11 @@ footer {
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.1101/2025.03.21.644136">Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.02.26369386">Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.26369650">A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.770850">HuR negatively regulates RIG-I expression and promotes coronavirus replication.</a><span class="history-date">Dec 06, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.771374">ReVSeq Visuals: Rapid, Extensible Viral Sequence Visualizations for Genomic Surveillance</a><span class="history-date">Dec 06, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.03.768039">Bruges-la-Morte: The second plague pandemic in a medieval metropolis</a><span class="history-date">Dec 05, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.03.770486">Chemical fixation enables single-cell proteomics of infectious virus-containing samples</a><span class="history-date">Dec 05, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.03.770804">High and variable costs of immunity against plasmids drive a sparse distribution of defence systems in bacteria.</a><span class="history-date">Dec 05, 2026</span></li>
@@ -1539,7 +1466,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-06T11:20:38 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-07T10:03:13 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
