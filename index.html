@@ -108,22 +108,75 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 07, 2026 — 2 preprints selected (Comp Bio: 0 · Virology: 2)</h2>
+  <h2>December 08, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
 </div>
 
 <nav class="tabs" role="tablist">
-  <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(0)</span></a>
-  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(2)</span></a>
+  <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(5)</span></a>
+  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(5)</span></a>
 </nav>
 
 <section class="panel" id="panel-core" role="tabpanel" aria-labelledby="tab-core">
 <h2 class="panel-heading">Computational &amp; Molecular Biology</h2>
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
-<p class="empty">No preprints cleared the relevance threshold for this track in the current window.</p>
+<ul class="toc-list">
+  <li><a href="#core-article-1">A zero-parameter biophysical model outperforms learned protein structural alignments</a></li>
+  <li><a href="#core-article-2">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a></li>
+  <li><a href="#core-article-3">A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation</a></li>
+  <li><a href="#core-article-4">scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis</a></li>
+  <li><a href="#core-article-5">A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)</a></li>
+</ul>
+
+<hr>
+
+<div class="article" id="core-article-1">
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1">A zero-parameter biophysical model outperforms learned protein structural alignments</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.03.771265">10.64898/2026.12.03.771265</a> · Score: <code>█████░░░░░</code> 0.510</p>
+<p><span class="label">Core Problem:</span> Protein structure search identifies distant homologs with shared biological activities</p>
+<p><span class="label">Proposed Solution:</span> Across hundreds of millions of predicted structures, fast tools increasingly rely on deep learning to embed proteins or compress 3D folds into discrete structural alphabets. Here we show that a simple, training-free, zero-parameter biophysical model (0p), built directly from local C -only backbone geometry and paired with standard Smith-Waterman alignment, outperforms Foldseek&#x27;s 3Di in remote fold retrieval and exact residue alignment F1 while prefiltering faster at comparable search speed</p>
+<p><span class="label">Key Impact:</span> Free of learned structural parameters, 0p offers an accurate, fast, and interpretable foundation for protein discovery across structural databases</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-2">
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.770332">10.64898/2026.12.02.770332</a> · Score: <code>█████░░░░░</code> 0.506</p>
+<p><span class="label">Core Problem:</span> Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development</p>
+<p><span class="label">Proposed Solution:</span> This remains a major challenge for biological foundation models, with many approaches failing to outperform empirical baselines such as cell population-level mean responses. Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations</p>
+<p><span class="label">Key Impact:</span> These findings provide proof of concept for using foundation models to conduct virtual perturbation screens and prioritize experimentally testable hypotheses in cancer biology</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-3">
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1">A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.768813">10.64898/2026.12.04.768813</a> · Score: <code>█████░░░░░</code> 0.474</p>
+<p><span class="label">Core Problem:</span> Pooled CRISPR screening is a key tool for drug target discovery and functional genomics</p>
+<p><span class="label">Proposed Solution:</span> While methods such as SLICE enable primary T cell screening, quality control relies on cancer-derived essentials because a well-defined non-malignant T-cell essentialome is lacking. To address this, we performed genome-wide CRISPR screens in healthy donor T cells to define a high-confidence set of T cell-essential genes</p>
+<p><span class="label">Key Impact:</span> As a rare resource derived from healthy, non-malignant T-cells, this dataset provides a specific QC standard for future T-cell screening and serves as a valuable resource for early drug discovery, enabling de-prioritisation of targets associated with pan-T-cell toxicity</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-4">
+<h3>4. <a href="https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3">scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2025.11.03.686374">10.1101/2025.11.03.686374</a> · Score: <code>████░░░░░░</code> 0.443</p>
+<p><span class="label">Core Problem:</span> Background: Identifying temporally differentially expressed genes (TDEGs) from single-cell RNA sequencing (scRNA-seq) data is essential for characterizing dynamic cellular state transitions in biological processes</p>
+<p><span class="label">Proposed Solution:</span> However, the sparse and noisy nature of scRNA-seq data presents statistical challenges for TDEG detection. Existing state-of-the-art methods are primarily based on generalized additive models (GAMs), which model each gene independently as a smooth function of pseudotime, without leveraging the variance-covariance structure shared among co-expressed genes along developmental trajectories, potentially reducing statistical power, increasing false discoveries, and limiting the identification and biological interpretation of transcriptional programs</p>
+<p><span class="label">Key Impact:</span> Conclusion: By incorporating the shared temporal covariance structure and latent functional components of gene expression trajectories, scFPC-DE improves the accuracy of TDEG detection and provides a biologically interpretable framework for investigating dynamic biological processes from single-cell transcriptomic data</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-5">
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771363v1">A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771363">10.64898/2026.12.04.771363</a> · Score: <code>████░░░░░░</code> 0.434</p>
+<p><span class="label">Core Problem:</span> Cannabis sativa L</p>
+<p><span class="label">Proposed Solution:</span> is a crop of immense economic and pharmacological importance, valued for its fiber, seed, and secondary metabolites production. Whole-genome sequencing data can accelerate breeding and genomic selection, and the identification of genes controlling chemical biosynthesis, stress tolerance, and agronomic characteristics</p>
+<p><span class="label">Key Impact:</span> sativa, providing an important foundation for understanding cannabis genomic diversity, determining the genetic architecture of agronomically and commercially relevant traits in this species, and enabling genomics-assisted breeding for cannabis</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+</div>
 
 <hr>
 
@@ -991,27 +1044,57 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing</a></li>
-  <li><a href="#virology-article-2">Certainty-Severity-Celerity: What Shapes Individuals&#x27; Protective Behavior in Bacterial Epidemics?</a></li>
+  <li><a href="#virology-article-1">A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India</a></li>
+  <li><a href="#virology-article-2">Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. &quot;Sodalinema alkaliphilum&quot;</a></li>
+  <li><a href="#virology-article-3">Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome</a></li>
+  <li><a href="#virology-article-4">Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children</a></li>
+  <li><a href="#virology-article-5">Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1">Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369658">10.64898/2026.12.04.26369658</a> · Score: <code>████░░░░░░</code> 0.366</p>
-<p><span class="label">Core Problem:</span> The reproduction number R describes the expected number of secondary infections caused by a primary infection, and is a central quantity in epidemic surveillance</p>
-<p><span class="label">Proposed Solution:</span> R is typically estimated from quantitative time series such as case counts, hospitalizations or deaths, and more recently from viral concentrations measured in wastewater by quantitative or droplet digital PCR. However, not all surveillance data are quantitative: some settings provide only detections and non-detections</p>
-<p><span class="label">Key Impact:</span> Our approach shows how, beyond quantitative loads, detections in wastewater and metagenomic sequencing can be used to track transmission dynamics</p>
-<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
+<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1">A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369635">10.64898/2026.12.04.26369635</a> · Score: <code>██████░░░░</code> 0.565</p>
+<p><span class="label">Core Problem:</span> Waste water based epidemiology (WBE) using Oxford Nanopore Technologies (ONT) sequencing has enabled high resolution pathogen surveillance, detecting novel mutations and community level prevalence</p>
+<p><span class="label">Proposed Solution:</span> This study evaluates the utility of ONT based (Midnight) amplicon sequencing for real time wastewater surveillance of SARS CoV 2 in Rajasthan, India, over a seven month period (December 2022 June 2023). A total of 28 untreated sewage samples were processed using an optimized ARTIC style workflow to generate viral genomes at variable depths (1 to 69x)</p>
+<p><span class="label">Key Impact:</span> These findings highlight the potential of ONT based wastewater sequencing as a complementary, rapid and community level genomic surveillance approach while emphasizing the importance of improved genomic recovery for mixed wastewater derived viral signals</p>
+<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1">Certainty-Severity-Celerity: What Shapes Individuals&#x27; Protective Behavior in Bacterial Epidemics?</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369632">10.64898/2026.12.04.26369632</a> · Score: <code>████░░░░░░</code> 0.352</p>
-<p><span class="label">Core Problem:</span> The control of bacterial infection rests on two interventions between which individuals may choose, preventive vaccination and reactive antibiotic treatment, yet that choice is made under systematic distortions of risk and time perception which standard epidemic models do not represent</p>
-<p><span class="label">Proposed Solution:</span> We formulate an SVITR compartmental model coupled to replicator dynamics, in which individuals adopt vaccination, antibiotic treatment or no protection according to perceived payoffs, so that strategy frequencies and the epidemic evolve together. The payoffs incorporate three behavioral dimensions: Certainty, through a Prelec probability weighting function applied to the risks of severe disease and death; Severity, through the losses attached to those outcomes; and Celerity, through hyperbolic discounting of costs and benefits realised at different delays</p>
-<p><span class="label">Key Impact:</span> Behavioral distortion alone can therefore reverse the ranking of interventions that relative costs would predict, so that correcting economic incentives need not restore vaccination uptake unless the underlying biases are addressed</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771307v1">Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. &quot;Sodalinema alkaliphilum&quot;</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771307">10.64898/2026.12.04.771307</a> · Score: <code>████░░░░░░</code> 0.435</p>
+<p><span class="label">Core Problem:</span> Cyanobacteria are among the most important primary producers on Earth</p>
+<p><span class="label">Proposed Solution:</span> Their death releases the organic carbon and nitrogen that sustain food webs across ecosystems. Some cyanobacteria are multicellular and display altruistic programmed cell death, that can be triggered by viral infection</p>
+<p><span class="label">Key Impact:</span> Our findings reveal a coordinated and redundant cell-death response that can overcome potential phage anti-defence strategies, positioning programmed cell death as an evolutionarily conserved mechanism and a potentially major driver of lysis in cyanophage-host dynamics</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-3">
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771129v1">Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.03.771129">10.64898/2026.12.03.771129</a> · Score: <code>████░░░░░░</code> 0.372</p>
+<p><span class="label">Core Problem:</span> Root-emitted volatile organic compounds (rVOCs) are increasingly recognised as mediators of belowground plant-microbe interactions, yet whether biotic stress reshapes rVOC-mediated bacterial community assembly remains poorly resolved</p>
+<p><span class="label">Proposed Solution:</span> We hypothesised that wild and domesticated tomato genotypes emit distinct rVOC profiles, that root-knot nematode infection further modifies these profiles in a genotype-dependent manner, and that these changes are associated with distinct bacterial assemblages. Using a belowground olfactometer that physically separates roots from a soil compartment, we profiled the rVOCs of the Galapagos endemic Solanum cheesmaniae and of domesticated Solanum lycopersicum by GC/Q-TOF-MS following infection with the root-knot nematode Meloidogyne incognita and characterised the bacterial communities establishing in the volatile-exposed soil by 16S rRNA gene amplicon sequencing</p>
+<p><span class="label">Key Impact:</span> Volatile-mediated bacterial assembly therefore appears to be a comparatively stable, genotype-associated trait that persists across infection-induced shifts in the root volatilome, with infection linked to taxon-level rather than whole-community changes</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-4">
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.771874v1">Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.771874">10.64898/2026.12.07.771874</a> · Score: <code>████░░░░░░</code> 0.366</p>
+<p><span class="label">Core Problem:</span> Since the emergence of the SARS-CoV-2 Omicron variant in late 2021, Omicron has continuously evolved into a variety of sublineages</p>
+<p><span class="label">Proposed Solution:</span> Following the emergence of JN. 1 in 2023, several descendants, including LP</p>
+<p><span class="label">Key Impact:</span> 2</p>
+<p><span class="label">Methodology:</span> Neutralization Assay techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-5">
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1">Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771516">10.64898/2026.12.04.771516</a> · Score: <code>████░░░░░░</code> 0.360</p>
+<p><span class="label">Core Problem:</span> Monkeypox virus (MPXV) remains a public health concern following the global Clade II outbreak of 2022 and the emergence of Clade Ib in Central Africa in 2023-2024</p>
+<p><span class="label">Proposed Solution:</span> These events highlight the importance of evaluating whether molecular tools maintain analytical target reactivity across the evolving diversity of MPXV and related Orthopoxviruses (OPXV). The QIAstat-Dx(R) Viral Vesicular (VV) Panel is a Research Use Only (RUO) multiplex PCR panel with three assays targeting MPXV Clade I, MPXV Clade II, and a broad OPXV region</p>
+<p><span class="label">Key Impact:</span> The results describe analytical target reactivity under research-use conditions and do not establish diagnostic performance</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
@@ -1019,6 +1102,8 @@ footer {
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.04.26369632">Certainty-Severity-Celerity: What Shapes Individuals&#x27; Protective Behavior in Bacterial Epidemics?</a><span class="history-date">Dec 07, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.26369658">Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing</a><span class="history-date">Dec 07, 2026</span></li>
   <li><a href="https://doi.org/10.1101/2025.03.21.644136">Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient</a><span class="history-date">Dec 06, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.02.26369386">Four years of statewide wastewater metagenomics reveals the dynamics of human virome circulation and outbreaks</a><span class="history-date">Dec 06, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.26369650">A qualitative study of barriers and enablers to the implementation of aviation genomic surveillance for public health</a><span class="history-date">Dec 06, 2026</span></li>
@@ -1466,7 +1551,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-07T10:03:13 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-08T10:02:27 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;

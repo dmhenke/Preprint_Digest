@@ -1,28 +1,93 @@
 {
-  "generated_utc": "2026-12-07T10:03:13.813549+00:00",
+  "generated_utc": "2026-12-08T10:02:27.162921+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
-      "articles": []
+      "articles": [
+        {
+          "rank": 1,
+          "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
+          "doi": "10.64898/2026.12.03.771265",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1",
+          "source": "biorxiv",
+          "score": 0.5095
+        },
+        {
+          "rank": 2,
+          "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+          "doi": "10.64898/2026.12.02.770332",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1",
+          "source": "biorxiv",
+          "score": 0.506
+        },
+        {
+          "rank": 3,
+          "title": "A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation",
+          "doi": "10.64898/2026.12.04.768813",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1",
+          "source": "biorxiv",
+          "score": 0.4743
+        },
+        {
+          "rank": 4,
+          "title": "scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis",
+          "doi": "10.1101/2025.11.03.686374",
+          "url": "https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3",
+          "source": "biorxiv",
+          "score": 0.4432
+        },
+        {
+          "rank": 5,
+          "title": "A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)",
+          "doi": "10.64898/2026.12.04.771363",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771363v1",
+          "source": "biorxiv",
+          "score": 0.4338
+        }
+      ]
     },
     "virology": {
       "name": "Virology, Pandemic Preparedness & Metagenomics",
       "articles": [
         {
           "rank": 1,
-          "title": "Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing",
-          "doi": "10.64898/2026.12.04.26369658",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1",
+          "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
+          "doi": "10.64898/2026.12.04.26369635",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1",
           "source": "medrxiv",
-          "score": 0.3657
+          "score": 0.5653
         },
         {
           "rank": 2,
-          "title": "Certainty-Severity-Celerity: What Shapes Individuals' Protective Behavior in Bacterial Epidemics?",
-          "doi": "10.64898/2026.12.04.26369632",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1",
-          "source": "medrxiv",
-          "score": 0.3517
+          "title": "Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. \"Sodalinema alkaliphilum\"",
+          "doi": "10.64898/2026.12.04.771307",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771307v1",
+          "source": "biorxiv",
+          "score": 0.4353
+        },
+        {
+          "rank": 3,
+          "title": "Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome",
+          "doi": "10.64898/2026.12.03.771129",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771129v1",
+          "source": "biorxiv",
+          "score": 0.3721
+        },
+        {
+          "rank": 4,
+          "title": "Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children",
+          "doi": "10.64898/2026.12.07.771874",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771874v1",
+          "source": "biorxiv",
+          "score": 0.366
+        },
+        {
+          "rank": 5,
+          "title": "Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity",
+          "doi": "10.64898/2026.12.04.771516",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1",
+          "source": "biorxiv",
+          "score": 0.3604
         }
       ]
     }
