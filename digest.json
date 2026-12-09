@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-08T10:02:27.162921+00:00",
+  "generated_utc": "2026-12-09T10:03:33.507632+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "A zero-parameter biophysical model outperforms learned protein structural alignments",
-          "doi": "10.64898/2026.12.03.771265",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1",
+          "title": "AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies",
+          "doi": "10.64898/2026.12.04.771381",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771381v1",
           "source": "biorxiv",
-          "score": 0.5095
+          "score": 0.5354
         },
         {
           "rank": 2,
-          "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
-          "doi": "10.64898/2026.12.02.770332",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1",
+          "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
+          "doi": "10.64898/2026.12.06.771668",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1",
           "source": "biorxiv",
-          "score": 0.506
+          "score": 0.5128
         },
         {
           "rank": 3,
-          "title": "A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation",
-          "doi": "10.64898/2026.12.04.768813",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1",
+          "title": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
+          "doi": "10.64898/2026.12.07.771289",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771289v1",
           "source": "biorxiv",
-          "score": 0.4743
+          "score": 0.5044
         },
         {
           "rank": 4,
-          "title": "scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis",
-          "doi": "10.1101/2025.11.03.686374",
-          "url": "https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3",
+          "title": "GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data",
+          "doi": "10.64898/2026.12.06.771744",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771744v1",
           "source": "biorxiv",
-          "score": 0.4432
+          "score": 0.4908
         },
         {
           "rank": 5,
-          "title": "A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)",
-          "doi": "10.64898/2026.12.04.771363",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771363v1",
+          "title": "Network toxicology identifies candidate diagnostic genes and C5AR1-linked myeloid remodeling in aromatic amine-related NSCLC",
+          "doi": "10.64898/2026.12.04.771515",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771515v1",
           "source": "biorxiv",
-          "score": 0.4338
+          "score": 0.461
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
-          "doi": "10.64898/2026.12.04.26369635",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1",
-          "source": "medrxiv",
-          "score": 0.5653
+          "title": "GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance",
+          "doi": "10.64898/2026.12.04.771238",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771238v1",
+          "source": "biorxiv",
+          "score": 0.4717
         },
         {
           "rank": 2,
-          "title": "Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. \"Sodalinema alkaliphilum\"",
-          "doi": "10.64898/2026.12.04.771307",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771307v1",
-          "source": "biorxiv",
-          "score": 0.4353
+          "title": "Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence",
+          "doi": "10.64898/2026.12.04.26369711",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369711v1",
+          "source": "medrxiv",
+          "score": 0.4558
         },
         {
           "rank": 3,
-          "title": "Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome",
-          "doi": "10.64898/2026.12.03.771129",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771129v1",
+          "title": "An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA",
+          "doi": "10.64898/2026.12.04.771490",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771490v1",
           "source": "biorxiv",
-          "score": 0.3721
+          "score": 0.4175
         },
         {
           "rank": 4,
-          "title": "Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children",
-          "doi": "10.64898/2026.12.07.771874",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771874v1",
-          "source": "biorxiv",
-          "score": 0.366
+          "title": "Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games",
+          "doi": "10.64898/2026.12.06.26369805",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369805v1",
+          "source": "medrxiv",
+          "score": 0.3808
         },
         {
           "rank": 5,
-          "title": "Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity",
-          "doi": "10.64898/2026.12.04.771516",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1",
+          "title": "Infection-activated hematopoietic stem cells harbor central trained immunity",
+          "doi": "10.64898/2026.12.04.771175",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771175v1",
           "source": "biorxiv",
-          "score": 0.3604
+          "score": 0.3466
         }
       ]
     }

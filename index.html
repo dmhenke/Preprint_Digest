@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 08, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 09, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">A zero-parameter biophysical model outperforms learned protein structural alignments</a></li>
-  <li><a href="#core-article-2">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a></li>
-  <li><a href="#core-article-3">A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation</a></li>
-  <li><a href="#core-article-4">scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis</a></li>
-  <li><a href="#core-article-5">A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)</a></li>
+  <li><a href="#core-article-1">AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies</a></li>
+  <li><a href="#core-article-2">Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model</a></li>
+  <li><a href="#core-article-3">A genome-scale siRNA perturbation atlas mapped by HiMAP-seq</a></li>
+  <li><a href="#core-article-4">GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data</a></li>
+  <li><a href="#core-article-5">Network toxicology identifies candidate diagnostic genes and C5AR1-linked myeloid remodeling in aromatic amine-related NSCLC</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771265v1">A zero-parameter biophysical model outperforms learned protein structural alignments</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.03.771265">10.64898/2026.12.03.771265</a> · Score: <code>█████░░░░░</code> 0.510</p>
-<p><span class="label">Core Problem:</span> Protein structure search identifies distant homologs with shared biological activities</p>
-<p><span class="label">Proposed Solution:</span> Across hundreds of millions of predicted structures, fast tools increasingly rely on deep learning to embed proteins or compress 3D folds into discrete structural alphabets. Here we show that a simple, training-free, zero-parameter biophysical model (0p), built directly from local C -only backbone geometry and paired with standard Smith-Waterman alignment, outperforms Foldseek&#x27;s 3Di in remote fold retrieval and exact residue alignment F1 while prefiltering faster at comparable search speed</p>
-<p><span class="label">Key Impact:</span> Free of learned structural parameters, 0p offers an accurate, fast, and interpretable foundation for protein discovery across structural databases</p>
-<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771381v1">AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771381">10.64898/2026.12.04.771381</a> · Score: <code>█████░░░░░</code> 0.535</p>
+<p><span class="label">Core Problem:</span> Therapeutic protein design is bottlenecked by insufficient data linking sequence to biological activity</p>
+<p><span class="label">Proposed Solution:</span> Here we report a system to synthesize sequences from a defined distribution at massive scale and then profile their activity using single cell sequencing. The laboratory system is controlled by machine learning algorithms, such that it produces large scale, in-distribution, information-rich training data</p>
+<p><span class="label">Key Impact:</span> Overall, AI-driven experimentation enabled programmable construction of massive laboratory training datasets, enabling training of foundation models for therapeutics design</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.02.770332">10.64898/2026.12.02.770332</a> · Score: <code>█████░░░░░</code> 0.506</p>
-<p><span class="label">Core Problem:</span> Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development</p>
-<p><span class="label">Proposed Solution:</span> This remains a major challenge for biological foundation models, with many approaches failing to outperform empirical baselines such as cell population-level mean responses. Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations</p>
-<p><span class="label">Key Impact:</span> These findings provide proof of concept for using foundation models to conduct virtual perturbation screens and prioritize experimentally testable hypotheses in cancer biology</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1">Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.06.771668">10.64898/2026.12.06.771668</a> · Score: <code>█████░░░░░</code> 0.513</p>
+<p><span class="label">Core Problem:</span> Single-cell foundation models built on large language model backbones have been proposed to predict transcriptional responses to perturbations, yet their out-of-distribution (OOD) reliability remains largely untested</p>
+<p><span class="label">Proposed Solution:</span> Here we present a preregistered OOD audit of Google DeepMind&#x27;s two-stage CellGemma system (google/cellgemma-e4b plus domain-matched ExpressionDecoders) across five independent human single-cell cohorts totaling 225,517 cells and 63 evaluation units, spanning CRISPRi iPSCs (KOLF2. 1J), pancreatic cancer cells (GSE292402), paired pre/post-chemotherapy ovarian cancer (GSE165897), paired pre/post anti-PD-1 colorectal cancer (GSE205506), and healthy organs (Tabula Sapiens)</p>
+<p><span class="label">Key Impact:</span> 0001)</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.768813v1">A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.768813">10.64898/2026.12.04.768813</a> · Score: <code>█████░░░░░</code> 0.474</p>
-<p><span class="label">Core Problem:</span> Pooled CRISPR screening is a key tool for drug target discovery and functional genomics</p>
-<p><span class="label">Proposed Solution:</span> While methods such as SLICE enable primary T cell screening, quality control relies on cancer-derived essentials because a well-defined non-malignant T-cell essentialome is lacking. To address this, we performed genome-wide CRISPR screens in healthy donor T cells to define a high-confidence set of T cell-essential genes</p>
-<p><span class="label">Key Impact:</span> As a rare resource derived from healthy, non-malignant T-cells, this dataset provides a specific QC standard for future T-cell screening and serves as a valuable resource for early drug discovery, enabling de-prioritisation of targets associated with pan-T-cell toxicity</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.771289v1">A genome-scale siRNA perturbation atlas mapped by HiMAP-seq</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.771289">10.64898/2026.12.07.771289</a> · Score: <code>█████░░░░░</code> 0.504</p>
+<p><span class="label">Core Problem:</span> Although combining single-cell transcriptome sequencing with pooled CRISPR interference has transformed functional mapping, it remains constrained by dropouts and fitness bias</p>
+<p><span class="label">Proposed Solution:</span> Here, we overcome these limitations using arrayed siRNA knockdown and targeted bulk transcriptome profiling to generate the HiMAP-seq Genetic Perturbation Atlas (HiGPA), encompassing 29,449 transcriptomes from 9,286 gene knockdowns, yielding robust signatures for an unprecedented and confident set of 8,119 perturbed genes. Using this arrayed, bulk and dense dataset, we reconstruct global human gene regulatory networks, identify ZNF816 as a direct transcriptional activator of CD274 (PD-L1), and assign pathway-level annotations to uncharacterized genes</p>
+<p><span class="label">Key Impact:</span> Collectively, HiGPA offers an information-rich resource for decoding human gene regulation and accelerating therapeutic discovery</p>
 <p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.1101/2025.11.03.686374v3">scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2025.11.03.686374">10.1101/2025.11.03.686374</a> · Score: <code>████░░░░░░</code> 0.443</p>
-<p><span class="label">Core Problem:</span> Background: Identifying temporally differentially expressed genes (TDEGs) from single-cell RNA sequencing (scRNA-seq) data is essential for characterizing dynamic cellular state transitions in biological processes</p>
-<p><span class="label">Proposed Solution:</span> However, the sparse and noisy nature of scRNA-seq data presents statistical challenges for TDEG detection. Existing state-of-the-art methods are primarily based on generalized additive models (GAMs), which model each gene independently as a smooth function of pseudotime, without leveraging the variance-covariance structure shared among co-expressed genes along developmental trajectories, potentially reducing statistical power, increasing false discoveries, and limiting the identification and biological interpretation of transcriptional programs</p>
-<p><span class="label">Key Impact:</span> Conclusion: By incorporating the shared temporal covariance structure and latent functional components of gene expression trajectories, scFPC-DE improves the accuracy of TDEG detection and provides a biologically interpretable framework for investigating dynamic biological processes from single-cell transcriptomic data</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771744v1">GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.06.771744">10.64898/2026.12.06.771744</a> · Score: <code>█████░░░░░</code> 0.491</p>
+<p><span class="label">Core Problem:</span> Generative models trained on single-cell RNA sequencing (scRNA-seq) data are proposed as a way to share synthetic cells when the real measurements cannot be released</p>
+<p><span class="label">Proposed Solution:</span> Whether such a release protects the cells used for training depends on what an adversary can access, and an audit that reports a single attack score hides that dependence. We present GenomeSafeBench, a membership-inference benchmark for synthetic scRNA-seq data</p>
+<p><span class="label">Key Impact:</span> DP-SGD also lowers fidelity on highly variable genes and makes the synthetic cells easier to detect</p>
 <p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771363v1">A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771363">10.64898/2026.12.04.771363</a> · Score: <code>████░░░░░░</code> 0.434</p>
-<p><span class="label">Core Problem:</span> Cannabis sativa L</p>
-<p><span class="label">Proposed Solution:</span> is a crop of immense economic and pharmacological importance, valued for its fiber, seed, and secondary metabolites production. Whole-genome sequencing data can accelerate breeding and genomic selection, and the identification of genes controlling chemical biosynthesis, stress tolerance, and agronomic characteristics</p>
-<p><span class="label">Key Impact:</span> sativa, providing an important foundation for understanding cannabis genomic diversity, determining the genetic architecture of agronomically and commercially relevant traits in this species, and enabling genomics-assisted breeding for cannabis</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771515v1">Network toxicology identifies candidate diagnostic genes and C5AR1-linked myeloid remodeling in aromatic amine-related NSCLC</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771515">10.64898/2026.12.04.771515</a> · Score: <code>█████░░░░░</code> 0.461</p>
+<p><span class="label">Core Problem:</span> Background Aromatic amines are established carcinogens, but their potential molecular associations with non-small cell lung cancer (NSCLC) remain poorly understood</p>
+<p><span class="label">Proposed Solution:</span> Methods: Candidate targets of three aromatic amines were integrated with NSCLC transcriptomic signatures using differential expression and co-expression analyses. Machine learning, immune infiltration analysis, single-cell sequencing, and molecular simulations were employed to identify candidate genes and investigate their biological relevance</p>
+<p><span class="label">Key Impact:</span> Conclusions: This integrative study identifies C5AR1-associated myeloid remodeling as a potential molecular link between aromatic amine-related signatures and the NSCLC immune microenvironment, providing a framework for future exposure-stratified studies and experimental validation</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.1101/2025.11.03.686374">scFPC-DE: Differential Expression Analysis Along Single Cell Trajectories via Functional Principal Component Analysis</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.02.770332">Predicting Transcriptional Responses to Diverse Perturbations with CellGemma</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.03.771265">A zero-parameter biophysical model outperforms learned protein structural alignments</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.768813">A Genome-Wide Essentiality Map for T Cell Screening Quality Control and Target Prioritisation</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.771363">A diploid genome assembly and whole-genome sequencing of a 537-strong diversity panel for drug-type cannabis (Cannabis sativa L.)</a><span class="history-date">Dec 08, 2026</span></li>
   <li><a href="https://doi.org/10.1101/2023.05.29.542713">Ripply1 and Gsc collectively suppress anterior endoderm differentiation from prechordal plate progenitors</a><span class="history-date">Dec 06, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.04.30.720820">Clonal embeddings allow exploratory analysis of lineage-resolved single-cell data</a><span class="history-date">Dec 06, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.26368726">A combined genomics and lipidomics approach identifies SMS1-deficiency as a novel inherited metabolic disorder</a><span class="history-date">Dec 06, 2026</span></li>
@@ -1044,64 +1049,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India</a></li>
-  <li><a href="#virology-article-2">Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. &quot;Sodalinema alkaliphilum&quot;</a></li>
-  <li><a href="#virology-article-3">Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome</a></li>
-  <li><a href="#virology-article-4">Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children</a></li>
-  <li><a href="#virology-article-5">Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity</a></li>
+  <li><a href="#virology-article-1">GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance</a></li>
+  <li><a href="#virology-article-2">Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence</a></li>
+  <li><a href="#virology-article-3">An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA</a></li>
+  <li><a href="#virology-article-4">Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games</a></li>
+  <li><a href="#virology-article-5">Infection-activated hematopoietic stem cells harbor central trained immunity</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1">A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369635">10.64898/2026.12.04.26369635</a> · Score: <code>██████░░░░</code> 0.565</p>
-<p><span class="label">Core Problem:</span> Waste water based epidemiology (WBE) using Oxford Nanopore Technologies (ONT) sequencing has enabled high resolution pathogen surveillance, detecting novel mutations and community level prevalence</p>
-<p><span class="label">Proposed Solution:</span> This study evaluates the utility of ONT based (Midnight) amplicon sequencing for real time wastewater surveillance of SARS CoV 2 in Rajasthan, India, over a seven month period (December 2022 June 2023). A total of 28 untreated sewage samples were processed using an optimized ARTIC style workflow to generate viral genomes at variable depths (1 to 69x)</p>
-<p><span class="label">Key Impact:</span> These findings highlight the potential of ONT based wastewater sequencing as a complementary, rapid and community level genomic surveillance approach while emphasizing the importance of improved genomic recovery for mixed wastewater derived viral signals</p>
-<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771238v1">GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771238">10.64898/2026.12.04.771238</a> · Score: <code>█████░░░░░</code> 0.472</p>
+<p><span class="label">Core Problem:</span> Abstract Background Streptococcus agalactiae (Group B Streptococcus, GBS) is one of the leading causes of neonatal sepsis and meningitis worldwide and is increasingly recognised as an important pathogen in adults, underscoring the need for global genomic surveillance</p>
+<p><span class="label">Proposed Solution:</span> The imminent introduction of a vaccine marks a critical turning point in disease prevention. Whole-genome sequencing (WGS) has already proven to be a powerful tool for pathogen surveillance offering high-resolution insights into transmission, evolution, and response to clinical interventions</p>
+<p><span class="label">Key Impact:</span> Conclusion The GBS Typing Pipeline provides a portable, scalable and containerised framework for genomic surveillance, that is well suited to large-scale datasets and serves as a model for adapting modular workflows to other bacterial pathogens</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771307v1">Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. &quot;Sodalinema alkaliphilum&quot;</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771307">10.64898/2026.12.04.771307</a> · Score: <code>████░░░░░░</code> 0.435</p>
-<p><span class="label">Core Problem:</span> Cyanobacteria are among the most important primary producers on Earth</p>
-<p><span class="label">Proposed Solution:</span> Their death releases the organic carbon and nitrogen that sustain food webs across ecosystems. Some cyanobacteria are multicellular and display altruistic programmed cell death, that can be triggered by viral infection</p>
-<p><span class="label">Key Impact:</span> Our findings reveal a coordinated and redundant cell-death response that can overcome potential phage anti-defence strategies, positioning programmed cell death as an evolutionarily conserved mechanism and a potentially major driver of lysis in cyanophage-host dynamics</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.04.26369711v1">Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.26369711">10.64898/2026.12.04.26369711</a> · Score: <code>█████░░░░░</code> 0.456</p>
+<p><span class="label">Core Problem:</span> Real-time disease prevalence is challenging to estimate, hampering outbreak response efforts</p>
+<p><span class="label">Proposed Solution:</span> Clinical cases can under-ascertain disease prevalence because they are biased by test availability, uptake, and towards symptomatic carriers. Community wastewater monitoring offers an alternative approach to estimate disease prevalence at scale</p>
+<p><span class="label">Key Impact:</span> Our results support the need for calibrating wastewater based epidemiological studies against contemporary viral infections, supporting an integrated wastewater, household survey, and genomic surveillance approach to assessing population-level disease prevalence estimates</p>
+<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.03.771129v1">Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.03.771129">10.64898/2026.12.03.771129</a> · Score: <code>████░░░░░░</code> 0.372</p>
-<p><span class="label">Core Problem:</span> Root-emitted volatile organic compounds (rVOCs) are increasingly recognised as mediators of belowground plant-microbe interactions, yet whether biotic stress reshapes rVOC-mediated bacterial community assembly remains poorly resolved</p>
-<p><span class="label">Proposed Solution:</span> We hypothesised that wild and domesticated tomato genotypes emit distinct rVOC profiles, that root-knot nematode infection further modifies these profiles in a genotype-dependent manner, and that these changes are associated with distinct bacterial assemblages. Using a belowground olfactometer that physically separates roots from a soil compartment, we profiled the rVOCs of the Galapagos endemic Solanum cheesmaniae and of domesticated Solanum lycopersicum by GC/Q-TOF-MS following infection with the root-knot nematode Meloidogyne incognita and characterised the bacterial communities establishing in the volatile-exposed soil by 16S rRNA gene amplicon sequencing</p>
-<p><span class="label">Key Impact:</span> Volatile-mediated bacterial assembly therefore appears to be a comparatively stable, genotype-associated trait that persists across infection-induced shifts in the root volatilome, with infection linked to taxon-level rather than whole-community changes</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771490v1">An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771490">10.64898/2026.12.04.771490</a> · Score: <code>████░░░░░░</code> 0.418</p>
+<p><span class="label">Core Problem:</span> In natural habitats, each cell is likely to be exposed to multiple mobile genetic elements (MGE), with coinfecting MGEs displaying a spectrum of interactions from cooperative to antagonistic</p>
+<p><span class="label">Proposed Solution:</span> Archaea are associated with a highly diverse mobilome, including viruses, plasmids and other types of MGEs. However, how archaeal MGEs interact with each other remains poorly understood</p>
+<p><span class="label">Key Impact:</span> Overall, we establish that SoV and SoS comprise a previously undescribed archaeal virus-satellite system and show that the nature of interactions between the two elements is context dependent, emphasizing the complexity of symbiotic relationships between coinfecting MGEs</p>
+<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.771874v1">Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.771874">10.64898/2026.12.07.771874</a> · Score: <code>████░░░░░░</code> 0.366</p>
-<p><span class="label">Core Problem:</span> Since the emergence of the SARS-CoV-2 Omicron variant in late 2021, Omicron has continuously evolved into a variety of sublineages</p>
-<p><span class="label">Proposed Solution:</span> Following the emergence of JN. 1 in 2023, several descendants, including LP</p>
-<p><span class="label">Key Impact:</span> 2</p>
-<p><span class="label">Methodology:</span> Neutralization Assay techniques were central to the study design.</p>
+<h3>4. <a href="https://www.medrxiv.org/content/10.64898/2026.12.06.26369805v1">Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.06.26369805">10.64898/2026.12.06.26369805</a> · Score: <code>████░░░░░░</code> 0.381</p>
+<p><span class="label">Core Problem:</span> Mass gatherings challenge routine surveillance and require enhanced, faster systems: the population moves, the threats interact, and many decision-makers are involved</p>
+<p><span class="label">Proposed Solution:</span> Host systems from the London Olympics in 2012 to the 2026 World Cup detect what has already presented and often have access to forecasts, but integrating them and reconciling disparate signals is an evolving science. We ask how best to integrate surveillance, modeling, and forecasting for earlier warning, more actionable intelligence, and better support for response</p>
+<p><span class="label">Key Impact:</span> These results support integrating predictive models with independent surveillance signals, existing operational intelligence, and clearly defined decision thresholds, as PHIA is designed to do; whether such integration improves decisions can be tested prospectively, beginning with weekly measles briefs for Los Angeles County and at the region&#x27;s other mass gatherings leading up to the 2028 Olympic and Paralympic Games</p>
+<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771516v1">Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771516">10.64898/2026.12.04.771516</a> · Score: <code>████░░░░░░</code> 0.360</p>
-<p><span class="label">Core Problem:</span> Monkeypox virus (MPXV) remains a public health concern following the global Clade II outbreak of 2022 and the emergence of Clade Ib in Central Africa in 2023-2024</p>
-<p><span class="label">Proposed Solution:</span> These events highlight the importance of evaluating whether molecular tools maintain analytical target reactivity across the evolving diversity of MPXV and related Orthopoxviruses (OPXV). The QIAstat-Dx(R) Viral Vesicular (VV) Panel is a Research Use Only (RUO) multiplex PCR panel with three assays targeting MPXV Clade I, MPXV Clade II, and a broad OPXV region</p>
-<p><span class="label">Key Impact:</span> The results describe analytical target reactivity under research-use conditions and do not establish diagnostic performance</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.04.771175v1">Infection-activated hematopoietic stem cells harbor central trained immunity</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.04.771175">10.64898/2026.12.04.771175</a> · Score: <code>███░░░░░░░</code> 0.347</p>
+<p><span class="label">Core Problem:</span> Cellular mechanisms driving durable innate immune memory, or trained immunity, remain incompletely defined</p>
+<p><span class="label">Proposed Solution:</span> We identify a previously unrecognized population of long-term hematopoietic stem cell-derived infection-activated HSCs (IA-HSCs) induced by diverse immunostimulatory agents, including Mycobacterium avium, Bacillus Calmette-Gu@eacute;rin (BCG), {beta}-glucan, and lipopolysaccharide (LPS). IA-HSCs persist long-term, exhibit reduced mitochondrial activity, and retain stemness more effectively than conventional HSCs after infection</p>
+<p><span class="label">Key Impact:</span> These findings identify IA-HSCs as a central reservoir of trained immunity and reveal opportunities to enhance immunity against emerging pathogens and resistant infections</p>
+<p><span class="label">Methodology:</span> Multi-Omics techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.03.771129">Host genotype shapes volatile-mediated bacterial assembly across nematode-induced shifts in the tomato root volatilome</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.26369635">A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.771307">Phage infection triggers multi-pronged abortive infection in filamentous cyanobacterium Ca. &quot;Sodalinema alkaliphilum&quot;</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.04.771516">Multiplex PCR Across the Evolving Landscape: Bioinformatic and Laboratory Evaluation of MPXV and Orthopoxvirus Target Reactivity</a><span class="history-date">Dec 08, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.07.771874">Neutralizing antibody response induced by XFG monovalent mRNA vaccines against SARS-CoV-2 variants in adults and children</a><span class="history-date">Dec 08, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.26369632">Certainty-Severity-Celerity: What Shapes Individuals&#x27; Protective Behavior in Bacterial Epidemics?</a><span class="history-date">Dec 07, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.26369658">Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing</a><span class="history-date">Dec 07, 2026</span></li>
   <li><a href="https://doi.org/10.1101/2025.03.21.644136">Whole-Genome Sequencing, Annotation and Phenotypic Taxonomic Confirmation of a Multidrug-Resistant Escherichia coli Strain Isolated from the Blood of a Sepsis Patient</a><span class="history-date">Dec 06, 2026</span></li>
@@ -1551,7 +1561,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-08T10:02:27 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-09T10:03:33 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
