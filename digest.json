@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-09T10:03:33.507632+00:00",
+  "generated_utc": "2026-12-10T10:03:32.721779+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies",
-          "doi": "10.64898/2026.12.04.771381",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771381v1",
+          "title": "UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets",
+          "doi": "10.64898/2026.12.08.772420",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772420v1",
           "source": "biorxiv",
-          "score": 0.5354
+          "score": 0.5324
         },
         {
           "rank": 2,
-          "title": "Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model",
-          "doi": "10.64898/2026.12.06.771668",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771668v1",
+          "title": "Single-cell prime editing for high-resolution phenotyping of variant effects",
+          "doi": "10.64898/2026.12.09.771837",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771837v1",
           "source": "biorxiv",
-          "score": 0.5128
+          "score": 0.4648
         },
         {
           "rank": 3,
-          "title": "A genome-scale siRNA perturbation atlas mapped by HiMAP-seq",
-          "doi": "10.64898/2026.12.07.771289",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771289v1",
+          "title": "EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis-regulatory elements",
+          "doi": "10.64898/2026.12.08.772309",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772309v1",
           "source": "biorxiv",
-          "score": 0.5044
+          "score": 0.4621
         },
         {
           "rank": 4,
-          "title": "GenomeSafeBench: Membership-Inference Auditing of Synthetic Single-Cell Expression Data",
-          "doi": "10.64898/2026.12.06.771744",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771744v1",
+          "title": "A genome-scale cis-regulatory atlas of human endoderm development",
+          "doi": "10.64898/2026.12.07.772082",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772082v1",
           "source": "biorxiv",
-          "score": 0.4908
+          "score": 0.4599
         },
         {
           "rank": 5,
-          "title": "Network toxicology identifies candidate diagnostic genes and C5AR1-linked myeloid remodeling in aromatic amine-related NSCLC",
-          "doi": "10.64898/2026.12.04.771515",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771515v1",
+          "title": "FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models",
+          "doi": "10.64898/2026.12.06.771728",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771728v1",
           "source": "biorxiv",
-          "score": 0.461
+          "score": 0.454
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance",
-          "doi": "10.64898/2026.12.04.771238",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771238v1",
+          "title": "Multi-omic characterisation of Tritrichomonas foetus cell surface antigens",
+          "doi": "10.64898/2026.12.08.772286",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772286v1",
           "source": "biorxiv",
-          "score": 0.4717
+          "score": 0.4203
         },
         {
           "rank": 2,
-          "title": "Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence",
-          "doi": "10.64898/2026.12.04.26369711",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369711v1",
-          "source": "medrxiv",
-          "score": 0.4558
+          "title": "Building a Case to Credit Sub-residual Ozone Treatment for Virus LRVs",
+          "doi": "10.64898/2026.12.07.768056",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.768056v1",
+          "source": "biorxiv",
+          "score": 0.4002
         },
         {
           "rank": 3,
-          "title": "An archaeal satellite is a conditional parasite of a thermoacidophilic virus with A-form DNA",
-          "doi": "10.64898/2026.12.04.771490",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771490v1",
+          "title": "Galectin 8 restricts enterovirus entry through a two-isoform, ATG7-independent mechanism in vitro and limits viral dissemination in mice",
+          "doi": "10.64898/2026.12.06.771708",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771708v1",
           "source": "biorxiv",
-          "score": 0.4175
+          "score": 0.3996
         },
         {
           "rank": 4,
-          "title": "Public Health Intelligence for Action: Lessons from the 2026 World Cup and a roadmap for the 2028 Games",
-          "doi": "10.64898/2026.12.06.26369805",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369805v1",
-          "source": "medrxiv",
-          "score": 0.3808
+          "title": "Mapping Organelle Remodeling Dynamics during Viral Infections",
+          "doi": "10.64898/2026.12.06.771648",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1",
+          "source": "biorxiv",
+          "score": 0.3948
         },
         {
           "rank": 5,
-          "title": "Infection-activated hematopoietic stem cells harbor central trained immunity",
-          "doi": "10.64898/2026.12.04.771175",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771175v1",
+          "title": "SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions",
+          "doi": "10.64898/2026.12.07.772140",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772140v1",
           "source": "biorxiv",
-          "score": 0.3466
+          "score": 0.3926
         }
       ]
     }
