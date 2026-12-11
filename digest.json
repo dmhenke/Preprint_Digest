@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-10T10:03:32.721779+00:00",
+  "generated_utc": "2026-12-11T10:07:07.798301+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets",
-          "doi": "10.64898/2026.12.08.772420",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772420v1",
+          "title": "TopGAE: A topology-informed regulatory influence-weighted graph autoencoder for gene regulatory network reconstruction from single-cell transcriptomics",
+          "doi": "10.64898/2026.12.07.771964",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771964v1",
           "source": "biorxiv",
-          "score": 0.5324
+          "score": 0.4708
         },
         {
           "rank": 2,
-          "title": "Single-cell prime editing for high-resolution phenotyping of variant effects",
-          "doi": "10.64898/2026.12.09.771837",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771837v1",
+          "title": "Genome-wide CRISPR Screens Link \u03b2-glucocerebrosidase Regulators to the Genetic Architecture of Parkinson's Disease",
+          "doi": "10.64898/2026.12.10.773003",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773003v1",
           "source": "biorxiv",
-          "score": 0.4648
+          "score": 0.4523
         },
         {
           "rank": 3,
-          "title": "EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis-regulatory elements",
-          "doi": "10.64898/2026.12.08.772309",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772309v1",
+          "title": "Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics",
+          "doi": "10.64898/2026.12.08.772281",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1",
           "source": "biorxiv",
-          "score": 0.4621
+          "score": 0.4321
         },
         {
           "rank": 4,
-          "title": "A genome-scale cis-regulatory atlas of human endoderm development",
-          "doi": "10.64898/2026.12.07.772082",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772082v1",
+          "title": "Classic Hodgkin lymphomas manifest neural lineage plasticity",
+          "doi": "10.64898/2026.12.08.771492",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771492v1",
           "source": "biorxiv",
-          "score": 0.4599
+          "score": 0.4258
         },
         {
           "rank": 5,
-          "title": "FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models",
-          "doi": "10.64898/2026.12.06.771728",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771728v1",
+          "title": "Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer",
+          "doi": "10.64898/2026.12.08.772278",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772278v1",
           "source": "biorxiv",
-          "score": 0.454
+          "score": 0.4221
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Multi-omic characterisation of Tritrichomonas foetus cell surface antigens",
-          "doi": "10.64898/2026.12.08.772286",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772286v1",
+          "title": "Disentangling mutation and selection at the codon level enables forecasting of viral evolution",
+          "doi": "10.64898/2026.12.09.772668",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772668v1",
           "source": "biorxiv",
-          "score": 0.4203
+          "score": 0.5118
         },
         {
           "rank": 2,
-          "title": "Building a Case to Credit Sub-residual Ozone Treatment for Virus LRVs",
-          "doi": "10.64898/2026.12.07.768056",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.768056v1",
+          "title": "Neural inference of epidemiological parameters from viral sequences with Teddy",
+          "doi": "10.64898/2026.01.05.697728",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.01.05.697728v2",
           "source": "biorxiv",
-          "score": 0.4002
+          "score": 0.4261
         },
         {
           "rank": 3,
-          "title": "Galectin 8 restricts enterovirus entry through a two-isoform, ATG7-independent mechanism in vitro and limits viral dissemination in mice",
-          "doi": "10.64898/2026.12.06.771708",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771708v1",
+          "title": "Kupffer-like macrophages sustain dengue virus infection in human liver organoids",
+          "doi": "10.64898/2026.12.09.772571",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772571v1",
           "source": "biorxiv",
-          "score": 0.3996
+          "score": 0.4192
         },
         {
           "rank": 4,
-          "title": "Mapping Organelle Remodeling Dynamics during Viral Infections",
-          "doi": "10.64898/2026.12.06.771648",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1",
-          "source": "biorxiv",
-          "score": 0.3948
+          "title": "Genome-wide phasing in routine diagnostic samples using long-read sequencing",
+          "doi": "10.64898/2026.12.08.26369809",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369809v1",
+          "source": "medrxiv",
+          "score": 0.4146
         },
         {
           "rank": 5,
-          "title": "SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions",
-          "doi": "10.64898/2026.12.07.772140",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772140v1",
-          "source": "biorxiv",
-          "score": 0.3926
+          "title": "Molecular Methods to Detect Vibrio cholerae and Associated Bacteriophages among Diarrheal Patients in Bangladesh",
+          "doi": "10.64898/2026.05.08.26352758",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.05.08.26352758v2",
+          "source": "medrxiv",
+          "score": 0.4022
         }
       ]
     }

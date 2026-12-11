@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 10, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 11, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets</a></li>
-  <li><a href="#core-article-2">Single-cell prime editing for high-resolution phenotyping of variant effects</a></li>
-  <li><a href="#core-article-3">EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis-regulatory elements</a></li>
-  <li><a href="#core-article-4">A genome-scale cis-regulatory atlas of human endoderm development</a></li>
-  <li><a href="#core-article-5">FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models</a></li>
+  <li><a href="#core-article-1">TopGAE: A topology-informed regulatory influence-weighted graph autoencoder for gene regulatory network reconstruction from single-cell transcriptomics</a></li>
+  <li><a href="#core-article-2">Genome-wide CRISPR Screens Link β-glucocerebrosidase Regulators to the Genetic Architecture of Parkinson&#x27;s Disease</a></li>
+  <li><a href="#core-article-3">Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics</a></li>
+  <li><a href="#core-article-4">Classic Hodgkin lymphomas manifest neural lineage plasticity</a></li>
+  <li><a href="#core-article-5">Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772420v1">UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.772420">10.64898/2026.12.08.772420</a> · Score: <code>█████░░░░░</code> 0.532</p>
-<p><span class="label">Core Problem:</span> Single-cell CRISPR screens link genetic perturbations to transcriptome-wide responses and are widely used to map gene regulatory networks, interpret genetic variants and identify therapeutic targets</p>
-<p><span class="label">Proposed Solution:</span> However, differences in experimental protocols, guide library designs, sequencing chemistries and analysis tools make datasets from different laboratories difficult to compare or integrate. Here we present UniPerturb, a modular Nextflow pipeline that takes single-cell CRISPR screens from sequencing reads to perturbation effects</p>
-<p><span class="label">Key Impact:</span> UniPerturb provides validated workflows, metadata standards and documented examples that make the analysis of single-cell CRISPR screens reproducible and comparable across assays, technologies and laboratories</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.771837v1">Single-cell prime editing for high-resolution phenotyping of variant effects</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.09.771837">10.64898/2026.12.09.771837</a> · Score: <code>█████░░░░░</code> 0.465</p>
-<p><span class="label">Core Problem:</span> Methods such as Perturb-seq that couple functional genomics screens to single-cell RNA sequencing (scRNA-seq) generate rich descriptions of gene function across cellular contexts</p>
-<p><span class="label">Proposed Solution:</span> However, they are mostly confined to perturbation types that do not reflect the diversity of the millions of known disease-associated genetic variants. Prime editing (PE) can introduce virtually any type of variant, but has not been exploited for scRNA-seq-coupled screens due to technical limitations, such as low editing efficiency</p>
-<p><span class="label">Key Impact:</span> Variant scanning with scPE-seq thus captures effects missed by fitness screens, expanding the diversity of variant phenotypes open to systematic study and uncovering the multiple routes by which disease variants alter protein function and cell state</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.771964v1">TopGAE: A topology-informed regulatory influence-weighted graph autoencoder for gene regulatory network reconstruction from single-cell transcriptomics</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.771964">10.64898/2026.12.07.771964</a> · Score: <code>█████░░░░░</code> 0.471</p>
+<p><span class="label">Core Problem:</span> Reconstructing directed gene regulatory networks (GRNs) from single-cell RNA sequencing (scRNA-seq) data is difficult due to technical dropout, high sparsity and cellular heterogeneity</p>
+<p><span class="label">Proposed Solution:</span> While supervised graph neural networks and autoencoder can leverage incomplete prior networks for representation learning, they aggregate neighbour embeddings, mask individual TF-influence on target genes and overfit these sparse priors over expression variation. Here, we present a topology-informed graph autoencoder (TopGAE) for directed GRN inference from single-cell transcriptomics</p>
+<p><span class="label">Key Impact:</span> TopGAE offers a practical approach for integrating incomplete chromatin-priors with noisy single-cell expression profiles to infer context-specific regulatory interactions</p>
 <p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
-<div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772309v1">EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis-regulatory elements</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.772309">10.64898/2026.12.08.772309</a> · Score: <code>█████░░░░░</code> 0.462</p>
-<p><span class="label">Core Problem:</span> Background and Objective: Editing human enhancers and three-dimensional (3D) chromatin boundaries promises programmable gene therapy, yet sequence design stalls at four coupled barriers: single-oracle reward hacking, cryptic splicing activation, CRISPR delivery and patient-haplotype limits, and progenitor toxicity</p>
-<p><span class="label">Proposed Solution:</span> We developed EnhancerForge, an open-source computational framework addressing all four barriers jointly. Methods: EnhancerForge integrates a three-stage discrete-continuous hybrid optimizer, paralog-exempt transcription-factor grammar, gene-clustered split conformal splicing risk control, progenitor-sparing therapeutic-index optimization, and delivery-aware prime- and base-editing physics across four foundation models (Sei, Malinois, AlphaGenome, Borzoi)</p>
-<p><span class="label">Key Impact:</span> Conclusions: EnhancerForge provides a reproducible, zero-GPU-verifiable blueprint for potent, splicing-certified, and CRISPR-deliverable cis-regulatory therapeutics</p>
+<div class="article" id="core-article-2">
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.773003v1">Genome-wide CRISPR Screens Link β-glucocerebrosidase Regulators to the Genetic Architecture of Parkinson&#x27;s Disease</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.773003">10.64898/2026.12.10.773003</a> · Score: <code>█████░░░░░</code> 0.452</p>
+<p><span class="label">Core Problem:</span> Heterozygous GBA1 variants are the most common genetic risk factor for Parkinson&#x27;s disease (PD), yet only a minority of GBA1 variant carriers develop disease</p>
+<p><span class="label">Proposed Solution:</span> This incomplete penetrance suggests that additional factors, including genetic modifiers, ultimately determine individual disease risk. One contributing factor may be endolysosomal GCase activity itself, whose regulation remains poorly understood</p>
+<p><span class="label">Key Impact:</span> Taken together, our results implicate GCase activity in PD through both common and rare genetic drivers, providing the first evidence that genetic variation boosting GCase activity is protective against PD</p>
 <p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="core-article-3">
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1">Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.772281">10.64898/2026.12.08.772281</a> · Score: <code>████░░░░░░</code> 0.432</p>
+<p><span class="label">Core Problem:</span> Single-cell profiles capture how hepatocytes respond to acetaminophen, but it remains difficult to connect the states observed during injury and recovery</p>
+<p><span class="label">Proposed Solution:</span> We developed TrajRisk to learn directed transition graphs between successive sampling times and integrate gene expression across these graphs with a multiscale graph neural network. The resulting score estimates a hepatocyte&#x27;s position along a mouse injury-recovery reference</p>
+<p><span class="label">Key Impact:</span> TrajRisk prioritizes transitions and gene programs for experimental studies of liver repair</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.772082v1">A genome-scale cis-regulatory atlas of human endoderm development</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.772082">10.64898/2026.12.07.772082</a> · Score: <code>█████░░░░░</code> 0.460</p>
-<p><span class="label">Core Problem:</span> Reconstructing gene regulatory networks during human development requires identifying functional cis-regulatory elements (CREs) and their target genes, yet current large-scale regulatory maps derive largely from steady-state cell lines and miss dynamic interactions that emerge during developmental transitions</p>
-<p><span class="label">Proposed Solution:</span> Here, we establish a cis-regulatory atlas of human definitive endoderm differentiation by integrating the largest CRE CRISPRi Perturb-seq screen to date in a human developmental system with single-cell multiomics, natural genetic variation, and predictive modeling. Perturbation of more than 10,000 candidate CREs identified 1,770 cis-element-to-gene (cis-E2G) links, compared with 471 in the current ENCODE CRISPR benchmark aggregated from multiple studies in a cancer cell line (K562)</p>
-<p><span class="label">Key Impact:</span> This study provides a foundation for reconstructing developmental regulatory networks, interpreting noncoding variation, and training AI models of gene regulation</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.771492v1">Classic Hodgkin lymphomas manifest neural lineage plasticity</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.771492">10.64898/2026.12.08.771492</a> · Score: <code>████░░░░░░</code> 0.426</p>
+<p><span class="label">Core Problem:</span> Classic Hodgkin lymphomas (HL) consist of rare malignant Hodgkin Reed-Sternberg (HRS) arranged in proliferative foci within a dense immune microenvironment and display a contiguous pattern of tumor spread</p>
+<p><span class="label">Proposed Solution:</span> Recurrent mutations are heterogeneous and shared with other lymphomas, indicating that genetics alone cannot explain this distinct architecture and clinical behavior. Here we show, using single-cell Genotyping of Transcriptomes with lineage tracing by VDJ-sequencing, that HRS cells within each tumor undergo dynamic shifts in heterogeneous cell states, including those of inflammatory response and neural lineage differentiation programs</p>
+<p><span class="label">Key Impact:</span> We propose a model wherein HRS cell state plasticity and neural differentiation, in cooperation with somatic mutations, underlie the tumor architecture and immune regulation with implications for immunotherapy response</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771728v1">FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.06.771728">10.64898/2026.12.06.771728</a> · Score: <code>█████░░░░░</code> 0.454</p>
-<p><span class="label">Core Problem:</span> Autoregressive transcriptomic foundation models such as CellGemma cast perturbation response prediction as text generation over single-token gene vocabularies, yet face a three-part structural bottleneck: generating only a sparse list of top genes assigns exact zero change to ~19,000 ungenerated genes, collapsing broad ranking metrics (0</p>
-<p><span class="label">Proposed Solution:</span> 493 ROC-AUC on unseen Tahoe perturbations); sampling 10 stochastic rollouts of 1,024-8,192 tokens multiplies compute to ~3e14 FLOPs per condition; and 13 isolated dataset-specific decoders fail across sequencing depths (R^2 &lt;= -2. 0)</p>
-<p><span class="label">Key Impact:</span> 6667)</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772278v1">Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.772278">10.64898/2026.12.08.772278</a> · Score: <code>████░░░░░░</code> 0.422</p>
+<p><span class="label">Core Problem:</span> Genome-wide association studies have identified numerous germline variants associated with breast cancer risk, and most of these variants are in non-coding regions</p>
+<p><span class="label">Proposed Solution:</span> However, the functional mechanisms by which these non-coding variants contribute to disease susceptibility remain poorly understood, particularly in African-ancestry (AA) women. We sought to identify functional regulatory variants that may contribute to breast cancer initiation and progression and to characterize their cell type-specific regulatory effects</p>
+<p><span class="label">Key Impact:</span> Together, these findings suggest that inherited regulatory variation may contribute to cellular-state heterogeneity in the tumor microenvironment and breast cancer susceptibility</p>
+<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.06.771728">FlashCellGemma: Single-Pass Logit Readout and Conformal Calibration for Autoregressive Virtual-Cell Models</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.07.772082">A genome-scale cis-regulatory atlas of human endoderm development</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.08.772309">EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis-regulatory elements</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.08.772420">UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.09.771837">Single-cell prime editing for high-resolution phenotyping of variant effects</a><span class="history-date">Dec 10, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.771381">AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies</a><span class="history-date">Dec 09, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.771515">Network toxicology identifies candidate diagnostic genes and C5AR1-linked myeloid remodeling in aromatic amine-related NSCLC</a><span class="history-date">Dec 09, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.06.771668">Out-of-distribution audit and post-hoc calibration of the CellGemma single-cell foundation model</a><span class="history-date">Dec 09, 2026</span></li>
@@ -1054,64 +1059,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Multi-omic characterisation of Tritrichomonas foetus cell surface antigens</a></li>
-  <li><a href="#virology-article-2">Building a Case to Credit Sub-residual Ozone Treatment for Virus LRVs</a></li>
-  <li><a href="#virology-article-3">Galectin 8 restricts enterovirus entry through a two-isoform, ATG7-independent mechanism in vitro and limits viral dissemination in mice</a></li>
-  <li><a href="#virology-article-4">Mapping Organelle Remodeling Dynamics during Viral Infections</a></li>
-  <li><a href="#virology-article-5">SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions</a></li>
+  <li><a href="#virology-article-1">Disentangling mutation and selection at the codon level enables forecasting of viral evolution</a></li>
+  <li><a href="#virology-article-2">Neural inference of epidemiological parameters from viral sequences with Teddy</a></li>
+  <li><a href="#virology-article-3">Kupffer-like macrophages sustain dengue virus infection in human liver organoids</a></li>
+  <li><a href="#virology-article-4">Genome-wide phasing in routine diagnostic samples using long-read sequencing</a></li>
+  <li><a href="#virology-article-5">Molecular Methods to Detect Vibrio cholerae and Associated Bacteriophages among Diarrheal Patients in Bangladesh</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772286v1">Multi-omic characterisation of Tritrichomonas foetus cell surface antigens</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.772286">10.64898/2026.12.08.772286</a> · Score: <code>████░░░░░░</code> 0.420</p>
-<p><span class="label">Core Problem:</span> Tritrichomonas foetus is a trichomonad parasite of vertebrates and the cause of bovine trichomonosis across the United States and elsewhere</p>
-<p><span class="label">Proposed Solution:</span> Current and future control of this disease, which remains a substantial cost to livestock production, depends on reliable parasite antigens for diagnosis and vaccination. Here, we integrate multiple omic approaches including subcellular spatial proteomics, in vivo and single-cell transcriptomics, populations genomics and immunogenicity assays to infer T</p>
-<p><span class="label">Key Impact:</span> Antigens we characterise in detail, such as secreted cysteine peptidase and a galactose-binding transmembrane protein, are diagnostic disease markers that could be used to immunise or for monitoring and preventing bovine trichomonosis in livestock herds</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.772668v1">Disentangling mutation and selection at the codon level enables forecasting of viral evolution</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.09.772668">10.64898/2026.12.09.772668</a> · Score: <code>█████░░░░░</code> 0.512</p>
+<p><span class="label">Core Problem:</span> Forecasting viral evolution is central to vaccine strain selection, variant characterisation, and genomic surveillance</p>
+<p><span class="label">Proposed Solution:</span> Machine-learning models trained on viral sequence alignments conflate mutational accessibility with natural selection, while existing benchmarks typically rely on static laboratory assays or validation on phylogenetically leaky test/train splits. Here, we explicitly separate mutation from selection under a zero-leakage validation framework spanning 149 held-out clades across 16 genes from four human RNA viruses: influenza A/H3N2, SARS-CoV-2, respiratory syncytial virus, and hepatitis C virus</p>
+<p><span class="label">Key Impact:</span> We demonstrate how calibrated mutation-selection models can use quantified historical constraints to accurately forecast the future, and flag departures from historic selection as low-probability outliers</p>
+<p><span class="label">Methodology:</span> Transformer techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.768056v1">Building a Case to Credit Sub-residual Ozone Treatment for Virus LRVs</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.768056">10.64898/2026.12.07.768056</a> · Score: <code>████░░░░░░</code> 0.400</p>
-<p><span class="label">Core Problem:</span> Potable reuse has become an increasingly popular water supply augmentation strategy to mitigate the strain of various environmental and societal factors on available water resources</p>
-<p><span class="label">Proposed Solution:</span> To meet the stringent microbial and chemical requirements in associated regulatory frameworks, potable reuse systems typically employ multi-barrier treatment trains that incorporate conventional and advanced water treatment processes. However, some of the unit processes may be un(der)credited for one or more targets</p>
-<p><span class="label">Key Impact:</span> 5 LRVs) effectively predict virus inactivation, providing a real-time verification approach for LRV crediting in potable reuse applications</p>
-<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771708v1">Galectin 8 restricts enterovirus entry through a two-isoform, ATG7-independent mechanism in vitro and limits viral dissemination in mice</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.06.771708">10.64898/2026.12.06.771708</a> · Score: <code>████░░░░░░</code> 0.400</p>
-<p><span class="label">Core Problem:</span> Interferon is essential for controlling viral infection and limiting pathogenesis</p>
-<p><span class="label">Proposed Solution:</span> While mice are the most broadly used animal model to study viral pathogenesis, these models often ablate type I interferon signaling, underscoring the im-portance of murine interferon-induced genes in viral control. Here, using an interferon-based genome-wide CRISPR screen in mouse cells, we show that galectin 8 (Lgals8) is an antiviral effector against the human enterovirus cox-sackievirus B3 (CVB3)</p>
-<p><span class="label">Key Impact:</span> These findings support a potentially unique antiviral mech-anism for galectin 8 and establish a Lgals8 knockout model to study enterovirus infection in vivo without ablation of type I interferon</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
-</div>
-
-<div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771648v1">Mapping Organelle Remodeling Dynamics during Viral Infections</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.06.771648">10.64898/2026.12.06.771648</a> · Score: <code>████░░░░░░</code> 0.395</p>
-<p><span class="label">Core Problem:</span> Cells remodel their organelles as they change state, but most studies measure this at fixed endpoints, in population averages, and one organelle at a time</p>
-<p><span class="label">Proposed Solution:</span> This leaves the order, coordination, and heterogeneity unclear. We report the Infectomics Imaging Atlas: 23 A549 lines with endogenous GFP-3xHA tags across 17 organelles (Organelle Box), imaged live during dengue (DENV) and Zika (ZIKV) infection with an infection sensor and quantitative phase imaging (Infectomics Imaging Dataset)</p>
-<p><span class="label">Key Impact:</span> These tools form a reusable resource for modeling how perturbations rewire cellular organization</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.01.05.697728v2">Neural inference of epidemiological parameters from viral sequences with Teddy</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.01.05.697728">10.64898/2026.01.05.697728</a> · Score: <code>████░░░░░░</code> 0.426</p>
+<p><span class="label">Core Problem:</span> Estimating how fast infections spread or how long they last is essential to control outbreaks</p>
+<p><span class="label">Proposed Solution:</span> Phylodynamic methods enable the inference of key epidemiological parameters from phylogenetic trees built using viral genomic data but remain limited in terms of biological realism and speed because they need to derive and compute likelihoods. To lay the groundwork for overcoming these limitations, we introduce a deep learning-based framework, called Teddy, which is directly trained on alignments of viral genetic sequences</p>
+<p><span class="label">Key Impact:</span> Overall, this first implementation of a phylogeny-free and likelihood-free phylodynamic inference method opens a wide range of perspectives for the field</p>
 <p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
 </div>
 
+<div class="article" id="virology-article-3">
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.09.772571v1">Kupffer-like macrophages sustain dengue virus infection in human liver organoids</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.09.772571">10.64898/2026.12.09.772571</a> · Score: <code>████░░░░░░</code> 0.419</p>
+<p><span class="label">Core Problem:</span> Dengue virus (DENV) infection frequently involves the liver, yet what the virus does to human liver tissue is hard to establish: patients differ in comorbidity, infection timing and immune history, and cell lines offer experimental control without tissue complexity</p>
+<p><span class="label">Proposed Solution:</span> Liver organoids models provide both, but not been to study infection in the presence of the liver-resident macrophages, Kupffer cells, which can be infected by DENV and shape the local immune response. We generated isogenic human iPSC-derived liver organoids differing only in the presence of Kupffer-like macrophages</p>
+<p><span class="label">Key Impact:</span> Liver-resident Kupffer-like macrophages therefore sustain, rather than restrict, DENV infection</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-4">
+<h3>4. <a href="https://www.medrxiv.org/content/10.64898/2026.12.08.26369809v1">Genome-wide phasing in routine diagnostic samples using long-read sequencing</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.26369809">10.64898/2026.12.08.26369809</a> · Score: <code>████░░░░░░</code> 0.415</p>
+<p><span class="label">Core Problem:</span> Accurate haplotype phasing is critical for clinical variant interpretation, particularly cis/trans resolution in recessive Mendelian disease</p>
+<p><span class="label">Proposed Solution:</span> Long-read sequencing enables direct haplotype reconstruction, but its performance across clinically relevant regions is not well characterised. Phasing accuracy was evaluated by nanopore whole genome sequencing of HG002 (NA24385) against Genome in a Bottle (GIAB) high-confidence phased variants, using pairwise and per-variant metrics</p>
+<p><span class="label">Key Impact:</span> Substantial phasing is achievable with standard laboratory protocols, supporting integration into routine clinical genomic workflows</p>
+<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
+</div>
+
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.772140v1">SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.772140">10.64898/2026.12.07.772140</a> · Score: <code>████░░░░░░</code> 0.393</p>
-<p><span class="label">Core Problem:</span> Human cytomegalovirus (HCMV) is the most common viral congenital infection and a major cause of disease in immunocompromised patients</p>
-<p><span class="label">Proposed Solution:</span> In these groups, individuals frequently carry more than one genetically distinct HCMV strain, and strain composition can shift over time. Routine qPCR quantifies viral load but provides no information on strain composition, whereas whole-genome and target-enrichment sequencing generally require viral loads greater than those present in routine diagnostic specimens</p>
-<p><span class="label">Key Impact:</span> Overall, SubARTIC provides a reproducible framework for longitudinal HCMV strain profiling</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>5. <a href="https://www.medrxiv.org/content/10.64898/2026.05.08.26352758v2">Molecular Methods to Detect Vibrio cholerae and Associated Bacteriophages among Diarrheal Patients in Bangladesh</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.05.08.26352758">10.64898/2026.05.08.26352758</a> · Score: <code>████░░░░░░</code> 0.402</p>
+<p><span class="label">Core Problem:</span> Molecular diagnostics to detect Vibrio cholerae (Vc) may be negatively impacted by pathogen-specific lytic bacteriophage (phage) predation</p>
+<p><span class="label">Proposed Solution:</span> To address this problem, phage detection as a proxy for pathogen detection has been proposed. However, efforts to modernize cholera diagnostics with molecular tools require addressing knowledge gaps on best practices to detect Vc and associated bacteriophages</p>
+<p><span class="label">Key Impact:</span> These findings provide insights on how to prioritize molecular methods in the cholera field as well as related less tractable diseases facing similar diagnostic challenges</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.06.771648">Mapping Organelle Remodeling Dynamics during Viral Infections</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.06.771708">Galectin 8 restricts enterovirus entry through a two-isoform, ATG7-independent mechanism in vitro and limits viral dissemination in mice</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.07.768056">Building a Case to Credit Sub-residual Ozone Treatment for Virus LRVs</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.07.772140">SubARTIC: a novel amplicon-based method to distinguish HCMV strains and distributions</a><span class="history-date">Dec 10, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.08.772286">Multi-omic characterisation of Tritrichomonas foetus cell surface antigens</a><span class="history-date">Dec 10, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.26369711">Variant-dependent fecal shedding improves wastewater informed estimation of infectious disease prevalence</a><span class="history-date">Dec 09, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.771175">Infection-activated hematopoietic stem cells harbor central trained immunity</a><span class="history-date">Dec 09, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.04.771238">GBS Typing Pipeline: Scalable, Portable Genomic Analysis for Streptococcus agalactiae Surveillance</a><span class="history-date">Dec 09, 2026</span></li>
@@ -1571,7 +1581,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-10T10:03:32 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-11T10:07:07 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
