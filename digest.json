@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-11T10:07:07.798301+00:00",
+  "generated_utc": "2026-12-12T15:03:14.823853+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "TopGAE: A topology-informed regulatory influence-weighted graph autoencoder for gene regulatory network reconstruction from single-cell transcriptomics",
-          "doi": "10.64898/2026.12.07.771964",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771964v1",
+          "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
+          "doi": "10.64898/2026.12.04.771423",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v1",
           "source": "biorxiv",
-          "score": 0.4708
+          "score": 0.5323
         },
         {
           "rank": 2,
-          "title": "Genome-wide CRISPR Screens Link \u03b2-glucocerebrosidase Regulators to the Genetic Architecture of Parkinson's Disease",
-          "doi": "10.64898/2026.12.10.773003",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773003v1",
+          "title": "Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations",
+          "doi": "10.64898/2026.12.08.772156",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1",
           "source": "biorxiv",
-          "score": 0.4523
+          "score": 0.4744
         },
         {
           "rank": 3,
-          "title": "Treatment-aware multiscale graph neural networks for trajectory-informed risk propagation in single-cell transcriptomics",
-          "doi": "10.64898/2026.12.08.772281",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772281v1",
+          "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
+          "doi": "10.64898/2026.12.11.773280",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1",
           "source": "biorxiv",
-          "score": 0.4321
+          "score": 0.4737
         },
         {
           "rank": 4,
-          "title": "Classic Hodgkin lymphomas manifest neural lineage plasticity",
-          "doi": "10.64898/2026.12.08.771492",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771492v1",
+          "title": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
+          "doi": "10.64898/2026.12.09.772087",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772087v1",
           "source": "biorxiv",
-          "score": 0.4258
+          "score": 0.4567
         },
         {
           "rank": 5,
-          "title": "Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer",
-          "doi": "10.64898/2026.12.08.772278",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772278v1",
+          "title": "Macrophage factors that restrict Staphylococcus aureus growth identified through an image-based CRISPR screen.",
+          "doi": "10.64898/2026.12.09.771944",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771944v1",
           "source": "biorxiv",
-          "score": 0.4221
+          "score": 0.4543
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Disentangling mutation and selection at the codon level enables forecasting of viral evolution",
-          "doi": "10.64898/2026.12.09.772668",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772668v1",
-          "source": "biorxiv",
-          "score": 0.5118
+          "title": "Mind the Gaps: A physical basis for species validation in clinical metagenomics",
+          "doi": "10.64898/2026.09.23.26363603",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.09.23.26363603v2",
+          "source": "medrxiv",
+          "score": 0.3708
         },
         {
           "rank": 2,
-          "title": "Neural inference of epidemiological parameters from viral sequences with Teddy",
-          "doi": "10.64898/2026.01.05.697728",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.01.05.697728v2",
-          "source": "biorxiv",
-          "score": 0.4261
+          "title": "Competition for susceptible contacts generates superspreading among identical hosts",
+          "doi": "10.64898/2026.12.10.26370083",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370083v1",
+          "source": "medrxiv",
+          "score": 0.3613
         },
         {
           "rank": 3,
-          "title": "Kupffer-like macrophages sustain dengue virus infection in human liver organoids",
-          "doi": "10.64898/2026.12.09.772571",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772571v1",
+          "title": "Naturally occurring defective viral genomes of H5N1 avian influenza are highly diverse and encode signatures of host origins",
+          "doi": "10.64898/2026.12.08.772091",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772091v1",
           "source": "biorxiv",
-          "score": 0.4192
+          "score": 0.3553
         },
         {
           "rank": 4,
-          "title": "Genome-wide phasing in routine diagnostic samples using long-read sequencing",
-          "doi": "10.64898/2026.12.08.26369809",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369809v1",
+          "title": "Gut profiles of asymptomatic Salmonella carriers suggest that microbiota composition may prevent disease",
+          "doi": "10.64898/2026.12.10.26370143",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370143v1",
           "source": "medrxiv",
-          "score": 0.4146
+          "score": 0.354
         },
         {
           "rank": 5,
-          "title": "Molecular Methods to Detect Vibrio cholerae and Associated Bacteriophages among Diarrheal Patients in Bangladesh",
-          "doi": "10.64898/2026.05.08.26352758",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.05.08.26352758v2",
-          "source": "medrxiv",
-          "score": 0.4022
+          "title": "Virus-induced ADP-ribosylation activates a conserved immune NADase",
+          "doi": "10.64898/2026.12.10.772848",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772848v1",
+          "source": "biorxiv",
+          "score": 0.3498
         }
       ]
     }
