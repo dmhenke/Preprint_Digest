@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-12T15:03:14.823853+00:00",
+  "generated_utc": "2026-12-13T10:02:53.241958+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "RescueNet: A Forward-Consistent Single-Cell Framework for Alzheimers Disease Drug Repurposing",
-          "doi": "10.64898/2026.12.04.771423",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771423v1",
+          "title": "Herbal medicine knowledge-guided representation learning identifies botanical modulators of PD-L1 blockade",
+          "doi": "10.64898/2026.12.09.772751",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772751v1",
           "source": "biorxiv",
-          "score": 0.5323
+          "score": 0.4546
         },
         {
           "rank": 2,
-          "title": "Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations",
-          "doi": "10.64898/2026.12.08.772156",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772156v1",
+          "title": "Cell type-specific decoding of microenvironmental signaling in mammalian heart regeneration",
+          "doi": "10.64898/2026.12.10.773033",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773033v1",
           "source": "biorxiv",
-          "score": 0.4744
+          "score": 0.4043
         },
         {
           "rank": 3,
-          "title": "Steering protein language models at single-residue resolution accelerates low-N protein engineering",
-          "doi": "10.64898/2026.12.11.773280",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1",
+          "title": "Genotype-resolved single-cell transcriptomics reveals context-dependent effects of genetic variants",
+          "doi": "10.64898/2026.12.10.772077",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772077v1",
           "source": "biorxiv",
-          "score": 0.4737
+          "score": 0.3897
         },
         {
           "rank": 4,
-          "title": "LeukoFlux: Zero-Shot Perturbation Modeling for Drug Sensitivity and CAR-T Priming in AML",
-          "doi": "10.64898/2026.12.09.772087",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772087v1",
+          "title": "Evaluating the pre-clinical utility of zebrafish scales for modelling cellular and genetic determinants of human skeletal health.",
+          "doi": "10.64898/2026.12.07.771294",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771294v1",
           "source": "biorxiv",
-          "score": 0.4567
+          "score": 0.3768
         },
         {
           "rank": 5,
-          "title": "Macrophage factors that restrict Staphylococcus aureus growth identified through an image-based CRISPR screen.",
-          "doi": "10.64898/2026.12.09.771944",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771944v1",
+          "title": "Blocking oncogenic protein synthesis creates an adaptive dependency on mitotic translation",
+          "doi": "10.64898/2026.12.10.773067",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773067v1",
           "source": "biorxiv",
-          "score": 0.4543
+          "score": 0.3747
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Mind the Gaps: A physical basis for species validation in clinical metagenomics",
-          "doi": "10.64898/2026.09.23.26363603",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.09.23.26363603v2",
-          "source": "medrxiv",
-          "score": 0.3708
+          "title": "ViroCatch: sensitive enrichment of divergent human-infecting viruses via nanopore adaptive sampling",
+          "doi": "10.64898/2026.12.10.772541",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772541v1",
+          "source": "biorxiv",
+          "score": 0.5096
         },
         {
           "rank": 2,
-          "title": "Competition for susceptible contacts generates superspreading among identical hosts",
-          "doi": "10.64898/2026.12.10.26370083",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370083v1",
-          "source": "medrxiv",
-          "score": 0.3613
+          "title": "Comprehensive Performance Evaluation of Emerging Long-Read Sequencing Technologies",
+          "doi": "10.64898/2026.12.11.773206",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773206v1",
+          "source": "biorxiv",
+          "score": 0.4158
         },
         {
           "rank": 3,
-          "title": "Naturally occurring defective viral genomes of H5N1 avian influenza are highly diverse and encode signatures of host origins",
-          "doi": "10.64898/2026.12.08.772091",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772091v1",
+          "title": "How are phytopathogenic fungi distributed across hosts and ontogeny? Implications for their role in forest diversity maintenance",
+          "doi": "10.64898/2026.12.09.771904",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.771904v1",
           "source": "biorxiv",
-          "score": 0.3553
+          "score": 0.3422
         },
         {
           "rank": 4,
-          "title": "Gut profiles of asymptomatic Salmonella carriers suggest that microbiota composition may prevent disease",
-          "doi": "10.64898/2026.12.10.26370143",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370143v1",
-          "source": "medrxiv",
-          "score": 0.354
+          "title": "Urbanisation stabilises Aedes aegypti density and increases human blood-feeding, raising arbovirus transmission risk in coastal Kenya",
+          "doi": "10.64898/2026.12.10.772885",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772885v1",
+          "source": "biorxiv",
+          "score": 0.307
         },
         {
           "rank": 5,
-          "title": "Virus-induced ADP-ribosylation activates a conserved immune NADase",
-          "doi": "10.64898/2026.12.10.772848",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772848v1",
+          "title": "A conserved assembly switch controls SAMD9-family antiviral immunity",
+          "doi": "10.64898/2026.12.10.772969",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772969v1",
           "source": "biorxiv",
-          "score": 0.3498
+          "score": 0.2522
         }
       ]
     }
