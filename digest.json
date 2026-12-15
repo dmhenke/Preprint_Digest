@@ -1,54 +1,63 @@
 {
-  "generated_utc": "2026-12-14T11:12:11.372214+00:00",
+  "generated_utc": "2026-12-15T10:48:39.199035+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Using longitudinal perioperative multiomics to predict acute kidney injury and atrial fibrillation after cardiac surgery",
-          "doi": "10.64898/2026.12.11.26370209",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370209v1",
-          "source": "medrxiv",
-          "score": 0.4015
+          "title": "Guiding AAV capsid library design without new viability data",
+          "doi": "10.64898/2026.06.11.731521",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.06.11.731521v2",
+          "source": "biorxiv",
+          "score": 0.3964
         },
         {
           "rank": 2,
-          "title": "FlahyRecovery is an AI & gene expression based immune profiling biomarker for decision support in precision oncology",
-          "doi": "10.64898/2026.11.12.26367994",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.11.12.26367994v2",
-          "source": "medrxiv",
-          "score": 0.3665
+          "title": "The influence of Pol\u03b8 and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations",
+          "doi": "10.64898/2026.12.08.772226",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772226v1",
+          "source": "biorxiv",
+          "score": 0.3948
         },
         {
           "rank": 3,
-          "title": "Broad and deep dissection of Alzheimer's disease loci through integrative xQTL modeling",
-          "doi": "10.64898/2026.12.10.26370174",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370174v1",
-          "source": "medrxiv",
-          "score": 0.3496
+          "title": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays",
+          "doi": "10.64898/2026.12.11.773358",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773358v1",
+          "source": "biorxiv",
+          "score": 0.3687
         },
         {
           "rank": 4,
-          "title": "Prospective In-silico Simulation of the LATIFY Trial Using Biomedical Knowledge Graph and Real-World Data-Driven AI Modeling",
-          "doi": "10.64898/2026.12.10.26370125",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370125v1",
-          "source": "medrxiv",
-          "score": 0.3302
+          "title": "Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7",
+          "doi": "10.64898/2026.12.11.773250",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773250v1",
+          "source": "biorxiv",
+          "score": 0.3623
         },
         {
           "rank": 5,
-          "title": "Utility of clinical nanopore long-read whole-genome sequencing for resolving complex genotypes at the OPN1LW/OPN1MW paralogous gene cluster",
-          "doi": "10.64898/2026.12.11.26370214",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370214v1",
-          "source": "medrxiv",
-          "score": 0.3273
+          "title": "Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing",
+          "doi": "10.64898/2026.12.07.772109",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1",
+          "source": "biorxiv",
+          "score": 0.3528
         }
       ]
     },
     "virology": {
       "name": "Virology, Pandemic Preparedness & Metagenomics",
-      "articles": []
+      "articles": [
+        {
+          "rank": 1,
+          "title": "Structural characterization of the serotype-converting, temperate Shigella phage SfV",
+          "doi": "10.64898/2026.12.10.773055",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1",
+          "source": "biorxiv",
+          "score": 0.3043
+        }
+      ]
     }
   }
 }
