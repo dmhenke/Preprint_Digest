@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-15T10:48:39.199035+00:00",
+  "generated_utc": "2026-12-16T10:04:56.454979+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Guiding AAV capsid library design without new viability data",
-          "doi": "10.64898/2026.06.11.731521",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.06.11.731521v2",
+          "title": "Complete single-cell multiomics spanning the microbial tree of life",
+          "doi": "10.64898/2026.12.13.773593",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773593v1",
           "source": "biorxiv",
-          "score": 0.3964
+          "score": 0.5325
         },
         {
           "rank": 2,
-          "title": "The influence of Pol\u03b8 and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations",
-          "doi": "10.64898/2026.12.08.772226",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772226v1",
+          "title": "FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles",
+          "doi": "10.64898/2026.12.13.773655",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773655v1",
           "source": "biorxiv",
-          "score": 0.3948
+          "score": 0.524
         },
         {
           "rank": 3,
-          "title": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays",
-          "doi": "10.64898/2026.12.11.773358",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773358v1",
+          "title": "Protein Module Detection Analysis in Single-Cell Proteomics",
+          "doi": "10.64898/2026.12.11.773216",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773216v1",
           "source": "biorxiv",
-          "score": 0.3687
+          "score": 0.5133
         },
         {
           "rank": 4,
-          "title": "Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7",
-          "doi": "10.64898/2026.12.11.773250",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773250v1",
+          "title": "empiROAR: a next-generation toolkit for biobank-scale genetic studies.",
+          "doi": "10.64898/2026.12.11.773385",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773385v1",
           "source": "biorxiv",
-          "score": 0.3623
+          "score": 0.5011
         },
         {
           "rank": 5,
-          "title": "Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing",
-          "doi": "10.64898/2026.12.07.772109",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1",
+          "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
+          "doi": "10.64898/2026.12.10.773108",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1",
           "source": "biorxiv",
-          "score": 0.3528
+          "score": 0.4766
         }
       ]
     },
@@ -51,11 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Structural characterization of the serotype-converting, temperate Shigella phage SfV",
-          "doi": "10.64898/2026.12.10.773055",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1",
+          "title": "Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion",
+          "doi": "10.64898/2026.12.11.773438",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773438v1",
           "source": "biorxiv",
-          "score": 0.3043
+          "score": 0.4921
+        },
+        {
+          "rank": 2,
+          "title": "A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater",
+          "doi": "10.64898/2026.12.11.26370228",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370228v1",
+          "source": "medrxiv",
+          "score": 0.3988
+        },
+        {
+          "rank": 3,
+          "title": "Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up",
+          "doi": "10.64898/2026.12.14.26370420",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1",
+          "source": "medrxiv",
+          "score": 0.3786
+        },
+        {
+          "rank": 4,
+          "title": "PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data",
+          "doi": "10.64898/2026.12.10.773082",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773082v1",
+          "source": "biorxiv",
+          "score": 0.3729
+        },
+        {
+          "rank": 5,
+          "title": "Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID",
+          "doi": "10.64898/2026.12.10.772981",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772981v1",
+          "source": "biorxiv",
+          "score": 0.3641
         }
       ]
     }

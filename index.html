@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 15, 2026 — 6 preprints selected (Comp Bio: 5 · Virology: 1)</h2>
+  <h2>December 16, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -116,7 +116,7 @@ footer {
 
 <nav class="tabs" role="tablist">
   <a class="tab" id="tab-core" role="tab" href="#core" data-track="core" aria-controls="panel-core" aria-selected="false">Comp Bio <span class="count">(5)</span></a>
-  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(1)</span></a>
+  <a class="tab" id="tab-virology" role="tab" href="#virology" data-track="virology" aria-controls="panel-virology" aria-selected="false">Virology <span class="count">(5)</span></a>
 </nav>
 
 <section class="panel" id="panel-core" role="tabpanel" aria-labelledby="tab-core">
@@ -124,57 +124,57 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">Guiding AAV capsid library design without new viability data</a></li>
-  <li><a href="#core-article-2">The influence of Polθ and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations</a></li>
-  <li><a href="#core-article-3">A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays</a></li>
-  <li><a href="#core-article-4">Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7</a></li>
-  <li><a href="#core-article-5">Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing</a></li>
+  <li><a href="#core-article-1">Complete single-cell multiomics spanning the microbial tree of life</a></li>
+  <li><a href="#core-article-2">FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles</a></li>
+  <li><a href="#core-article-3">Protein Module Detection Analysis in Single-Cell Proteomics</a></li>
+  <li><a href="#core-article-4">empiROAR: a next-generation toolkit for biobank-scale genetic studies.</a></li>
+  <li><a href="#core-article-5">CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.06.11.731521v2">Guiding AAV capsid library design without new viability data</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.06.11.731521">10.64898/2026.06.11.731521</a> · Score: <code>████░░░░░░</code> 0.396</p>
-<p><span class="label">Core Problem:</span> Peptide insertion can redirect adeno-associated virus (AAV) vectors toward new tissues and clinical applications, but the modified capsid must remain viable: able to fold, assemble, and stay stable</p>
-<p><span class="label">Proposed Solution:</span> Previous studies have used experimental viability data to guide library design, but generating these data requires substantial time and resources. Here, we ask whether AI models trained on natural sequences can predict capsid viability without ad hoc experimental data</p>
-<p><span class="label">Key Impact:</span> Together, these results demonstrate that a language model trained on natural protein sequences can inform AAV library design without task-specific experiments</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773593v1">Complete single-cell multiomics spanning the microbial tree of life</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.13.773593">10.64898/2026.12.13.773593</a> · Score: <code>█████░░░░░</code> 0.532</p>
+<p><span class="label">Core Problem:</span> Most microbial communities resist cultivation, leaving their genomes and transcriptomes largely inaccessible</p>
+<p><span class="label">Proposed Solution:</span> Here we develop two capsule-based single-cell methods for uncultivated microbes: capsule whole-genome sequencing (meta-Cap-WGS), which recovers highly complete genomes, and a capsule genome-transcriptome co-assay (meta-Cap-GTC), which recovers transcriptomes and genomes from the same cell. Together they support de novo single-cell genome assembly, strain-level structural variant discovery, and resolve expression states across cells</p>
+<p><span class="label">Key Impact:</span> These data provide some of the first complete views of organisms within microbial communities and demonstrate the power of directly observing single microbial genomes</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.08.772226v1">The influence of Polθ and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.08.772226">10.64898/2026.12.08.772226</a> · Score: <code>████░░░░░░</code> 0.395</p>
-<p><span class="label">Core Problem:</span> Reversion mutations that restore BRCA1 or BRCA2 (BRCA1/2) open reading frames cause clinical resistance to PARP inhibitors (PARPi)</p>
-<p><span class="label">Proposed Solution:</span> As many BRCA1/2 reversions are deletions flanked by short microhomologies, DNA Polymerase Theta (Pol{theta})-mediated end joining has been implicated in their formation. This observation has led to the hypothesis that Pol{theta} inhibitors (Pol{theta}i) could suppress BRCA1/2 reversions</p>
-<p><span class="label">Key Impact:</span> These finding suggest that whilst inhibiting one driver of mutagenesis clearly influences the type of BRCA1/2 reversions that occur, this might not be sufficient to suppress BRCA1/2 reversion formation per se, an observation that has implications for the clinical development of DNA repair inhibitors in cancer</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773655v1">FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.13.773655">10.64898/2026.12.13.773655</a> · Score: <code>█████░░░░░</code> 0.524</p>
+<p><span class="label">Core Problem:</span> Pooled CRISPR screens measure transcriptional responses to thousands of perturbations, yet exhaustive profiling across genes, gene pairs and cellular contexts remains prohibitive</p>
+<p><span class="label">Proposed Solution:</span> Most perturbation prediction methods model genes as targets or readouts, but rarely in both roles, and often use descriptions or prior graphs in isolation. Here we present FusePert, a neural network framework that models each gene in both roles by jointly integrating expression profiles, language-model embeddings of gene descriptions and multiple prior knowledge graphs</p>
+<p><span class="label">Key Impact:</span> FusePert thus provides a unified framework for predicting and interpreting perturbation responses, showing how gene descriptions and prior graphs can be combined toward virtual-cell models</p>
 <p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773358v1">A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773358">10.64898/2026.12.11.773358</a> · Score: <code>████░░░░░░</code> 0.369</p>
-<p><span class="label">Core Problem:</span> We describe a programmable workflow for rapid generation and preliminary evaluation of CRISPR-crRNA detection assays</p>
-<p><span class="label">Proposed Solution:</span> Based on measured durations of individual workflow components, the sequence-to-detection process is projected to be achievable within approximately one week. The pipeline integrates a target agnostic guide design tool (CasCADE), benchtop synthesis of long RNAs from which crRNAs are excised, and a bead based capture chemistry (ICECAP-Q) that quantifies bound nucleic acid with a fluorescent dye readout</p>
-<p><span class="label">Key Impact:</span> This capture based detection mode provides a practical alternative to collateral cleavage CRISPR diagnostics and can be adapted for biosurveillance scenarios where rapid assay development is essential</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773216v1">Protein Module Detection Analysis in Single-Cell Proteomics</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773216">10.64898/2026.12.11.773216</a> · Score: <code>█████░░░░░</code> 0.513</p>
+<p><span class="label">Core Problem:</span> Proteins do not operate in isolation</p>
+<p><span class="label">Proposed Solution:</span> They interact with other protein to form complexes and act as part of large networks to execute their functions. Identifying groups of correlated proteins, or protein modules, can reveal this functional organization</p>
+<p><span class="label">Key Impact:</span> We provide recommendations to make more robust correlation-based analysis and make all results available as an opensource R package scpCor</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773250v1">Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773250">10.64898/2026.12.11.773250</a> · Score: <code>████░░░░░░</code> 0.362</p>
-<p><span class="label">Core Problem:</span> High-risk human papillomavirus infection causes approximately 5% of human cancers, and no mechanism-based therapy exists to treat HPV-associated precancerous lesions or cancers</p>
-<p><span class="label">Proposed Solution:</span> High-risk HPV E6 and E7 oncoproteins are necessary and sufficient to immortalize human keratinocytes, but the host genes that enable or inhibit the carcinogenic activity of high-risk E6 and E7 have not been surveyed at genome scale in a normal genetic background. Here we report paired genome-wide CRISPR interference and activation screens performed in human foreskin keratinocytes expressing HPV16 E6 and E7, assayed for survival in growth assays of over 40 days and for survival after induction of anoikis</p>
-<p><span class="label">Key Impact:</span> Defining which of these dependencies are unique to cells that express HPV oncoproteins will help guide host-directed therapeutic strategies against HPV-driven oncogenesis</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773385v1">empiROAR: a next-generation toolkit for biobank-scale genetic studies.</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773385">10.64898/2026.12.11.773385</a> · Score: <code>█████░░░░░</code> 0.501</p>
+<p><span class="label">Core Problem:</span> Large-scale biobanks offer unprecedented opportunities for genetic discovery and therapeutic target identification</p>
+<p><span class="label">Proposed Solution:</span> However, as their size and diversity increase, so do computational costs. Biobank-scale genome-wide association studies (GWAS) must account for population structure, relatedness and case-control imbalance, while multi-ancestry studies require ancestry-stratified GWAS and meta-analysis across populations, often in pay-for-use cloud environments</p>
+<p><span class="label">Key Impact:</span> We apply empiROAR to whole-genome sequencing data from 504,425 All of Us participants, performing ancestry-stratified GWAS and meta-analysis across 4,189 binary traits, and generating over one trillion associations at less than one-twentieth the cost of comparable analyses</p>
+<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.07.772109v1">Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.07.772109">10.64898/2026.12.07.772109</a> · Score: <code>████░░░░░░</code> 0.353</p>
-<p><span class="label">Core Problem:</span> Immunoglobulin (Ig) transcripts detected in malignant epithelial cells by droplet single-cell RNA sequencing have been reported as cancer-derived Ig and linked to metastasis, expression of programmed death-ligand 1 and therapeutic targets</p>
-<p><span class="label">Proposed Solution:</span> Droplets also capture cell-free RNA of their suspension, and plasma cells contain Ig mRNA at levels far above those of other cells. This study tested whether Ig in non-B cells carries the signature of the plasma cells of the same sample</p>
-<p><span class="label">Key Impact:</span> Ig transcripts assigned to cancer cells in droplet data match ambient plasma-cell RNA, and claims of cancer-cell Ig require controls for this source</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1">CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.773108">10.64898/2026.12.10.773108</a> · Score: <code>█████░░░░░</code> 0.477</p>
+<p><span class="label">Core Problem:</span> Spatial proteomics foundation models such as KRONOS learn from image patches and obtain single-cell embeddings only after training</p>
+<p><span class="label">Proposed Solution:</span> We present CentiGraph, a self-supervised model in which cells are tokens and each training example is a cell-centred subgraph of a spatial 8-nearest-neighbour graph. Tokens combine per-sample standardised intensities over a shared 199-marker vocabulary with measurement indicators, relative geometry and frozen image features</p>
+<p><span class="label">Key Impact:</span> 8113)</p>
 <p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
@@ -182,6 +182,11 @@ footer {
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.06.11.731521">Guiding AAV capsid library design without new viability data</a><span class="history-date">Dec 15, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.07.772109">Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing</a><span class="history-date">Dec 15, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.08.772226">The influence of Polθ and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations</a><span class="history-date">Dec 15, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.11.773250">Paired genome-wide CRISPRi and CRISPRa screens in human keratinocytes expressing HPV16 E6/E7</a><span class="history-date">Dec 15, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.11.773358">A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays</a><span class="history-date">Dec 15, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.11.12.26367994">FlahyRecovery is an AI &amp; gene expression based immune profiling biomarker for decision support in precision oncology</a><span class="history-date">Dec 14, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.10.26370125">Prospective In-silico Simulation of the LATIFY Trial Using Biomedical Knowledge Graph and Real-World Data-Driven AI Modeling</a><span class="history-date">Dec 14, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.10.26370174">Broad and deep dissection of Alzheimer&#x27;s disease loci through integrative xQTL modeling</a><span class="history-date">Dec 14, 2026</span></li>
@@ -1079,24 +1084,65 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Structural characterization of the serotype-converting, temperate Shigella phage SfV</a></li>
+  <li><a href="#virology-article-1">Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion</a></li>
+  <li><a href="#virology-article-2">A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater</a></li>
+  <li><a href="#virology-article-3">Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up</a></li>
+  <li><a href="#virology-article-4">PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</a></li>
+  <li><a href="#virology-article-5">Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1">Structural characterization of the serotype-converting, temperate Shigella phage SfV</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.773055">10.64898/2026.12.10.773055</a> · Score: <code>███░░░░░░░</code> 0.304</p>
-<p><span class="label">Core Problem:</span> Bacteriophage SfV is a temperate, serotype-converting phage of Shigella flexneri with a mosaic genome containing structural genes homologous to different bacteriophage morphologies</p>
-<p><span class="label">Proposed Solution:</span> Using cryo-electron microscopy and protein modeling, the architecture of the mature SfV virion was characterized. High-resolution reconstructions and atomic models were obtained for the capsid (3</p>
-<p><span class="label">Key Impact:</span> Together, these findings reveal the structural organization of SfV and provide insight into the architecture of temperate bacteriophages</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773438v1">Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773438">10.64898/2026.12.11.773438</a> · Score: <code>█████░░░░░</code> 0.492</p>
+<p><span class="label">Core Problem:</span> N370 glycosylation is present in almost all sarbecoviruses but absent in SARS-CoV-2 due to the T372A mutation</p>
+<p><span class="label">Proposed Solution:</span> In other sarbecoviruses, the N370 glycan favors the RBD-down conformation of the spike and reduces viral infectivity. A cryptic SARS-CoV-2 lineage, NJ, isolated from wastewater, and two other isolates independently restored the N370 glycan via an A372 deletion</p>
+<p><span class="label">Key Impact:</span> These findings elucidate unique structural consequences of A372 deletion-mediated N370 glycosylation and provide insights into SARS-CoV-2 evolution and immune escape mechanisms</p>
+<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-2">
+<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.11.26370228v1">A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.26370228">10.64898/2026.12.11.26370228</a> · Score: <code>████░░░░░░</code> 0.399</p>
+<p><span class="label">Core Problem:</span> Rapid detection of avian influenza virus in environmental samples could expand surveillance capabilities, particularly in settings where access to centralized laboratory testing is limited</p>
+<p><span class="label">Proposed Solution:</span> Wastewater pathogen detection can support monitoring of zoonotic viruses, but limited laboratory infrastructure can restrict its broad use. We evaluated a portable, cartridge-based reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay using a single wastewater grab sample spiked with synthetic H5N1 RNA and compared its performance with RT-qPCR</p>
+<p><span class="label">Key Impact:</span> These findings support further evaluation of the assay for rapid environmental screening as a complement to laboratory-based surveillance</p>
+<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-3">
+<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1">Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.26370420">10.64898/2026.12.14.26370420</a> · Score: <code>████░░░░░░</code> 0.379</p>
+<p><span class="label">Core Problem:</span> We examined whether seropositivity to five common, persistent infections was associated with epigenetic age acceleration in older adults from the population-based Baltimore Epidemiologic Catchment Area Study</p>
+<p><span class="label">Proposed Solution:</span> Data were drawn from waves 4 (2003-2004) and 5 (2016-2022). Multivariable linear models were used to assess whether seropositivity to Toxoplasma gondii (TOX), cytomegalovirus (CMV), Epstein-Barr virus (EBV), Herpes Simplex Virus Type-1 (HSV-1), and Varicella zoster virus (VZV) is associated with GrimAge and PhenoAge acceleration, and DunedinPACE, within and across two timepoints</p>
+<p><span class="label">Key Impact:</span> Findings suggest common, persistent infections may contribute to biological aging and warrant prospective examination of downstream functional and clinical aging outcomes</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-4">
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.773082v1">PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.773082">10.64898/2026.12.10.773082</a> · Score: <code>████░░░░░░</code> 0.373</p>
+<p><span class="label">Core Problem:</span> Horizontal gene transfer is an important evolutionary mechanism for bacteria to acquire new traits, including antimicrobial resistance and virulence factors</p>
+<p><span class="label">Proposed Solution:</span> Plasmids are the primary vehicles of such transfer, yet our ability to study plasmid-host linkages in complex microbial communities remains limited. Current methods including conjugation assays, reporter-based methods, MGE-FISH, and PCR-based methods are restricted to known plasmid sequences and culturable isolates</p>
+<p><span class="label">Key Impact:</span> PlasTracker presents an opportunity to realize the full power of metagenomic Hi-C data to gain a comprehensive understanding of plasmids and their dynamics in complex microbial communities</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+</div>
+
+<div class="article" id="virology-article-5">
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772981v1">Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.772981">10.64898/2026.12.10.772981</a> · Score: <code>████░░░░░░</code> 0.364</p>
+<p><span class="label">Core Problem:</span> Long COVID affects a substantial minority after SARS-CoV-2 infection, yet its chronic-phase biology and the compartment in which the pathology is mostly active remain unresolved</p>
+<p><span class="label">Proposed Solution:</span> We profiled matched saliva and plasma from 140 Cardiff participants (70 Long COVID, 70 control) across the salivary microbiome, SARS-CoV-2 antibodies, a 45-plex cytokine panel, and saliva proteomics. Contrary to the persistent-inflammation model, the innate effector arm of saliva was depleted rather than activated</p>
+<p><span class="label">Key Impact:</span> Long COVID is readable in saliva, in a locally disarmed innate compartment with lost host-commensal coupling</p>
+<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.10.773055">Structural characterization of the serotype-converting, temperate Shigella phage SfV</a><span class="history-date">Dec 15, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.09.771904">How are phytopathogenic fungi distributed across hosts and ontogeny? Implications for their role in forest diversity maintenance</a><span class="history-date">Dec 13, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.10.772541">ViroCatch: sensitive enrichment of divergent human-infecting viruses via nanopore adaptive sampling</a><span class="history-date">Dec 13, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.10.772885">Urbanisation stabilises Aedes aegypti density and increases human blood-feeding, raising arbovirus transmission risk in coastal Kenya</a><span class="history-date">Dec 13, 2026</span></li>
@@ -1576,7 +1622,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-15T10:48:39 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-16T10:04:56 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
