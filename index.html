@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 16, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 17, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">Complete single-cell multiomics spanning the microbial tree of life</a></li>
-  <li><a href="#core-article-2">FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles</a></li>
-  <li><a href="#core-article-3">Protein Module Detection Analysis in Single-Cell Proteomics</a></li>
-  <li><a href="#core-article-4">empiROAR: a next-generation toolkit for biobank-scale genetic studies.</a></li>
-  <li><a href="#core-article-5">CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics</a></li>
+  <li><a href="#core-article-1">Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation</a></li>
+  <li><a href="#core-article-2">Metadynamics Elucidate Small Molecule Binding to FPR2</a></li>
+  <li><a href="#core-article-3">Improving Generative Molecular Design with On-the-Fly Diversity Metrics</a></li>
+  <li><a href="#core-article-4">Human SNORA55 forms multiple interactions with precursor rRNA to support its site-specific pseudouridylation and efficient processing</a></li>
+  <li><a href="#core-article-5">AbI: an agentic framework for therapeutic antibody optimisation</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773593v1">Complete single-cell multiomics spanning the microbial tree of life</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.13.773593">10.64898/2026.12.13.773593</a> · Score: <code>█████░░░░░</code> 0.532</p>
-<p><span class="label">Core Problem:</span> Most microbial communities resist cultivation, leaving their genomes and transcriptomes largely inaccessible</p>
-<p><span class="label">Proposed Solution:</span> Here we develop two capsule-based single-cell methods for uncultivated microbes: capsule whole-genome sequencing (meta-Cap-WGS), which recovers highly complete genomes, and a capsule genome-transcriptome co-assay (meta-Cap-GTC), which recovers transcriptomes and genomes from the same cell. Together they support de novo single-cell genome assembly, strain-level structural variant discovery, and resolve expression states across cells</p>
-<p><span class="label">Key Impact:</span> These data provide some of the first complete views of organisms within microbial communities and demonstrate the power of directly observing single microbial genomes</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773953v1">Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.773953">10.64898/2026.12.14.773953</a> · Score: <code>████░░░░░░</code> 0.377</p>
+<p><span class="label">Core Problem:</span> Large language models (LLMs) show promise for automated single-cell RNA sequencing annotation, but their performance in cancer datasets and dependence on upstream computational workflows remain poorly characterised</p>
+<p><span class="label">Proposed Solution:</span> We benchmarked five LLM agents across 73 datasets spanning 14 tumour types, evaluating end-to-end agents that perform their own clustering (BioMaster, Biomni) alongside cluster-conditioned agents that require pre-computed partitions (CASSIA, CellTypeAgent, mLLMCelltype). Under autonomous or standardised naive-clustering conditions, mean annotation accuracy ranged from 0</p>
+<p><span class="label">Key Impact:</span> Improving agent workflows to support iterative clustering assessment and refinement may therefore be as important as improving the underlying language models for reliable automated cancer cell annotation</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773655v1">FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.13.773655">10.64898/2026.12.13.773655</a> · Score: <code>█████░░░░░</code> 0.524</p>
-<p><span class="label">Core Problem:</span> Pooled CRISPR screens measure transcriptional responses to thousands of perturbations, yet exhaustive profiling across genes, gene pairs and cellular contexts remains prohibitive</p>
-<p><span class="label">Proposed Solution:</span> Most perturbation prediction methods model genes as targets or readouts, but rarely in both roles, and often use descriptions or prior graphs in isolation. Here we present FusePert, a neural network framework that models each gene in both roles by jointly integrating expression profiles, language-model embeddings of gene descriptions and multiple prior knowledge graphs</p>
-<p><span class="label">Key Impact:</span> FusePert thus provides a unified framework for predicting and interpreting perturbation responses, showing how gene descriptions and prior graphs can be combined toward virtual-cell models</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.13.773585v1">Metadynamics Elucidate Small Molecule Binding to FPR2</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.13.773585">10.64898/2026.12.13.773585</a> · Score: <code>████░░░░░░</code> 0.354</p>
+<p><span class="label">Core Problem:</span> Formyl peptide receptor 2 (FPR2) is a promiscuous G-protein coupled receptor targeted by diverse peptides and small molecules, yet how these ligands engage the receptor and trigger different functional responses remains poorly understood</p>
+<p><span class="label">Proposed Solution:</span> Located on immune cells such as phagocytes, it is part of the innate immune system and plays a pivotal role in host defense against microbes. Their involvement extends to inflammatory conditions like Alzheimers disease and cancer, rendering them promising targets for therapeutic intervention</p>
+<p><span class="label">Key Impact:</span> Together, these findings provide a mechanistic framework linking ligand binding to functional modulation of FPR2 and identify principles that may guide the design of new FPR2-targeting compounds</p>
+<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773216v1">Protein Module Detection Analysis in Single-Cell Proteomics</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773216">10.64898/2026.12.11.773216</a> · Score: <code>█████░░░░░</code> 0.513</p>
-<p><span class="label">Core Problem:</span> Proteins do not operate in isolation</p>
-<p><span class="label">Proposed Solution:</span> They interact with other protein to form complexes and act as part of large networks to execute their functions. Identifying groups of correlated proteins, or protein modules, can reveal this functional organization</p>
-<p><span class="label">Key Impact:</span> We provide recommendations to make more robust correlation-based analysis and make all results available as an opensource R package scpCor</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1">Improving Generative Molecular Design with On-the-Fly Diversity Metrics</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.773882">10.64898/2026.12.14.773882</a> · Score: <code>███░░░░░░░</code> 0.342</p>
+<p><span class="label">Core Problem:</span> Reinforcement learning (RL) is remarkably effective at steering generative models towards molecules that score well against a given objective, but it is just as effective at getting stuck: agents routinely collapse onto a single, narrow region of chemical space and keep re-sampling minor variations of the same compound</p>
+<p><span class="label">Proposed Solution:</span> The standard remedy is to penalize molecules that share a Bemis-Murcko scaffold with structures already generated. Scaffolds, however, are an all-or-nothing descriptor, and they are blind to how different two molecules actually are</p>
+<p><span class="label">Key Impact:</span> We also show that the fingerprint type and the clustering threshold can help interpret the final results, and that monitoring scaffold counts alone can be actively misleading</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773385v1">empiROAR: a next-generation toolkit for biobank-scale genetic studies.</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773385">10.64898/2026.12.11.773385</a> · Score: <code>█████░░░░░</code> 0.501</p>
-<p><span class="label">Core Problem:</span> Large-scale biobanks offer unprecedented opportunities for genetic discovery and therapeutic target identification</p>
-<p><span class="label">Proposed Solution:</span> However, as their size and diversity increase, so do computational costs. Biobank-scale genome-wide association studies (GWAS) must account for population structure, relatedness and case-control imbalance, while multi-ancestry studies require ancestry-stratified GWAS and meta-analysis across populations, often in pay-for-use cloud environments</p>
-<p><span class="label">Key Impact:</span> We apply empiROAR to whole-genome sequencing data from 504,425 All of Us participants, performing ancestry-stratified GWAS and meta-analysis across 4,189 binary traits, and generating over one trillion associations at less than one-twentieth the cost of comparable analyses</p>
-<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.774108v1">Human SNORA55 forms multiple interactions with precursor rRNA to support its site-specific pseudouridylation and efficient processing</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.15.774108">10.64898/2026.12.15.774108</a> · Score: <code>███░░░░░░░</code> 0.328</p>
+<p><span class="label">Core Problem:</span> The major function of H/ACA small nucleolar RNPs (snoRNPs) is site-specific post-transcriptional pseudouridylation of the precursor rRNA (pre-rRNA)</p>
+<p><span class="label">Proposed Solution:</span> Each H/ACA snoRNP is composed of a specific guide RNA and four common snoRNP proteins including the pseudouridine synthase dyskerin. The 5&#x27;- and/or 3&#x27;-terminal hairpins of H/ACA snoRNAs carry internal pseudouridylation guide loops forming bipartite helices with rRNA target sequences to position the selected substrate uridine at the catalytic center of dyskerin</p>
+<p><span class="label">Key Impact:</span> Demonstration that canonical pseudouridylation guide loops of SNORA55 promote human ribosome biogenesis through unorthodox base-pairing supports the notion that interacting snoRNPs also contribute to the folding of the pre-rRNA</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1">CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.773108">10.64898/2026.12.10.773108</a> · Score: <code>█████░░░░░</code> 0.477</p>
-<p><span class="label">Core Problem:</span> Spatial proteomics foundation models such as KRONOS learn from image patches and obtain single-cell embeddings only after training</p>
-<p><span class="label">Proposed Solution:</span> We present CentiGraph, a self-supervised model in which cells are tokens and each training example is a cell-centred subgraph of a spatial 8-nearest-neighbour graph. Tokens combine per-sample standardised intensities over a shared 199-marker vocabulary with measurement indicators, relative geometry and frozen image features</p>
-<p><span class="label">Key Impact:</span> 8113)</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773835v1">AbI: an agentic framework for therapeutic antibody optimisation</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.773835">10.64898/2026.12.14.773835</a> · Score: <code>███░░░░░░░</code> 0.313</p>
+<p><span class="label">Core Problem:</span> Therapeutic antibody development is inherently a multi-objective optimisation problem, requiring candidate antibodies to satisfy a range of developability requirements while preserving target binding</p>
+<p><span class="label">Proposed Solution:</span> Although computational tools exist to assess many of these properties individually, combining their outputs and identifying sequence changes that improve developability without compromising function remains largely expert-driven. Here we present AbI, an agentic framework that can coordinate the Oxford Protein Informatics Group&#x27;s antibody tools through a natural-language interface</p>
+<p><span class="label">Key Impact:</span> AbI runs locally and is openly available, with its optimisation protocol and tool definitions provided as editable files</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.10.773108">CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.11.773216">Protein Module Detection Analysis in Single-Cell Proteomics</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.11.773385">empiROAR: a next-generation toolkit for biobank-scale genetic studies.</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.13.773593">Complete single-cell multiomics spanning the microbial tree of life</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.13.773655">FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles</a><span class="history-date">Dec 16, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.06.11.731521">Guiding AAV capsid library design without new viability data</a><span class="history-date">Dec 15, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.07.772109">Ambient plasma cell transcripts as the source of immunoglobulin in cancer cells from droplet sequencing</a><span class="history-date">Dec 15, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.08.772226">The influence of Polθ and DNAPK inhibitors on the generation of BRCA1/2 reversion mutations</a><span class="history-date">Dec 15, 2026</span></li>
@@ -1084,64 +1089,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion</a></li>
-  <li><a href="#virology-article-2">A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater</a></li>
-  <li><a href="#virology-article-3">Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up</a></li>
-  <li><a href="#virology-article-4">PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</a></li>
-  <li><a href="#virology-article-5">Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID</a></li>
+  <li><a href="#virology-article-1">Longitudinal tracking of SARS-CoV-2 seroconversion in a patient cohort with a new single molecule quantification technology.</a></li>
+  <li><a href="#virology-article-2">Generalized Lotka-Volterra models fit to microbial community profiles reveal context-dependent bacterial interactions</a></li>
+  <li><a href="#virology-article-3">Potential of HLA-E-targeting diabodies to induce lysis of HIV-1-infected cells by CD8+ T cells</a></li>
+  <li><a href="#virology-article-4">Cell Surface Hydrophobicity Shapes Aggregate Architecture and Constrains Quorum-Sensing Cheats in Pseudomonas aeruginosa</a></li>
+  <li><a href="#virology-article-5">3D droplet bioprinting enables controlled spatial positioning of Pseudomonas aeruginosa on differentiated human airway epithelial cultures.</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773438v1">Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.773438">10.64898/2026.12.11.773438</a> · Score: <code>█████░░░░░</code> 0.492</p>
-<p><span class="label">Core Problem:</span> N370 glycosylation is present in almost all sarbecoviruses but absent in SARS-CoV-2 due to the T372A mutation</p>
-<p><span class="label">Proposed Solution:</span> In other sarbecoviruses, the N370 glycan favors the RBD-down conformation of the spike and reduces viral infectivity. A cryptic SARS-CoV-2 lineage, NJ, isolated from wastewater, and two other isolates independently restored the N370 glycan via an A372 deletion</p>
-<p><span class="label">Key Impact:</span> These findings elucidate unique structural consequences of A372 deletion-mediated N370 glycosylation and provide insights into SARS-CoV-2 evolution and immune escape mechanisms</p>
-<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.772895v1">Longitudinal tracking of SARS-CoV-2 seroconversion in a patient cohort with a new single molecule quantification technology.</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.772895">10.64898/2026.12.14.772895</a> · Score: <code>███░░░░░░░</code> 0.315</p>
+<p><span class="label">Core Problem:</span> SARS-CoV-2 is endemic and high-resolution anti-N assays have emerged as gold standard tests for epidemiological serosurveys and for accurately mapping breakthrough infections</p>
+<p><span class="label">Proposed Solution:</span> In this study, we developed a novel single molecule detection assay using SMi Systems&#x27; benchtop protein array platform. With this test we quantified serum IgG responses to SARS-CoV-2 nucleocapsid protein in a cohort of vaccinated community-dwelling older adults</p>
+<p><span class="label">Key Impact:</span> Applications range from screening large numbers of sera samples for an array of different antibodies to screening single individuals over a range of time points to evaluate antibody dynamics</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.11.26370228v1">A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.11.26370228">10.64898/2026.12.11.26370228</a> · Score: <code>████░░░░░░</code> 0.399</p>
-<p><span class="label">Core Problem:</span> Rapid detection of avian influenza virus in environmental samples could expand surveillance capabilities, particularly in settings where access to centralized laboratory testing is limited</p>
-<p><span class="label">Proposed Solution:</span> Wastewater pathogen detection can support monitoring of zoonotic viruses, but limited laboratory infrastructure can restrict its broad use. We evaluated a portable, cartridge-based reverse transcription loop-mediated isothermal amplification (RT-LAMP) assay using a single wastewater grab sample spiked with synthetic H5N1 RNA and compared its performance with RT-qPCR</p>
-<p><span class="label">Key Impact:</span> These findings support further evaluation of the assay for rapid environmental screening as a complement to laboratory-based surveillance</p>
-<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.12.14.773913v1">Generalized Lotka-Volterra models fit to microbial community profiles reveal context-dependent bacterial interactions</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.773913">10.64898/2026.12.14.773913</a> · Score: <code>███░░░░░░░</code> 0.285</p>
+<p><span class="label">Core Problem:</span> In most environments, microbes coexist in complex communities</p>
+<p><span class="label">Proposed Solution:</span> Community stability and dynamics can be mathematically described with generalized Lotka-Volterra models (gLVs). Growth and interaction parameters in gLVs typically rely on experimental or empirical data</p>
+<p><span class="label">Key Impact:</span> By pairing gLVs with genomic and metagenomic information, we provide a new framework to identify specific patterns and interaction modes in microbial ecology</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1">Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.14.26370420">10.64898/2026.12.14.26370420</a> · Score: <code>████░░░░░░</code> 0.379</p>
-<p><span class="label">Core Problem:</span> We examined whether seropositivity to five common, persistent infections was associated with epigenetic age acceleration in older adults from the population-based Baltimore Epidemiologic Catchment Area Study</p>
-<p><span class="label">Proposed Solution:</span> Data were drawn from waves 4 (2003-2004) and 5 (2016-2022). Multivariable linear models were used to assess whether seropositivity to Toxoplasma gondii (TOX), cytomegalovirus (CMV), Epstein-Barr virus (EBV), Herpes Simplex Virus Type-1 (HSV-1), and Varicella zoster virus (VZV) is associated with GrimAge and PhenoAge acceleration, and DunedinPACE, within and across two timepoints</p>
-<p><span class="label">Key Impact:</span> Findings suggest common, persistent infections may contribute to biological aging and warrant prospective examination of downstream functional and clinical aging outcomes</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.04.28.721204v2">Potential of HLA-E-targeting diabodies to induce lysis of HIV-1-infected cells by CD8+ T cells</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.04.28.721204">10.64898/2026.04.28.721204</a> · Score: <code>███░░░░░░░</code> 0.284</p>
+<p><span class="label">Core Problem:</span> A long-lived reservoir of cells harboring intact HIV-1 provirus persists throughout decades of antiretroviral therapy and can give rise to rapid viral rebound after treatment interruption</p>
+<p><span class="label">Proposed Solution:</span> Some cure strategies employ cytotoxic T lymphocytes (CTL) to target this reservoir; however, the applicability and efficacy of immunotherapeutic strategies involving MHC class I-restricted CTL is limited by the polymorphic nature of MHC class I molecules and their downregulation by HIV-1 Nef. The non-polymorphic non-classical class I molecule HLA-E is stably expressed on HIV-1-infected CD4+ T cells and presents a potential universal target</p>
+<p><span class="label">Key Impact:</span> This proof-of-concept study shows that HLA-E antigens are promising immunotherapeutic targets that can bypass the limitations of classical MHC class I antigens - allelic variation and downregulation - and that such bispecific antibodies recognizing HIV-1-derived HLA-E binding epitopes could induce elimination of productively infected cells</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.773082v1">PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.773082">10.64898/2026.12.10.773082</a> · Score: <code>████░░░░░░</code> 0.373</p>
-<p><span class="label">Core Problem:</span> Horizontal gene transfer is an important evolutionary mechanism for bacteria to acquire new traits, including antimicrobial resistance and virulence factors</p>
-<p><span class="label">Proposed Solution:</span> Plasmids are the primary vehicles of such transfer, yet our ability to study plasmid-host linkages in complex microbial communities remains limited. Current methods including conjugation assays, reporter-based methods, MGE-FISH, and PCR-based methods are restricted to known plasmid sequences and culturable isolates</p>
-<p><span class="label">Key Impact:</span> PlasTracker presents an opportunity to realize the full power of metagenomic Hi-C data to gain a comprehensive understanding of plasmids and their dynamics in complex microbial communities</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.03.18.712675v3">Cell Surface Hydrophobicity Shapes Aggregate Architecture and Constrains Quorum-Sensing Cheats in Pseudomonas aeruginosa</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.03.18.712675">10.64898/2026.03.18.712675</a> · Score: <code>███░░░░░░░</code> 0.281</p>
+<p><span class="label">Core Problem:</span> The maintenance of cooperative behaviors within microbial populations remains an evolutionary puzzle, particularly in spatially structured environments like those found in chronic infection</p>
+<p><span class="label">Proposed Solution:</span> In Pseudomonas aeruginosa, quorum sensing (QS) directs the production of costly public goods that are vulnerable to exploitation by non-producing cheaters. Spatial structure is well established as a stabilizer of cooperation, but whether variation in a trait that is not itself social can generate that structure is unknown</p>
+<p><span class="label">Key Impact:</span> Variation in a non-social cell surface trait can therefore structure a population at the micron scale and, in doing so, constrain or permit cheating, offering a biophysical complement to genetic and metabolic explanations for the persistence of cooperation in infections such as cystic fibrosis or chronic wounds</p>
 <p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772981v1">Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.10.772981">10.64898/2026.12.10.772981</a> · Score: <code>████░░░░░░</code> 0.364</p>
-<p><span class="label">Core Problem:</span> Long COVID affects a substantial minority after SARS-CoV-2 infection, yet its chronic-phase biology and the compartment in which the pathology is mostly active remain unresolved</p>
-<p><span class="label">Proposed Solution:</span> We profiled matched saliva and plasma from 140 Cardiff participants (70 Long COVID, 70 control) across the salivary microbiome, SARS-CoV-2 antibodies, a 45-plex cytokine panel, and saliva proteomics. Contrary to the persistent-inflammation model, the innate effector arm of saliva was depleted rather than activated</p>
-<p><span class="label">Key Impact:</span> Long COVID is readable in saliva, in a locally disarmed innate compartment with lost host-commensal coupling</p>
-<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.15.773247v1">3D droplet bioprinting enables controlled spatial positioning of Pseudomonas aeruginosa on differentiated human airway epithelial cultures.</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.15.773247">10.64898/2026.12.15.773247</a> · Score: <code>███░░░░░░░</code> 0.276</p>
+<p><span class="label">Core Problem:</span> Spatial organization within microbial communities influences bacterial interactions, adaptation, and infection dynamics, yet remains poorly understood in physiologically relevant infection models</p>
+<p><span class="label">Proposed Solution:</span> In chronic respiratory infections, particularly those associated with cystic fibrosis, Pseudomonas aeruginosa populations exhibit substantial phenotypic diversity and coexist within spatially structured microbial communities. Here microbial interactions influence bacterial behaviour and virulence, including quorum sensing and biofilm formation</p>
+<p><span class="label">Key Impact:</span> The platform allows establishment of spatially defined microbial populations on differentiated airway epithelial cultures, enabling systematic investigation of how spatial organization influences bacterial interactions and host-pathogen responses</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.12.10.772981">Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.10.773082">PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.11.26370228">A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.11.773438">Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion</a><span class="history-date">Dec 16, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.14.26370420">Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up</a><span class="history-date">Dec 16, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.10.773055">Structural characterization of the serotype-converting, temperate Shigella phage SfV</a><span class="history-date">Dec 15, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.09.771904">How are phytopathogenic fungi distributed across hosts and ontogeny? Implications for their role in forest diversity maintenance</a><span class="history-date">Dec 13, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.10.772541">ViroCatch: sensitive enrichment of divergent human-infecting viruses via nanopore adaptive sampling</a><span class="history-date">Dec 13, 2026</span></li>
@@ -1622,7 +1632,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-16T10:04:56 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-17T15:56:23 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;

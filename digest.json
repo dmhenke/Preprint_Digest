@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-16T10:04:56.454979+00:00",
+  "generated_utc": "2026-12-17T15:56:23.704569+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Complete single-cell multiomics spanning the microbial tree of life",
-          "doi": "10.64898/2026.12.13.773593",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773593v1",
+          "title": "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
+          "doi": "10.64898/2026.12.14.773953",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773953v1",
           "source": "biorxiv",
-          "score": 0.5325
+          "score": 0.3767
         },
         {
           "rank": 2,
-          "title": "FusePert predicts transcriptional responses by integrating gene descriptions, prior knowledge graphs and expression profiles",
-          "doi": "10.64898/2026.12.13.773655",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773655v1",
+          "title": "Metadynamics Elucidate Small Molecule Binding to FPR2",
+          "doi": "10.64898/2026.12.13.773585",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773585v1",
           "source": "biorxiv",
-          "score": 0.524
+          "score": 0.3537
         },
         {
           "rank": 3,
-          "title": "Protein Module Detection Analysis in Single-Cell Proteomics",
-          "doi": "10.64898/2026.12.11.773216",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773216v1",
+          "title": "Improving Generative Molecular Design with On-the-Fly Diversity Metrics",
+          "doi": "10.64898/2026.12.14.773882",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773882v1",
           "source": "biorxiv",
-          "score": 0.5133
+          "score": 0.3423
         },
         {
           "rank": 4,
-          "title": "empiROAR: a next-generation toolkit for biobank-scale genetic studies.",
-          "doi": "10.64898/2026.12.11.773385",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773385v1",
+          "title": "Human SNORA55 forms multiple interactions with precursor rRNA to support its site-specific pseudouridylation and efficient processing",
+          "doi": "10.64898/2026.12.15.774108",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774108v1",
           "source": "biorxiv",
-          "score": 0.5011
+          "score": 0.3277
         },
         {
           "rank": 5,
-          "title": "CentiGraph: a cell-centric graph Transformer for self-supervised single-cell representation learning in spatial proteomics",
-          "doi": "10.64898/2026.12.10.773108",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773108v1",
+          "title": "AbI: an agentic framework for therapeutic antibody optimisation",
+          "doi": "10.64898/2026.12.14.773835",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773835v1",
           "source": "biorxiv",
-          "score": 0.4766
+          "score": 0.313
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Structural and functional insights into a common sarbecovirus N-glycan introduced into the SARS-CoV-2 spike through a deletion",
-          "doi": "10.64898/2026.12.11.773438",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773438v1",
+          "title": "Longitudinal tracking of SARS-CoV-2 seroconversion in a patient cohort with a new single molecule quantification technology.",
+          "doi": "10.64898/2026.12.14.772895",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.772895v1",
           "source": "biorxiv",
-          "score": 0.4921
+          "score": 0.3155
         },
         {
           "rank": 2,
-          "title": "A Rapid, Sensitive, and Field-Deployable Method for Detecting Avian Influenza Virus in Wastewater",
-          "doi": "10.64898/2026.12.11.26370228",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370228v1",
-          "source": "medrxiv",
-          "score": 0.3988
+          "title": "Generalized Lotka-Volterra models fit to microbial community profiles reveal context-dependent bacterial interactions",
+          "doi": "10.64898/2026.12.14.773913",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773913v1",
+          "source": "biorxiv",
+          "score": 0.2849
         },
         {
           "rank": 3,
-          "title": "Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up",
-          "doi": "10.64898/2026.12.14.26370420",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370420v1",
-          "source": "medrxiv",
-          "score": 0.3786
+          "title": "Potential of HLA-E-targeting diabodies to induce lysis of HIV-1-infected cells by CD8+ T cells",
+          "doi": "10.64898/2026.04.28.721204",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.04.28.721204v2",
+          "source": "biorxiv",
+          "score": 0.2845
         },
         {
           "rank": 4,
-          "title": "PlasTracker: A statistical framework for plasmid-host linkage and copy number inference from metagenomic Hi-C data",
-          "doi": "10.64898/2026.12.10.773082",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773082v1",
+          "title": "Cell Surface Hydrophobicity Shapes Aggregate Architecture and Constrains Quorum-Sensing Cheats in Pseudomonas aeruginosa",
+          "doi": "10.64898/2026.03.18.712675",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.03.18.712675v3",
           "source": "biorxiv",
-          "score": 0.3729
+          "score": 0.2812
         },
         {
           "rank": 5,
-          "title": "Decoupled Host Microbiome Associations in Saliva Distinguish Long COVID",
-          "doi": "10.64898/2026.12.10.772981",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772981v1",
+          "title": "3D droplet bioprinting enables controlled spatial positioning of Pseudomonas aeruginosa on differentiated human airway epithelial cultures.",
+          "doi": "10.64898/2026.12.15.773247",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.773247v1",
           "source": "biorxiv",
-          "score": 0.3641
+          "score": 0.2763
         }
       ]
     }
