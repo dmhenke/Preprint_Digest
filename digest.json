@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-18T10:04:21.942470+00:00",
+  "generated_utc": "2026-12-19T15:36:47.264725+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "A Novel Attention-Based Mixture-of-Experts Framework for Multi-Omics Data Integration",
-          "doi": "10.64898/2026.12.14.26370418",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370418v1",
-          "source": "medrxiv",
-          "score": 0.49
+          "title": "Cells are not sentences: rank-based tokenization in single-cell foundation models limits the capture of gene regulation",
+          "doi": "10.64898/2026.12.16.774671",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774671v1",
+          "source": "biorxiv",
+          "score": 0.5414
         },
         {
           "rank": 2,
-          "title": "A multi-population GWAS resolves the temporal, cellular, and trait-specific architecture of COPD risk",
-          "doi": "10.64898/2026.12.15.26370045",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370045v1",
-          "source": "medrxiv",
-          "score": 0.4019
+          "title": "Single-Cell Atlas Integration through Batch-Invariant Representation Learning",
+          "doi": "10.64898/2026.12.17.773713",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773713v1",
+          "source": "biorxiv",
+          "score": 0.5049
         },
         {
           "rank": 3,
-          "title": "Multi-omics profiling of pancreatic cancer in South African patients",
-          "doi": "10.64898/2026.12.14.26370433",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370433v1",
-          "source": "medrxiv",
-          "score": 0.4004
+          "title": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts",
+          "doi": "10.64898/2026.12.16.773118",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773118v1",
+          "source": "biorxiv",
+          "score": 0.4867
         },
         {
           "rank": 4,
-          "title": "A hierarchical generative model of healthy cell states identifies candidate therapeutics in aortic dissection",
-          "doi": "10.64898/2026.12.16.26370613",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370613v1",
-          "source": "medrxiv",
-          "score": 0.3873
+          "title": "EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly",
+          "doi": "10.64898/2026.12.15.774374",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1",
+          "source": "biorxiv",
+          "score": 0.4786
         },
         {
           "rank": 5,
-          "title": "Who actually has cancer?: A machine learning phenotype for accurate identification of cancer cases in the EHR",
-          "doi": "10.64898/2026.12.15.26370557",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370557v1",
-          "source": "medrxiv",
-          "score": 0.372
+          "title": "De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family",
+          "doi": "10.64898/2026.12.17.774871",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774871v1",
+          "source": "biorxiv",
+          "score": 0.4758
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Ethnic inequalities in respiratory virus epidemics in England: a mathematical modelling study",
-          "doi": "10.64898/2026.04.18.26350858",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.04.18.26350858v2",
+          "title": "Analytical sensitivity determines the early-warning advantage of wastewater genomic surveillance: a statewide comparison with SARS-CoV-2 clinical sequencing",
+          "doi": "10.64898/2026.12.18.26369777",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26369777v1",
           "source": "medrxiv",
-          "score": 0.3676
+          "score": 0.4244
         },
         {
           "rank": 2,
-          "title": "Early economic modelling of metagenomics for severe presentations of infectious respiratory disease to inform future trial design",
-          "doi": "10.64898/2026.12.16.26370616",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370616v1",
-          "source": "medrxiv",
-          "score": 0.3359
+          "title": "FIRST REPORT OF PARAHENIPAVIRUS IN THE UNITED KINGDOM IDENTIFIES A PREVIOUSLY OVERLOOKED OPEN READING FRAME AND REVEALS STEPWISE DIVERSIFICATION OF GENE CONTENT",
+          "doi": "10.64898/2026.12.16.774493",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774493v1",
+          "source": "biorxiv",
+          "score": 0.4097
         },
         {
           "rank": 3,
-          "title": "Acquaintance Referral Can Reduce Time Required for Vaccine Efficacy Trials",
-          "doi": "10.64898/2026.12.15.26370257",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370257v1",
-          "source": "medrxiv",
-          "score": 0.313
+          "title": "ANDROMEDA: A Non-Redundant Gene Catalog Integrates Functional and Taxonomic Investigation of the Human Oral Microbiome",
+          "doi": "10.64898/2026.12.17.774874",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774874v1",
+          "source": "biorxiv",
+          "score": 0.4069
         },
         {
           "rank": 4,
-          "title": "Prioritized or Uniform? Strengthening Health Equity Considerations for Public Health Emergency Preparedness - An environmental scan",
-          "doi": "10.64898/2026.12.15.26370277",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370277v1",
-          "source": "medrxiv",
-          "score": 0.2752
+          "title": "Strain level diagnostics of a key forest pathogen from complex environmental DNA samples at scale",
+          "doi": "10.64898/2026.12.15.774384",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774384v1",
+          "source": "biorxiv",
+          "score": 0.3999
         },
         {
           "rank": 5,
-          "title": "Burden of hepatitis E virus infection in India: a population-based cross-sectional seroprevalence and modelling study",
-          "doi": "10.64898/2026.12.14.26370406",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370406v1",
-          "source": "medrxiv",
-          "score": 0.2653
+          "title": "mixedEMAT: Combining explicit mutation annotated trees with Felsenstein pruning algorithm speeds up computation while retaining MCMC efficiency",
+          "doi": "10.64898/2026.12.16.774674",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774674v1",
+          "source": "biorxiv",
+          "score": 0.3857
         }
       ]
     }
