@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-19T15:36:47.264725+00:00",
+  "generated_utc": "2026-12-20T10:04:55.950696+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Cells are not sentences: rank-based tokenization in single-cell foundation models limits the capture of gene regulation",
-          "doi": "10.64898/2026.12.16.774671",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774671v1",
+          "title": "CORE-QTL: A Statistical Framework for Single-cell Co-expression QTL Mapping",
+          "doi": "10.64898/2026.12.18.775034",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775034v1",
           "source": "biorxiv",
-          "score": 0.5414
+          "score": 0.4734
         },
         {
           "rank": 2,
-          "title": "Single-Cell Atlas Integration through Batch-Invariant Representation Learning",
-          "doi": "10.64898/2026.12.17.773713",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773713v1",
+          "title": "Erv14 and Svp26 regulate extracellular secreted protein and COPII networks by proximity labeling in Aspergillus niger",
+          "doi": "10.64898/2026.12.18.775138",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775138v1",
           "source": "biorxiv",
-          "score": 0.5049
+          "score": 0.4303
         },
         {
           "rank": 3,
-          "title": "A pan-cancer harmonized multi-omic drug response dataset for cell lines, organoids, and xenografts",
-          "doi": "10.64898/2026.12.16.773118",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773118v1",
+          "title": "Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5",
+          "doi": "10.64898/2026.12.17.773390",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773390v1",
           "source": "biorxiv",
-          "score": 0.4867
+          "score": 0.4008
         },
         {
           "rank": 4,
-          "title": "EasyGuide 4: A Multimodal CRISPR System for Saccharomyces cerevisiae via In Vivo gRNA and Donor Assembly",
-          "doi": "10.64898/2026.12.15.774374",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774374v1",
+          "title": "PCTE-Bench provides an experimental reference for evaluating plant cell-type annotations.",
+          "doi": "10.64898/2026.12.12.773536",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773536v1",
           "source": "biorxiv",
-          "score": 0.4786
+          "score": 0.38
         },
         {
           "rank": 5,
-          "title": "De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family",
-          "doi": "10.64898/2026.12.17.774871",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774871v1",
+          "title": "CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration",
+          "doi": "10.64898/2026.12.18.774786",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1",
           "source": "biorxiv",
-          "score": 0.4758
+          "score": 0.3781
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Analytical sensitivity determines the early-warning advantage of wastewater genomic surveillance: a statewide comparison with SARS-CoV-2 clinical sequencing",
-          "doi": "10.64898/2026.12.18.26369777",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26369777v1",
-          "source": "medrxiv",
-          "score": 0.4244
+          "title": "The pull of the prior: When demographic assumptions bias Bayesian phylogenetic dating",
+          "doi": "10.64898/2026.12.15.774226",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774226v1",
+          "source": "biorxiv",
+          "score": 0.3581
         },
         {
           "rank": 2,
-          "title": "FIRST REPORT OF PARAHENIPAVIRUS IN THE UNITED KINGDOM IDENTIFIES A PREVIOUSLY OVERLOOKED OPEN READING FRAME AND REVEALS STEPWISE DIVERSIFICATION OF GENE CONTENT",
-          "doi": "10.64898/2026.12.16.774493",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774493v1",
+          "title": "Integrative transcriptomic and microRNA analysis of a conserved host ER stress module in Zika and dengue virus infection",
+          "doi": "10.64898/2026.12.15.774074",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774074v1",
           "source": "biorxiv",
-          "score": 0.4097
+          "score": 0.3568
         },
         {
           "rank": 3,
-          "title": "ANDROMEDA: A Non-Redundant Gene Catalog Integrates Functional and Taxonomic Investigation of the Human Oral Microbiome",
-          "doi": "10.64898/2026.12.17.774874",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774874v1",
+          "title": "A single clonal lineage dominates populations of Phytophthora infestans across Southern South America: an integrated characterization for durable, effector-informed resistance deployment in Argentina",
+          "doi": "10.64898/2026.12.18.775373",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775373v1",
           "source": "biorxiv",
-          "score": 0.4069
+          "score": 0.3539
         },
         {
           "rank": 4,
-          "title": "Strain level diagnostics of a key forest pathogen from complex environmental DNA samples at scale",
-          "doi": "10.64898/2026.12.15.774384",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774384v1",
+          "title": "Orthopoxvirus in a Bronze Age human",
+          "doi": "10.64898/2026.12.17.774904",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774904v1",
           "source": "biorxiv",
-          "score": 0.3999
+          "score": 0.3262
         },
         {
           "rank": 5,
-          "title": "mixedEMAT: Combining explicit mutation annotated trees with Felsenstein pruning algorithm speeds up computation while retaining MCMC efficiency",
-          "doi": "10.64898/2026.12.16.774674",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774674v1",
+          "title": "Structural and stochastic characterization of Boolean network dynamics in a model of Ebola immunity",
+          "doi": "10.64898/2026.12.12.773482",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773482v1",
           "source": "biorxiv",
-          "score": 0.3857
+          "score": 0.3247
         }
       ]
     }
