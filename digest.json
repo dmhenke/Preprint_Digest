@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-20T10:04:55.950696+00:00",
+  "generated_utc": "2026-12-22T10:28:40.664803+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "CORE-QTL: A Statistical Framework for Single-cell Co-expression QTL Mapping",
-          "doi": "10.64898/2026.12.18.775034",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775034v1",
+          "title": "Pooled Gaussian Models for Single-Cell Inference and Prediction",
+          "doi": "10.64898/2026.12.18.775337",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775337v1",
           "source": "biorxiv",
-          "score": 0.4734
+          "score": 0.6073
         },
         {
           "rank": 2,
-          "title": "Erv14 and Svp26 regulate extracellular secreted protein and COPII networks by proximity labeling in Aspergillus niger",
-          "doi": "10.64898/2026.12.18.775138",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775138v1",
+          "title": "Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling",
+          "doi": "10.64898/2026.12.13.773636",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773636v1",
           "source": "biorxiv",
-          "score": 0.4303
+          "score": 0.5247
         },
         {
           "rank": 3,
-          "title": "Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5",
-          "doi": "10.64898/2026.12.17.773390",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.773390v1",
+          "title": "Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue",
+          "doi": "10.64898/2026.12.18.775288",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775288v1",
           "source": "biorxiv",
-          "score": 0.4008
+          "score": 0.5032
         },
         {
           "rank": 4,
-          "title": "PCTE-Bench provides an experimental reference for evaluating plant cell-type annotations.",
-          "doi": "10.64898/2026.12.12.773536",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773536v1",
+          "title": "FragPro for local user-guided PROTAC segmentation",
+          "doi": "10.64898/2026.12.18.775316",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775316v1",
           "source": "biorxiv",
-          "score": 0.38
+          "score": 0.4795
         },
         {
           "rank": 5,
-          "title": "CRISPR editing efficiency in RHO-associated retinitis pigmentosa depends on dual-AAV architecture and retinal degeneration",
-          "doi": "10.64898/2026.12.18.774786",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774786v1",
+          "title": "A Unified Frame work for Signal Detection and Recovery from Noisy Omics Data",
+          "doi": "10.1101/2025.02.03.636129",
+          "url": "https://www.biorxiv.org/content/10.1101/2025.02.03.636129v2",
           "source": "biorxiv",
-          "score": 0.3781
+          "score": 0.4675
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "The pull of the prior: When demographic assumptions bias Bayesian phylogenetic dating",
-          "doi": "10.64898/2026.12.15.774226",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774226v1",
+          "title": "Explainable and Confidence-Aware Reverse Vaccinology for Prioritizing a MultiEpitope Vaccine Candidate against Multidrug-Resistant Elizabethkingia miricola",
+          "doi": "10.64898/2026.12.13.773527",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773527v1",
           "source": "biorxiv",
-          "score": 0.3581
+          "score": 0.4189
         },
         {
           "rank": 2,
-          "title": "Integrative transcriptomic and microRNA analysis of a conserved host ER stress module in Zika and dengue virus infection",
-          "doi": "10.64898/2026.12.15.774074",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774074v1",
+          "title": "C1orf54 is a binding receptor for human coronavirus OC43 and other embecoviruses",
+          "doi": "10.64898/2026.12.19.774783",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774783v1",
           "source": "biorxiv",
-          "score": 0.3568
+          "score": 0.3855
         },
         {
           "rank": 3,
-          "title": "A single clonal lineage dominates populations of Phytophthora infestans across Southern South America: an integrated characterization for durable, effector-informed resistance deployment in Argentina",
-          "doi": "10.64898/2026.12.18.775373",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775373v1",
+          "title": "Spatial sequestration of colonic HIV reservoirs from CD8+ T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation",
+          "doi": "10.64898/2026.12.19.774663",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774663v1",
           "source": "biorxiv",
-          "score": 0.3539
+          "score": 0.3846
         },
         {
           "rank": 4,
-          "title": "Orthopoxvirus in a Bronze Age human",
-          "doi": "10.64898/2026.12.17.774904",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774904v1",
+          "title": "The whole-archive footprint of Arabidopsis latent virus 1",
+          "doi": "10.64898/2026.12.20.775683",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775683v1",
           "source": "biorxiv",
-          "score": 0.3262
+          "score": 0.3795
         },
         {
           "rank": 5,
-          "title": "Structural and stochastic characterization of Boolean network dynamics in a model of Ebola immunity",
-          "doi": "10.64898/2026.12.12.773482",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773482v1",
-          "source": "biorxiv",
-          "score": 0.3247
+          "title": "Fragmentomics of plasma microbial cell-free DNA supports pathogen detection during antibiotic therapy and postoperative monitoring in infective endocarditis",
+          "doi": "10.64898/2026.12.17.26370733",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370733v1",
+          "source": "medrxiv",
+          "score": 0.3689
         }
       ]
     }
