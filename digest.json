@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-22T10:28:40.664803+00:00",
+  "generated_utc": "2026-12-23T13:31:42.279502+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "Pooled Gaussian Models for Single-Cell Inference and Prediction",
-          "doi": "10.64898/2026.12.18.775337",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775337v1",
-          "source": "biorxiv",
-          "score": 0.6073
+          "title": "Development and external validation of deep learning models that predict breast cancer receptor status from routine histology: performance, calibration and domain shift in a Nepali archive",
+          "doi": "10.64898/2026.12.21.26371181",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371181v1",
+          "source": "medrxiv",
+          "score": 0.3966
         },
         {
           "rank": 2,
-          "title": "Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling",
-          "doi": "10.64898/2026.12.13.773636",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773636v1",
+          "title": "ODEinherit: Measuring Regulatory Network Inheritance in Dividing Yeast Cells with Ordinary Differential Equations",
+          "doi": "10.1101/2024.11.23.624995",
+          "url": "https://www.biorxiv.org/content/10.1101/2024.11.23.624995v3",
           "source": "biorxiv",
-          "score": 0.5247
+          "score": 0.3877
         },
         {
           "rank": 3,
-          "title": "Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue",
-          "doi": "10.64898/2026.12.18.775288",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775288v1",
-          "source": "biorxiv",
-          "score": 0.5032
+          "title": "Identification of novel genomic risk loci in premenstrual dysphoric disorder via transcriptomic imputation in a multi-ancestral adolescent population",
+          "doi": "10.64898/2026.12.21.26371118",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371118v1",
+          "source": "medrxiv",
+          "score": 0.3876
         },
         {
           "rank": 4,
-          "title": "FragPro for local user-guided PROTAC segmentation",
-          "doi": "10.64898/2026.12.18.775316",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775316v1",
+          "title": "Protein Language Models: Learning From Evolution, Designing Beyond It",
+          "doi": "10.64898/2026.09.23.753106",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.09.23.753106v2",
           "source": "biorxiv",
-          "score": 0.4795
+          "score": 0.383
         },
         {
           "rank": 5,
-          "title": "A Unified Frame work for Signal Detection and Recovery from Noisy Omics Data",
-          "doi": "10.1101/2025.02.03.636129",
-          "url": "https://www.biorxiv.org/content/10.1101/2025.02.03.636129v2",
+          "title": "Notch-driven asymmetry dictates hair cell behavior via a fate-specific kinase",
+          "doi": "10.64898/2026.02.25.708020",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.02.25.708020v3",
           "source": "biorxiv",
-          "score": 0.4675
+          "score": 0.3829
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Explainable and Confidence-Aware Reverse Vaccinology for Prioritizing a MultiEpitope Vaccine Candidate against Multidrug-Resistant Elizabethkingia miricola",
-          "doi": "10.64898/2026.12.13.773527",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773527v1",
+          "title": "Fast and alignment-free flavivirus classification from low-coverage genomes",
+          "doi": "10.64898/2026.02.20.706982",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.02.20.706982v2",
           "source": "biorxiv",
-          "score": 0.4189
+          "score": 0.4511
         },
         {
           "rank": 2,
-          "title": "C1orf54 is a binding receptor for human coronavirus OC43 and other embecoviruses",
-          "doi": "10.64898/2026.12.19.774783",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774783v1",
-          "source": "biorxiv",
-          "score": 0.3855
+          "title": "From water to warning: A pilot environmental surveillance study for flaviviruses in Victoria, Australia.",
+          "doi": "10.64898/2026.12.20.26370922",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26370922v1",
+          "source": "medrxiv",
+          "score": 0.3707
         },
         {
           "rank": 3,
-          "title": "Spatial sequestration of colonic HIV reservoirs from CD8+ T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation",
-          "doi": "10.64898/2026.12.19.774663",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774663v1",
-          "source": "biorxiv",
-          "score": 0.3846
+          "title": "Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data",
+          "doi": "10.64898/2026.12.20.26371067",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.20.26371067v1",
+          "source": "medrxiv",
+          "score": 0.3638
         },
         {
           "rank": 4,
-          "title": "The whole-archive footprint of Arabidopsis latent virus 1",
-          "doi": "10.64898/2026.12.20.775683",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775683v1",
-          "source": "biorxiv",
-          "score": 0.3795
+          "title": "Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study",
+          "doi": "10.64898/2026.12.21.26371096",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371096v1",
+          "source": "medrxiv",
+          "score": 0.3393
         },
         {
           "rank": 5,
-          "title": "Fragmentomics of plasma microbial cell-free DNA supports pathogen detection during antibiotic therapy and postoperative monitoring in infective endocarditis",
-          "doi": "10.64898/2026.12.17.26370733",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370733v1",
+          "title": "A mean-field representation of mobility-driven actor-based epidemics",
+          "doi": "10.64898/2026.12.21.26371106",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371106v1",
           "source": "medrxiv",
-          "score": 0.3689
+          "score": 0.3214
         }
       ]
     }
