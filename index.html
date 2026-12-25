@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 23, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 25, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,64 +124,69 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">Development and external validation of deep learning models that predict breast cancer receptor status from routine histology: performance, calibration and domain shift in a Nepali archive</a></li>
-  <li><a href="#core-article-2">ODEinherit: Measuring Regulatory Network Inheritance in Dividing Yeast Cells with Ordinary Differential Equations</a></li>
-  <li><a href="#core-article-3">Identification of novel genomic risk loci in premenstrual dysphoric disorder via transcriptomic imputation in a multi-ancestral adolescent population</a></li>
-  <li><a href="#core-article-4">Protein Language Models: Learning From Evolution, Designing Beyond It</a></li>
-  <li><a href="#core-article-5">Notch-driven asymmetry dictates hair cell behavior via a fate-specific kinase</a></li>
+  <li><a href="#core-article-1">BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations</a></li>
+  <li><a href="#core-article-2">Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations</a></li>
+  <li><a href="#core-article-3">Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections</a></li>
+  <li><a href="#core-article-4">AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome</a></li>
+  <li><a href="#core-article-5">Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.medrxiv.org/content/10.64898/2026.12.21.26371181v1">Development and external validation of deep learning models that predict breast cancer receptor status from routine histology: performance, calibration and domain shift in a Nepali archive</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.21.26371181">10.64898/2026.12.21.26371181</a> · Score: <code>████░░░░░░</code> 0.397</p>
-<p><span class="label">Core Problem:</span> Breast cancer treatment depends on three markers: estrogen receptor (ER), progesterone receptor (PR) and human epidermal growth factor receptor 2 (HER2)</p>
-<p><span class="label">Proposed Solution:</span> They are measured by immunohistochemistry (IHC), which is not reliably available in many low-and middle-income countries. Deep learning models can predict these markers from routine hematoxylin and eosin (H&amp;E) slides, but they are rarely tested outside the population and scanner they were trained on, and we found no such test in South Asia</p>
-<p><span class="label">Key Impact:</span> After local recalibration, they could help prioritize receptor testing where IHC is limited</p>
-<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774781v1">BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.17.774781">10.64898/2026.12.17.774781</a> · Score: <code>█████░░░░░</code> 0.474</p>
+<p><span class="label">Core Problem:</span> Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements</p>
+<p><span class="label">Proposed Solution:</span> Predictors can partially compensate for this gap by inferring protein abundance from measured RNA expression, however, traditional methods largely fail to capture expression patterns specific to individual proteins. Here we present BulkBridge, a machine learning framework for estimating relative protein abundance from bulk RNA profiles</p>
+<p><span class="label">Key Impact:</span> BulkBridge can extend protein-level analyses to cohorts profiled by bulk RNA sequencing alone, and the approach could be adapted to other omics modalities</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.1101/2024.11.23.624995v3">ODEinherit: Measuring Regulatory Network Inheritance in Dividing Yeast Cells with Ordinary Differential Equations</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2024.11.23.624995">10.1101/2024.11.23.624995</a> · Score: <code>████░░░░░░</code> 0.388</p>
-<p><span class="label">Core Problem:</span> Motivation: During cell division, cells transmit information across generations through regulatory protein networks, but methods that infer these networks in single cells and quantify their inheritance remain underdeveloped</p>
-<p><span class="label">Proposed Solution:</span> Live-cell imaging now enables simultaneous tracking of multiple regulatory proteins in mother-daughter lineages, motivating a network-level view of inheritance. Results: We introduce ODEinherit, a statistical framework that infers cell-specific protein regulatory networks using ordinary differential equations and quantifies inheritance by how well a mother&#x27;s network fits her daughter&#x27;s protein time series</p>
-<p><span class="label">Key Impact:</span> com/WenbinWu2001/ODEinherit</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.1101/2025.10.14.682355v2">Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2025.10.14.682355">10.1101/2025.10.14.682355</a> · Score: <code>█████░░░░░</code> 0.468</p>
+<p><span class="label">Core Problem:</span> Missense mutations that activate protein kinases drive tumor progression and shape responses to targeted therapies, yet functional assays that identify them exist for only a small fraction of the kinome</p>
+<p><span class="label">Proposed Solution:</span> We present Kinome-ML, a framework that classifies kinase missense mutations as activating or non-activating from a curated set of 1,003 mutations across 110 kinases, combining residue-level biochemical features, protein language model embeddings, and molecular dynamics descriptors of kinase-ATP-substrate complexes. Because structural data exist for 21% of mutants, those descriptors enter as privileged information during training and are not required at inference</p>
+<p><span class="label">Key Impact:</span> An evidence-based hotspot filter assigns activating calls at residues where tested substitutions are predominantly activating, and feature attributions recover known regulatory motifs, supporting annotation of kinase variants in cancer genomics resources</p>
+<p><span class="label">Methodology:</span> Molecular Dynamics techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.21.26371118v1">Identification of novel genomic risk loci in premenstrual dysphoric disorder via transcriptomic imputation in a multi-ancestral adolescent population</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.21.26371118">10.64898/2026.12.21.26371118</a> · Score: <code>████░░░░░░</code> 0.388</p>
-<p><span class="label">Core Problem:</span> Premenstrual dysphoric disorder (PMDD) is a poorly understood and debilitating disorder that impacts 3-8% of menstruating individuals, marked by a spectrum of psychiatric symptoms distinguished by their intensity and impairment, primarily emotional dysregulation, depression, and anxiety</p>
-<p><span class="label">Proposed Solution:</span> While genetic studies have identified potential heritability, genome-wide association studies (GWAS) are currently lacking due to challenges in diagnosing and monitoring PMDD prospectively. Existing treatments, including serotonin reuptake inhibitors (SSRIs), pose risks such as suicidality, necessitating further exploration of novel pharmacological approaches</p>
-<p><span class="label">Key Impact:</span> We identified 9 unique experiment-wide-significant gene-tissue associations and three genomics-informed drug repurposing targets for PMDD</p>
-<p><span class="label">Methodology:</span> Genome-Wide techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.01.14.699505v2">Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.01.14.699505">10.64898/2026.01.14.699505</a> · Score: <code>█████░░░░░</code> 0.450</p>
+<p><span class="label">Core Problem:</span> Lupus nephritis (LuN) and renal allograft rejection (RAR) are characterized by inflammation and fibrosis that ultimately lead to kidney failure</p>
+<p><span class="label">Proposed Solution:</span> Using high-dimensional (HD) proteomics and specialized convolutional neural networks (CNNs), we segmented individual renal structures and classified them into different pathogenic states. Application to cohorts of LuN and RAR renal biopsies revealed common and disease-specific damage signatures reflecting different underlying pathogenic mechanisms</p>
+<p><span class="label">Key Impact:</span> RDDx offers a scalable approach to histopathological phenotyping that could improve the diagnosis, staging and outcome prediction in LuN, RAR and other renal diseases</p>
+<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.09.23.753106v2">Protein Language Models: Learning From Evolution, Designing Beyond It</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.09.23.753106">10.64898/2026.09.23.753106</a> · Score: <code>████░░░░░░</code> 0.383</p>
-<p><span class="label">Core Problem:</span> Protein language models (PLMs) have transformed our ability to learn from evolutionary sequence space, but protein engineering ultimately asks a different question: not what evolution selected, but what we should build next</p>
-<p><span class="label">Proposed Solution:</span> Zero-shot likelihoods therefore provide useful, but not universal, measures of fitness and can misalign with engineering objectives. Experimental supervision redirects these priors towards properties of interest, enabling target-specific prediction and closed-loop optimization</p>
-<p><span class="label">Key Impact:</span> Ultimately, progress should be measured not by predicting existing experiments, but by enabling successful new ones</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1">AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.16.774457">10.64898/2026.12.16.774457</a> · Score: <code>████░░░░░░</code> 0.434</p>
+<p><span class="label">Core Problem:</span> G protein-coupled receptors (GPCRs) are highly dynamic proteins that populate interconverting conformational ensembles with direct implications for ligand binding and signal transduction</p>
+<p><span class="label">Proposed Solution:</span> A comprehensive dynamic view of the human 3D GPCRome is essential for advancing pharmacology and therapeutic development. However, current structural knowledge is dominated largely by static experimental snapshots that provide only a limited representation of the GPCR conformational landscape</p>
+<p><span class="label">Key Impact:</span> org/ai-gpcrmd/)</p>
+<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.02.25.708020v3">Notch-driven asymmetry dictates hair cell behavior via a fate-specific kinase</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.02.25.708020">10.64898/2026.02.25.708020</a> · Score: <code>████░░░░░░</code> 0.383</p>
-<p><span class="label">Core Problem:</span> The mechanisms that convert cell fate decisions into directed cell behaviors remain poorly understood</p>
-<p><span class="label">Proposed Solution:</span> In the zebrafish lateral line, progenitor cells produce two daughter sensory hair cells of distinct molecular identities through Notch-mediated symmetry-breaking. These sister cells then undergo coordinated movements that robustly position them relative to one another</p>
-<p><span class="label">Key Impact:</span> Together, these findings link a binary fate decision to the directed movements and hair-bundle polarization that shape a sensory epithelium</p>
-<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1">Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.776244">10.64898/2026.12.22.776244</a> · Score: <code>████░░░░░░</code> 0.415</p>
+<p><span class="label">Core Problem:</span> Anti-CRISPRs (Acrs) are difficult to identify from genomic data because they are rare, rapidly evolving, and often lack recognizable sequence conservation, making false positives a major bottleneck in experimental screening</p>
+<p><span class="label">Proposed Solution:</span> Based on sequence-structure fusion, a rare-event discovery method was developed for Acr identification under genomic imbalance, together with structure-guided matching to prioritize likely inhibitory types. Applied to large-scale genomic data, 30 SpyCas9-targeting candidates were prioritized for experimental testing</p>
+<p><span class="label">Key Impact:</span> Together, these results expand the known repertoire of SpyCas9 inhibitors and establish a practical reference for discovering rare, rapidly evolving functional proteins</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.1101/2024.11.23.624995">ODEinherit: Measuring Regulatory Network Inheritance in Dividing Yeast Cells with Ordinary Differential Equations</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.02.25.708020">Notch-driven asymmetry dictates hair cell behavior via a fate-specific kinase</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.09.23.753106">Protein Language Models: Learning From Evolution, Designing Beyond It</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.21.26371118">Identification of novel genomic risk loci in premenstrual dysphoric disorder via transcriptomic imputation in a multi-ancestral adolescent population</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.21.26371181">Development and external validation of deep learning models that predict breast cancer receptor status from routine histology: performance, calibration and domain shift in a Nepali archive</a><span class="history-date">Dec 23, 2026</span></li>
   <li><a href="https://doi.org/10.1101/2025.02.03.636129">A Unified Frame work for Signal Detection and Recovery from Noisy Omics Data</a><span class="history-date">Dec 22, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.13.773636">Uncertainty-calibrated single-cell surface proteomics prevents false discoveries and uncovers post-transcriptional uncoupling</a><span class="history-date">Dec 22, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.18.775288">Unbiased Spatial Proteomics with Transcriptome-Directed Regional Targeting in Breast Cancer Tissue</a><span class="history-date">Dec 22, 2026</span></li>
@@ -1114,64 +1119,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Fast and alignment-free flavivirus classification from low-coverage genomes</a></li>
-  <li><a href="#virology-article-2">From water to warning: A pilot environmental surveillance study for flaviviruses in Victoria, Australia.</a></li>
-  <li><a href="#virology-article-3">Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data</a></li>
-  <li><a href="#virology-article-4">Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study</a></li>
-  <li><a href="#virology-article-5">A mean-field representation of mobility-driven actor-based epidemics</a></li>
+  <li><a href="#virology-article-1">Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling</a></li>
+  <li><a href="#virology-article-2">Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks</a></li>
+  <li><a href="#virology-article-3">Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater</a></li>
+  <li><a href="#virology-article-4">Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes</a></li>
+  <li><a href="#virology-article-5">Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.02.20.706982v2">Fast and alignment-free flavivirus classification from low-coverage genomes</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.02.20.706982">10.64898/2026.02.20.706982</a> · Score: <code>█████░░░░░</code> 0.451</p>
-<p><span class="label">Core Problem:</span> Classification of viral genomes from incomplete sequence data commonly relies on computationally demanding alignment-based methods or increasingly large deep learning models</p>
-<p><span class="label">Proposed Solution:</span> How much classification performance depends on architectural choices rather than sequence representation or data availability has rarely been measured directly. We introduce a dual-input convolutional network built on universal k-mer libraries (DiCNN-UniK) for flavivirus classification across ten classes and benchmark it against seven alternative alignment-free configurations, including convolutional, classical and genomic foundation model baselines</p>
-<p><span class="label">Key Impact:</span> Lightweight k-mer-based classifiers are therefore promising alternatives for flavivirus surveillance using incomplete genomes, while DiCNN-UniK remains suited to settings requiring position-resolved interpretation</p>
-<p><span class="label">Methodology:</span> Deep Learning techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774737v1">Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.17.774737">10.64898/2026.12.17.774737</a> · Score: <code>█████░░░░░</code> 0.481</p>
+<p><span class="label">Core Problem:</span> Complete genomes of obligate intracellular endosymbionts are difficult to recover directly from host material because bacterial DNA is scarce and repetitive regions complicate assembly</p>
+<p><span class="label">Proposed Solution:</span> We combined enrichment-mode Oxford Nanopore adaptive sampling with long-read assembly to recover Wolbachia chromosomes from transinfected Aedes aegypti carrying wAlbB-Tw-Kao and naturally infected Cadra cautella carrying wCauB-sol. In a matched split-flow-cell comparison, adaptive sampling increased the Wolbachia proportion of sequenced bases from 0</p>
+<p><span class="label">Key Impact:</span> These results demonstrate that adaptive sampling using related reference genomes can recover complete Wolbachia chromosomes from both transinfected and naturally infected hosts, including variable regions absent from the references</p>
+<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.20.26370922v1">From water to warning: A pilot environmental surveillance study for flaviviruses in Victoria, Australia.</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.20.26370922">10.64898/2026.12.20.26370922</a> · Score: <code>████░░░░░░</code> 0.371</p>
-<p><span class="label">Core Problem:</span> The flavivirus surveillance landscape in the Australian context was reshaped following the unexpected emergence of Japanese encephalitis virus (JEV) in southeastern temperate regions in 2022</p>
-<p><span class="label">Proposed Solution:</span> Natural waterbodies are shared by mosquito vectors and vertebrate hosts and may provide opportunities for viral material to accumulate in the environment. Environmental sampling has shown promise for other zoonotic pathogens, however its potential value for clinically significant flaviviruses like JEV and Murray Valley encephalitis virus (MVEV) remains unclear</p>
-<p><span class="label">Key Impact:</span> These findings provide preliminary proof-of-concept for targeted environmental water sampling as a potential complement to established arbovirus surveillance systems and support further investigation of its role within integrated One Health surveillance programs</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.04.28.721069v3">Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.04.28.721069">10.64898/2026.04.28.721069</a> · Score: <code>████░░░░░░</code> 0.432</p>
+<p><span class="label">Core Problem:</span> Transformer models enable functionally meaningful representation of complex biological data, such as nucleotide or protein sequences</p>
+<p><span class="label">Proposed Solution:</span> Existing foundation transformer models are trained on large multi-domain corpuses of unlabelled DNA or protein data, showing unmatched task generalisation. However, these foundation models are often outperformed on domain-specific tasks by models trained on taxonomically constrained data, such as prokaryote gene annotation</p>
+<p><span class="label">Key Impact:</span> We lay the groundwork for wider application of such models in epidemiological analysis, and provide scenarios where such models excel</p>
+<p><span class="label">Methodology:</span> Transformer techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.20.26371067v1">Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.20.26371067">10.64898/2026.12.20.26371067</a> · Score: <code>████░░░░░░</code> 0.364</p>
-<p><span class="label">Core Problem:</span> falciparum infections inferred from pathogen sequence data are used to measure transmission dynamics, assess therapeutic and vaccine efficacy, and characterize the development of naturally acquired immunity to malaria, which provides near complete protection from symptomatic disease</p>
-<p><span class="label">Proposed Solution:</span> However, best practices for reconstructing accurate infection histories from amplicon sequencing remain unclear. Here, we report results of longitudinal DNA sequencing of a highly polymorphic region of the apical membrane antigen 1 (AMA1) gene in 1065 P</p>
-<p><span class="label">Key Impact:</span> These results highlight key constraints on the use of pathogen sequencing to study malaria immunity and provide guidance for designing genomic epidemiology studies capable of resolving infection histories</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.22.26371172v1">Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.26371172">10.64898/2026.12.22.26371172</a> · Score: <code>████░░░░░░</code> 0.429</p>
+<p><span class="label">Core Problem:</span> Wastewater surveillance has become an essential approach for monitoring viruses to support urban public health management</p>
+<p><span class="label">Proposed Solution:</span> Hybridization capture (HC)-based sequencing has emerged as a promising approach for wastewater viral surveillance, yet its performance is constrained by low viral loads in wastewater. In this study, we demonstrated that HC based sequencing exhibits an enrichment limit (theoretical: ~105; practical: 103-104)</p>
+<p><span class="label">Key Impact:</span> This study offers an efficient and robust technical solution for whole-genome sequencing of viruses in wastewater</p>
+<p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.medrxiv.org/content/10.64898/2026.12.21.26371096v1">Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.21.26371096">10.64898/2026.12.21.26371096</a> · Score: <code>███░░░░░░░</code> 0.339</p>
-<p><span class="label">Core Problem:</span> Background The 2026 Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of Congo (DRC), a Public Health Emergency of International Concern, has spread across borders</p>
-<p><span class="label">Proposed Solution:</span> Neighbouring countries must decide where to focus surveillance and preparedness, but conventional importation models assign near certain risk to every connected destination. We aimed to estimate subnational risk of BVD importation from the DRC into its contiguous countries</p>
-<p><span class="label">Key Impact:</span> Despite wide simulation intervals, accounting for who is present in border areas turned near certain, undifferentiated estimates into a robust ranked set of countries and districts that can guide where to target surveillance, diagnostics and cross-border coordination</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776200v1">Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.776200">10.64898/2026.12.22.776200</a> · Score: <code>████░░░░░░</code> 0.384</p>
+<p><span class="label">Core Problem:</span> Some jumbo bacteriophages carry a reverse transcriptase (RT) gene next to a series of DNA repeats that resemble a CRISPR array</p>
+<p><span class="label">Proposed Solution:</span> We examined 197 non-redundant phage loci and found evidence linking these systems to retrons, bacterial elements whose RT copies part of a structured RNA into DNA. A subset of these loci carries tandem arrays of RNA repeats whose predicted secondary structures resemble those of bacterial retron precursor RNAs</p>
+<p><span class="label">Key Impact:</span> These array-associated RTs could expand tools for multiplexed gene editing and intracellular DNA synthesis</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.medrxiv.org/content/10.64898/2026.12.21.26371106v1">A mean-field representation of mobility-driven actor-based epidemics</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.21.26371106">10.64898/2026.12.21.26371106</a> · Score: <code>███░░░░░░░</code> 0.321</p>
-<p><span class="label">Core Problem:</span> Human mobility drives the spatial spread of infectious diseases by bringing residents of different places into contact</p>
-<p><span class="label">Proposed Solution:</span> Actor-based models (ABMs) represent mobility explicitly on an individual basis but are computationally costly. Metapopulation models (MPMs) are efficient as they are formulated in terms of aggregate quantities, but how they relate to ABMs is not well understood</p>
-<p><span class="label">Key Impact:</span> These results establish a link between MPMs, MFMs and ABMs, and offer a practical route to efficient infectious-disease simulation that accounts for real-world mobility</p>
-<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
+<h3>5. <a href="https://www.medrxiv.org/content/10.64898/2026.12.22.26371298v1">Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.26371298">10.64898/2026.12.22.26371298</a> · Score: <code>████░░░░░░</code> 0.380</p>
+<p><span class="label">Core Problem:</span> Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence</p>
+<p><span class="label">Proposed Solution:</span> Whether information available when an outbreak begins can identify outbreaks likely to miss this target has not been assessed in Uganda. We developed and evaluated explainable machine learning models for this purpose</p>
+<p><span class="label">Key Impact:</span> Predicting detection delay is likely to require data on surveillance processes, such as reporting completeness and laboratory access, rather than more complex algorithms</p>
+<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.02.20.706982">Fast and alignment-free flavivirus classification from low-coverage genomes</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.20.26370922">From water to warning: A pilot environmental surveillance study for flaviviruses in Victoria, Australia.</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.20.26371067">Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.21.26371096">Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study</a><span class="history-date">Dec 23, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.21.26371106">A mean-field representation of mobility-driven actor-based epidemics</a><span class="history-date">Dec 23, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.13.773527">Explainable and Confidence-Aware Reverse Vaccinology for Prioritizing a MultiEpitope Vaccine Candidate against Multidrug-Resistant Elizabethkingia miricola</a><span class="history-date">Dec 22, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.17.26370733">Fragmentomics of plasma microbial cell-free DNA supports pathogen detection during antibiotic therapy and postoperative monitoring in infective endocarditis</a><span class="history-date">Dec 22, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.19.774663">Spatial sequestration of colonic HIV reservoirs from CD8+ T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation</a><span class="history-date">Dec 22, 2026</span></li>
@@ -1682,7 +1692,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-23T13:31:42 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-25T10:01:59 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;
