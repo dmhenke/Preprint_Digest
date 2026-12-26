@@ -108,7 +108,7 @@ footer {
 <body>
 <div id="header">
   <h1>Bio-Preprint Impact Digest</h1>
-  <h2>December 25, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
+  <h2>December 26, 2026 — 10 preprints selected (Comp Bio: 5 · Virology: 5)</h2>
   <p>Parallel daily digests of high-impact recent preprints, each ranked by
      semantic relevance to its topic, novelty against previously featured work,
      and methodological sophistication.</p>
@@ -124,57 +124,57 @@ footer {
 <p class="track-blurb">Highest-impact recent preprints in computational and molecular biology, ranked by semantic relevance, novelty, and methodological sophistication.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#core-article-1">BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations</a></li>
-  <li><a href="#core-article-2">Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations</a></li>
-  <li><a href="#core-article-3">Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections</a></li>
-  <li><a href="#core-article-4">AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome</a></li>
-  <li><a href="#core-article-5">Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families</a></li>
+  <li><a href="#core-article-1">Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes</a></li>
+  <li><a href="#core-article-2">SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution</a></li>
+  <li><a href="#core-article-3">Strand-specific Cas13 knockdown reveals regulatory roles of enhancer RNA transcripts in zebrafish development</a></li>
+  <li><a href="#core-article-4">scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage</a></li>
+  <li><a href="#core-article-5">Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="core-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774781v1">BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.17.774781">10.64898/2026.12.17.774781</a> · Score: <code>█████░░░░░</code> 0.474</p>
-<p><span class="label">Core Problem:</span> Protein abundance can reveal disease characteristics that RNA expression cannot capture, yet most bulk RNA sequencing cohorts lack matched proteomic measurements</p>
-<p><span class="label">Proposed Solution:</span> Predictors can partially compensate for this gap by inferring protein abundance from measured RNA expression, however, traditional methods largely fail to capture expression patterns specific to individual proteins. Here we present BulkBridge, a machine learning framework for estimating relative protein abundance from bulk RNA profiles</p>
-<p><span class="label">Key Impact:</span> BulkBridge can extend protein-level analyses to cohorts profiled by bulk RNA sequencing alone, and the approach could be adapted to other omics modalities</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776492v1">Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.23.776492">10.64898/2026.12.23.776492</a> · Score: <code>█████░░░░░</code> 0.514</p>
+<p><span class="label">Core Problem:</span> Machine learning (ML) is applied to bacterial genomes for two purposes: predicting the phenotypes of unseen isolates and identifying the genetic variants that may cause them</p>
+<p><span class="label">Proposed Solution:</span> Bacterial datasets violate standard ML assumptions, because isolates share a strong population structure and variants far outnumber samples. It is also largely untested whether modern tabular models recover true causal loci</p>
+<p><span class="label">Key Impact:</span> bac-nortia provides a unified pipeline to apply state-of-the-art ML models to bacterial genomics datasets</p>
 <p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.1101/2025.10.14.682355v2">Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2025.10.14.682355">10.1101/2025.10.14.682355</a> · Score: <code>█████░░░░░</code> 0.468</p>
-<p><span class="label">Core Problem:</span> Missense mutations that activate protein kinases drive tumor progression and shape responses to targeted therapies, yet functional assays that identify them exist for only a small fraction of the kinome</p>
-<p><span class="label">Proposed Solution:</span> We present Kinome-ML, a framework that classifies kinase missense mutations as activating or non-activating from a curated set of 1,003 mutations across 110 kinases, combining residue-level biochemical features, protein language model embeddings, and molecular dynamics descriptors of kinase-ATP-substrate complexes. Because structural data exist for 21% of mutants, those descriptors enter as privileged information during training and are not required at inference</p>
-<p><span class="label">Key Impact:</span> An evidence-based hotspot filter assigns activating calls at residues where tested substitutions are predominantly activating, and feature attributions recover known regulatory motifs, supporting annotation of kinase variants in cancer genomics resources</p>
-<p><span class="label">Methodology:</span> Molecular Dynamics techniques were central to the study design.</p>
+<h3>2. <a href="https://www.biorxiv.org/content/10.1101/2025.11.26.690853v2">SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.1101/2025.11.26.690853">10.1101/2025.11.26.690853</a> · Score: <code>████░░░░░░</code> 0.400</p>
+<p><span class="label">Core Problem:</span> Motivation: Measuring cell-type-specific alternative splicing remains difficult at single-cell resolution</p>
+<p><span class="label">Proposed Solution:</span> Full-length protocols such as Smart-seq2 and combinatorial-indexing methods such as EasySci capture splice junction reads alongside gene expression, but coverage per cell is sparse. Which junctions are detected therefore depends largely on which genes a cell expresses, confounding splicing with expression</p>
+<p><span class="label">Key Impact:</span> These include a known isoform switch in rare Purkinje neurons and a candidate neuron-enriched Slain1 exon</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-3">
-<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.01.14.699505v2">Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.01.14.699505">10.64898/2026.01.14.699505</a> · Score: <code>█████░░░░░</code> 0.450</p>
-<p><span class="label">Core Problem:</span> Lupus nephritis (LuN) and renal allograft rejection (RAR) are characterized by inflammation and fibrosis that ultimately lead to kidney failure</p>
-<p><span class="label">Proposed Solution:</span> Using high-dimensional (HD) proteomics and specialized convolutional neural networks (CNNs), we segmented individual renal structures and classified them into different pathogenic states. Application to cohorts of LuN and RAR renal biopsies revealed common and disease-specific damage signatures reflecting different underlying pathogenic mechanisms</p>
-<p><span class="label">Key Impact:</span> RDDx offers a scalable approach to histopathological phenotyping that could improve the diagnosis, staging and outcome prediction in LuN, RAR and other renal diseases</p>
-<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
+<h3>3. <a href="https://www.biorxiv.org/content/10.64898/2026.12.21.775776v1">Strand-specific Cas13 knockdown reveals regulatory roles of enhancer RNA transcripts in zebrafish development</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.21.775776">10.64898/2026.12.21.775776</a> · Score: <code>████░░░░░░</code> 0.375</p>
+<p><span class="label">Core Problem:</span> Enhancers control the spatial and temporal expression of genes throughout development and adult life</p>
+<p><span class="label">Proposed Solution:</span> Besides orchestrating target gene expression, enhancers are themselves transcribed into capped, non-polyadenylated and thus short-lived enhancer RNAs (eRNAs). Although eRNAs have been implicated in transcriptional regulation, direct evidence for a functional role in an organismal context remains scarce</p>
+<p><span class="label">Key Impact:</span> Our findings establish CRISPR-RfxCas13d as a tool for the functional analysis of eRNAs in vivo, and they show that individual transcripts from the same enhancer might contribute unequally to target gene regulation</p>
+<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1">AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.16.774457">10.64898/2026.12.16.774457</a> · Score: <code>████░░░░░░</code> 0.434</p>
-<p><span class="label">Core Problem:</span> G protein-coupled receptors (GPCRs) are highly dynamic proteins that populate interconverting conformational ensembles with direct implications for ligand binding and signal transduction</p>
-<p><span class="label">Proposed Solution:</span> A comprehensive dynamic view of the human 3D GPCRome is essential for advancing pharmacology and therapeutic development. However, current structural knowledge is dominated largely by static experimental snapshots that provide only a limited representation of the GPCR conformational landscape</p>
-<p><span class="label">Key Impact:</span> org/ai-gpcrmd/)</p>
-<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
+<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.08.08.743679v2">scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.08.08.743679">10.64898/2026.08.08.743679</a> · Score: <code>████░░░░░░</code> 0.366</p>
+<p><span class="label">Core Problem:</span> Background: Highly variable gene (HVG) selection is a routine first step in single-cell RNA-seq analysis, yet list length is usually fixed near 2,000 genes</p>
+<p><span class="label">Proposed Solution:</span> A fixed cutoff can omit structure on diffuse datasets or add noise on compact ones, and global mean-variance rankings often miss 25-50% of cell-type-specific markers, including among abundant and closely related lineages. Results: Across 18 labeled datasets (panel-18) under a frozen seurat_v3 ranking, k-sweeps show that n = 2,000 is ARI-optimal on 1/18 datasets (mean oracle headroom +0</p>
+<p><span class="label">Key Impact:</span> Clustering effects varied across datasets</p>
+<p><span class="label">Methodology:</span> Single-Cell techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="core-article-5">
-<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1">Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.776244">10.64898/2026.12.22.776244</a> · Score: <code>████░░░░░░</code> 0.415</p>
-<p><span class="label">Core Problem:</span> Anti-CRISPRs (Acrs) are difficult to identify from genomic data because they are rare, rapidly evolving, and often lack recognizable sequence conservation, making false positives a major bottleneck in experimental screening</p>
-<p><span class="label">Proposed Solution:</span> Based on sequence-structure fusion, a rare-event discovery method was developed for Acr identification under genomic imbalance, together with structure-guided matching to prioritize likely inhibitory types. Applied to large-scale genomic data, 30 SpyCas9-targeting candidates were prioritized for experimental testing</p>
-<p><span class="label">Key Impact:</span> Together, these results expand the known repertoire of SpyCas9 inhibitors and establish a practical reference for discovering rare, rapidly evolving functional proteins</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1">Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.23.776533">10.64898/2026.12.23.776533</a> · Score: <code>████░░░░░░</code> 0.362</p>
+<p><span class="label">Core Problem:</span> Gene drive systems engineered to bias their own inheritance in target populations offer a promising strategy for reducing the vectorial capacity and population size of disease vectors</p>
+<p><span class="label">Proposed Solution:</span> While CRISPR/Cas9-based gene drives have shown substantial potential, expanding the molecular toolkit with alternative endonucleases is critical to mitigating target-site resistance and broadening the range of accessible genomic targets. Here, we report the development and characterisation of the first Cas12a-mediated homing suppression gene drive in the major African malaria vector, Anopheles gambiae, targeting a highly conserved sequence within the female-specific exon of the sex-determining gene doublesex (dsx)</p>
+<p><span class="label">Key Impact:</span> Our findings highlight the potential of Cas12a nuclease for developing gene drive systems to control disease vectors and pests</p>
 <p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
 </div>
 
@@ -182,6 +182,11 @@ footer {
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.1101/2025.10.14.682355">Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.01.14.699505">Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.16.774457">AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.17.774781">BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.22.776244">Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families</a><span class="history-date">Dec 25, 2026</span></li>
   <li><a href="https://doi.org/10.1101/2024.11.23.624995">ODEinherit: Measuring Regulatory Network Inheritance in Dividing Yeast Cells with Ordinary Differential Equations</a><span class="history-date">Dec 23, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.02.25.708020">Notch-driven asymmetry dictates hair cell behavior via a fate-specific kinase</a><span class="history-date">Dec 23, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.09.23.753106">Protein Language Models: Learning From Evolution, Designing Beyond It</a><span class="history-date">Dec 23, 2026</span></li>
@@ -1119,64 +1124,69 @@ footer {
 <p class="track-blurb">Emerging methods for discovering, surveilling, and characterising viruses and pandemic threats — metagenomic sequencing, wastewater and environmental surveillance, phylodynamics, host–pathogen interaction screens, and outbreak forecasting.</p>
 <p class="section-title">Today's Papers</p>
 <ul class="toc-list">
-  <li><a href="#virology-article-1">Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling</a></li>
-  <li><a href="#virology-article-2">Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks</a></li>
-  <li><a href="#virology-article-3">Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater</a></li>
-  <li><a href="#virology-article-4">Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes</a></li>
-  <li><a href="#virology-article-5">Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020</a></li>
+  <li><a href="#virology-article-1">CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance</a></li>
+  <li><a href="#virology-article-2">Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study</a></li>
+  <li><a href="#virology-article-3">Transferring Wastewater-Based Prediction Models Across Regions: Application to Confirmed and Hospitalized COVID-19 Cases</a></li>
+  <li><a href="#virology-article-4">MIT MAESTRO Study Protocol and Biobank Development: A High-Dimensional, Multimodal Observational Study of Long COVID and Lyme Disease with Cross-Sectional and Longitudinal Assessments</a></li>
+  <li><a href="#virology-article-5">Endothelial protein C receptor is a receptor for Langya, Mojiang, and other parahenipaviruses</a></li>
 </ul>
 
 <hr>
 
 <div class="article" id="virology-article-1">
-<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774737v1">Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.17.774737">10.64898/2026.12.17.774737</a> · Score: <code>█████░░░░░</code> 0.481</p>
-<p><span class="label">Core Problem:</span> Complete genomes of obligate intracellular endosymbionts are difficult to recover directly from host material because bacterial DNA is scarce and repetitive regions complicate assembly</p>
-<p><span class="label">Proposed Solution:</span> We combined enrichment-mode Oxford Nanopore adaptive sampling with long-read assembly to recover Wolbachia chromosomes from transinfected Aedes aegypti carrying wAlbB-Tw-Kao and naturally infected Cadra cautella carrying wCauB-sol. In a matched split-flow-cell comparison, adaptive sampling increased the Wolbachia proportion of sequenced bases from 0</p>
-<p><span class="label">Key Impact:</span> These results demonstrate that adaptive sampling using related reference genomes can recover complete Wolbachia chromosomes from both transinfected and naturally infected hosts, including variable regions absent from the references</p>
-<p><span class="label">Methodology:</span> Nanopore techniques were central to the study design.</p>
+<h3>1. <a href="https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1">CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.17.774799">10.64898/2026.12.17.774799</a> · Score: <code>████░░░░░░</code> 0.445</p>
+<p><span class="label">Core Problem:</span> Genomic surveillance of fast-evolving viruses generates sequences far faster than their functional consequences can be interpreted</p>
+<p><span class="label">Proposed Solution:</span> Surveillance claims often lack traceable numerical support: protein language models (PLMs) predict mutation effects without report-level auditability, and reporting systems retrieve evidence without auditing numerical claims. We therefore propose CoVEvoAgent, a surveillance system for SARS-CoV-2 with three components: CoVEvo, a sequence-only PLM; an external evaluation layer; and a traceable reporting layer</p>
+<p><span class="label">Key Impact:</span> CoVEvoAgent is a trustworthy AI system and evaluation framework grounded in real-world genomic surveillance: it integrates sequence-based prediction, independent external validation and claim-level traceability into one workflow, and delivers a ranked, source-linked shortlist for phenotypic follow-up</p>
+<p><span class="label">Methodology:</span> Deep Mutational Scanning techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-2">
-<h3>2. <a href="https://www.biorxiv.org/content/10.64898/2026.04.28.721069v3">Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.04.28.721069">10.64898/2026.04.28.721069</a> · Score: <code>████░░░░░░</code> 0.432</p>
-<p><span class="label">Core Problem:</span> Transformer models enable functionally meaningful representation of complex biological data, such as nucleotide or protein sequences</p>
-<p><span class="label">Proposed Solution:</span> Existing foundation transformer models are trained on large multi-domain corpuses of unlabelled DNA or protein data, showing unmatched task generalisation. However, these foundation models are often outperformed on domain-specific tasks by models trained on taxonomically constrained data, such as prokaryote gene annotation</p>
-<p><span class="label">Key Impact:</span> We lay the groundwork for wider application of such models in epidemiological analysis, and provide scenarios where such models excel</p>
-<p><span class="label">Methodology:</span> Transformer techniques were central to the study design.</p>
+<h3>2. <a href="https://www.medrxiv.org/content/10.64898/2026.12.24.26371404v1">Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.24.26371404">10.64898/2026.12.24.26371404</a> · Score: <code>████░░░░░░</code> 0.391</p>
+<p><span class="label">Core Problem:</span> Background Bangladesh has become hyperendemic for dengue, with increasingly large outbreaks accompanied by shifts in the predominant serotype</p>
+<p><span class="label">Proposed Solution:</span> Whether viral lineages persist across outbreaks or change when a serotype re-emerges remains poorly understood. Methods We retrospectively analysed routine dengue -diagnostic results and stored serum samples from an urban paediatric hospital and a rural general hospital in Bangladesh during 2019-25</p>
+<p><span class="label">Key Impact:</span> Genomic characterisation across successive dengue seasons reveals evolutionary dynamics that serotyping alone cannot resolve, with implications for understanding recurrent dengue outbreaks in Bangladesh and the wider region</p>
+<p><span class="label">Methodology:</span> Standard experimental and analytical methods techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-3">
-<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.22.26371172v1">Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.26371172">10.64898/2026.12.22.26371172</a> · Score: <code>████░░░░░░</code> 0.429</p>
-<p><span class="label">Core Problem:</span> Wastewater surveillance has become an essential approach for monitoring viruses to support urban public health management</p>
-<p><span class="label">Proposed Solution:</span> Hybridization capture (HC)-based sequencing has emerged as a promising approach for wastewater viral surveillance, yet its performance is constrained by low viral loads in wastewater. In this study, we demonstrated that HC based sequencing exhibits an enrichment limit (theoretical: ~105; practical: 103-104)</p>
-<p><span class="label">Key Impact:</span> This study offers an efficient and robust technical solution for whole-genome sequencing of viruses in wastewater</p>
+<h3>3. <a href="https://www.medrxiv.org/content/10.64898/2026.12.23.26371387v1">Transferring Wastewater-Based Prediction Models Across Regions: Application to Confirmed and Hospitalized COVID-19 Cases</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.23.26371387">10.64898/2026.12.23.26371387</a> · Score: <code>████░░░░░░</code> 0.368</p>
+<p><span class="label">Core Problem:</span> Wastewater surveillance enables timely estimation of infectious disease incidence, but differences in viral measurement methods and limited historical data challenge the transferability of prediction models across regions</p>
+<p><span class="label">Proposed Solution:</span> This study evaluated a common model structure and developed transfer-based models for predicting confirmed and hospitalized COVID-19 cases using wastewater surveillance data from three regions in Japan: Hokkaido, Kanagawa, and Osaka. Multi-group simultaneous regression analyses were conducted using weekly data on confirmed cases (2023-W19 to 2026-W13) and hospitalized cases (2023-W39 to 2026-W13), wastewater SARS-CoV-2 RNA indicators from three consecutive weeks, and epidemic-wave dummy variables</p>
+<p><span class="label">Key Impact:</span> Conceptually, this approach may also be applicable to emerging infectious disease outbreaks</p>
 <p><span class="label">Methodology:</span> Wastewater techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-4">
-<h3>4. <a href="https://www.biorxiv.org/content/10.64898/2026.12.22.776200v1">Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes</a></h3>
-<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.776200">10.64898/2026.12.22.776200</a> · Score: <code>████░░░░░░</code> 0.384</p>
-<p><span class="label">Core Problem:</span> Some jumbo bacteriophages carry a reverse transcriptase (RT) gene next to a series of DNA repeats that resemble a CRISPR array</p>
-<p><span class="label">Proposed Solution:</span> We examined 197 non-redundant phage loci and found evidence linking these systems to retrons, bacterial elements whose RT copies part of a structured RNA into DNA. A subset of these loci carries tandem arrays of RNA repeats whose predicted secondary structures resemble those of bacterial retron precursor RNAs</p>
-<p><span class="label">Key Impact:</span> These array-associated RTs could expand tools for multiplexed gene editing and intracellular DNA synthesis</p>
-<p><span class="label">Methodology:</span> Crispr techniques were central to the study design.</p>
+<h3>4. <a href="https://www.medrxiv.org/content/10.64898/2026.12.24.26371191v1">MIT MAESTRO Study Protocol and Biobank Development: A High-Dimensional, Multimodal Observational Study of Long COVID and Lyme Disease with Cross-Sectional and Longitudinal Assessments</a></h3>
+<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.24.26371191">10.64898/2026.12.24.26371191</a> · Score: <code>████░░░░░░</code> 0.367</p>
+<p><span class="label">Core Problem:</span> Introduction: Infection-associated chronic illnesses (IACI), including Long COVID and Long Lyme disease, cause overlapping, debilitating multisystem symptoms yet lack validated diagnostic tests, objective biomarkers, or effective treatments</p>
+<p><span class="label">Proposed Solution:</span> Across complex chronic illnesses, lack of diagnostics and clinical trial failure stems from limited understanding of disease mechanisms, patient heterogeneity, and what to measure objectively. Sparse data exist on whether shared mechanistic subtypes span viral and bacterial triggers, how biological sex and endocrine context relate to non-recovery, and which objective features distinguish persistent illness from recovery</p>
+<p><span class="label">Key Impact:</span> Written electronic informed consent was obtained from all participants</p>
+<p><span class="label">Methodology:</span> Proteomics techniques were central to the study design.</p>
 </div>
 
 <div class="article" id="virology-article-5">
-<h3>5. <a href="https://www.medrxiv.org/content/10.64898/2026.12.22.26371298v1">Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020</a></h3>
-<p class="meta">MEDRXIV · DOI: <a href="https://doi.org/10.64898/2026.12.22.26371298">10.64898/2026.12.22.26371298</a> · Score: <code>████░░░░░░</code> 0.380</p>
-<p><span class="label">Core Problem:</span> Background Detecting an outbreak quickly is the first step in limiting its impact, and the 7-1-7 target asks that every outbreak be detected within 7 days of emergence</p>
-<p><span class="label">Proposed Solution:</span> Whether information available when an outbreak begins can identify outbreaks likely to miss this target has not been assessed in Uganda. We developed and evaluated explainable machine learning models for this purpose</p>
-<p><span class="label">Key Impact:</span> Predicting detection delay is likely to require data on surveillance processes, such as reporting completeness and laboratory access, rather than more complex algorithms</p>
-<p><span class="label">Methodology:</span> Machine Learning techniques were central to the study design.</p>
+<h3>5. <a href="https://www.biorxiv.org/content/10.64898/2026.12.23.776365v1">Endothelial protein C receptor is a receptor for Langya, Mojiang, and other parahenipaviruses</a></h3>
+<p class="meta">BIORXIV · DOI: <a href="https://doi.org/10.64898/2026.12.23.776365">10.64898/2026.12.23.776365</a> · Score: <code>███░░░░░░░</code> 0.331</p>
+<p><span class="label">Core Problem:</span> Henipaviruses such as Nipah and Hendra are a major public health concern across Southeast Asia due to the distribution of fruit bats which carry these viruses</p>
+<p><span class="label">Proposed Solution:</span> A closely-related family, the parahenipaviruses are shrew-borne and include Langya virus which causes respiratory disease in humans. Henipaviruses use EphrinB family members as host entry receptors but no equivalent protein has been identified for the parahenipaviruses preventing the testing of therapeutics and vaccines</p>
+<p><span class="label">Key Impact:</span> Our results establish EPCR as the entry receptor for parahenipaviruses, reveal host binding tropisms to inform surveillance, and develop therapeutics to combat future parahenipavirus outbreaks</p>
+<p><span class="label">Methodology:</span> Cryo-Em techniques were central to the study design.</p>
 </div>
 
 <hr>
 
 <p class="section-title">All Featured Articles</p>
 <ul class="history-list">
+  <li><a href="https://doi.org/10.64898/2026.04.28.721069">Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.17.774737">Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.22.26371172">Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.22.26371298">Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020</a><span class="history-date">Dec 25, 2026</span></li>
+  <li><a href="https://doi.org/10.64898/2026.12.22.776200">Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes</a><span class="history-date">Dec 25, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.02.20.706982">Fast and alignment-free flavivirus classification from low-coverage genomes</a><span class="history-date">Dec 23, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.20.26370922">From water to warning: A pilot environmental surveillance study for flaviviruses in Victoria, Australia.</a><span class="history-date">Dec 23, 2026</span></li>
   <li><a href="https://doi.org/10.64898/2026.12.20.26371067">Frequent, asymptomatic sampling and sensitive sequencing assays required to infer infection dynamics from P. falciparum genetic data</a><span class="history-date">Dec 23, 2026</span></li>
@@ -1692,7 +1702,7 @@ footer {
 </ul>
 </section>
 
-<footer>Generated 2026-12-25T10:01:59 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
+<footer>Generated 2026-12-26T10:01:46 UTC · Powered by Bio-Preprint Impact Digest pipeline</footer>
 <script>
 (function () {
   var body = document.body;

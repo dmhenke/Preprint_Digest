@@ -1,48 +1,48 @@
 {
-  "generated_utc": "2026-12-25T10:02:00.025748+00:00",
+  "generated_utc": "2026-12-26T10:01:46.673255+00:00",
   "tracks": {
     "core": {
       "name": "Computational & Molecular Biology",
       "articles": [
         {
           "rank": 1,
-          "title": "BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations",
-          "doi": "10.64898/2026.12.17.774781",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774781v1",
+          "title": "Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes",
+          "doi": "10.64898/2026.12.23.776492",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776492v1",
           "source": "biorxiv",
-          "score": 0.4741
+          "score": 0.5144
         },
         {
           "rank": 2,
-          "title": "Kinome-ML: Integrative Prediction of Activating Kinase Missense Mutations",
-          "doi": "10.1101/2025.10.14.682355",
-          "url": "https://www.biorxiv.org/content/10.1101/2025.10.14.682355v2",
+          "title": "SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution",
+          "doi": "10.1101/2025.11.26.690853",
+          "url": "https://www.biorxiv.org/content/10.1101/2025.11.26.690853v2",
           "source": "biorxiv",
-          "score": 0.4684
+          "score": 0.4002
         },
         {
           "rank": 3,
-          "title": "Leveraging spatial proteomics and novel machine learning pipelines to identify disease-specific renal damage states in histological sections",
-          "doi": "10.64898/2026.01.14.699505",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.01.14.699505v2",
+          "title": "Strand-specific Cas13 knockdown reveals regulatory roles of enhancer RNA transcripts in zebrafish development",
+          "doi": "10.64898/2026.12.21.775776",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775776v1",
           "source": "biorxiv",
-          "score": 0.4502
+          "score": 0.3749
         },
         {
           "rank": 4,
-          "title": "AI-seeded exascale computing maps the dark conformational landscape of the druggable GPCRome",
-          "doi": "10.64898/2026.12.16.774457",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774457v1",
+          "title": "scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage",
+          "doi": "10.64898/2026.08.08.743679",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.08.743679v2",
           "source": "biorxiv",
-          "score": 0.4338
+          "score": 0.3664
         },
         {
           "rank": 5,
-          "title": "Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families",
-          "doi": "10.64898/2026.12.22.776244",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1",
+          "title": "Cas12a-mediated gene drive targeting doublesex for population suppression of the malaria mosquito Anopheles gambiae",
+          "doi": "10.64898/2026.12.23.776533",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776533v1",
           "source": "biorxiv",
-          "score": 0.4148
+          "score": 0.3625
         }
       ]
     },
@@ -51,43 +51,43 @@
       "articles": [
         {
           "rank": 1,
-          "title": "Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling",
-          "doi": "10.64898/2026.12.17.774737",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774737v1",
+          "title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
+          "doi": "10.64898/2026.12.17.774799",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774799v1",
           "source": "biorxiv",
-          "score": 0.4812
+          "score": 0.4448
         },
         {
           "rank": 2,
-          "title": "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks",
-          "doi": "10.64898/2026.04.28.721069",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.04.28.721069v3",
-          "source": "biorxiv",
-          "score": 0.4321
+          "title": "Dengue serotype shifts and lineage dynamics at two hospitals in Bangladesh, 2019-2025: a retrospective genomic study",
+          "doi": "10.64898/2026.12.24.26371404",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371404v1",
+          "source": "medrxiv",
+          "score": 0.3914
         },
         {
           "rank": 3,
-          "title": "Maximizing viral abundance for enhanced sequencing performance: A hybridization capture-based sequencing workflow in wastewater",
-          "doi": "10.64898/2026.12.22.26371172",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371172v1",
+          "title": "Transferring Wastewater-Based Prediction Models Across Regions: Application to Confirmed and Hospitalized COVID-19 Cases",
+          "doi": "10.64898/2026.12.23.26371387",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371387v1",
           "source": "medrxiv",
-          "score": 0.429
+          "score": 0.3675
         },
         {
           "rank": 4,
-          "title": "Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes",
-          "doi": "10.64898/2026.12.22.776200",
-          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776200v1",
-          "source": "biorxiv",
-          "score": 0.3841
+          "title": "MIT MAESTRO Study Protocol and Biobank Development: A High-Dimensional, Multimodal Observational Study of Long COVID and Lyme Disease with Cross-Sectional and Longitudinal Assessments",
+          "doi": "10.64898/2026.12.24.26371191",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371191v1",
+          "source": "medrxiv",
+          "score": 0.3665
         },
         {
           "rank": 5,
-          "title": "Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020",
-          "doi": "10.64898/2026.12.22.26371298",
-          "url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371298v1",
-          "source": "medrxiv",
-          "score": 0.3797
+          "title": "Endothelial protein C receptor is a receptor for Langya, Mojiang, and other parahenipaviruses",
+          "doi": "10.64898/2026.12.23.776365",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776365v1",
+          "source": "biorxiv",
+          "score": 0.3311
         }
       ]
     }
